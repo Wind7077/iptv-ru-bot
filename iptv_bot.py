@@ -1,0 +1,777 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Ежедневный сборщик российских IPTV-каналов для GitHub Actions.
+Поиск (Google -> Yandex -> DuckDuckGo -> Bing -> ddgs -> Mojeek)
++ GitHub API + доверенные источники + ручные sources.txt
+-> фильтр "Россия, без спорта" -> проверка потоков -> checked.m3u.
+"""
+
+import asyncio
+import json
+import os
+import re
+import time
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import (parse_qs, parse_qsl, quote, unquote, urlencode,
+                          urljoin, urlsplit, urlunsplit)
+
+import aiohttp
+import requests
+from bs4 import BeautifulSoup
+
+# --- настройки (меняются через переменные окружения) ---
+DAYS_FRESH = int(os.getenv("DAYS_FRESH", "31"))     # листы старше этого срока отбрасываем
+RESULTS_PER_QUERY = 15                              # первые 15 результатов на запрос
+MAX_CHECK = int(os.getenv("MAX_CHECK", "4000"))     # потолок каналов на проверку за прогон
+CONCURRENCY = int(os.getenv("CONCURRENCY", "25"))   # одновременных проверок
+TIMEOUT = int(os.getenv("TIMEOUT", "12"))           # таймаут одной проверки, сек
+STRICT_RU = os.getenv("STRICT_RU", "0") == "1"      # 1 = только каналы с подтвержденной страной RU
+EXCLUDE_SHOP = os.getenv("EXCLUDE_SHOP", "1") == "1"
+PROXY = os.getenv("PROXY_URL") or None              # российский прокси, см. README
+GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
+EPG_URL = os.getenv("EPG_URL",
+                    "https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz")
+
+OUT_FILE = Path("checked.m3u")
+DATA_DIR = Path("data")
+MANUAL_FILE = Path("sources.txt")                   # ручные источники, читаются всегда
+DATA_DIR.mkdir(exist_ok=True)
+NOW = datetime.now(timezone.utc)
+CUTOFF = NOW - timedelta(days=DAYS_FRESH)
+
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+VLC_UA = "VLC/3.0.20 LibVLC/3.0.20"
+
+QUERIES = [
+    "бесплатный iptv list github Россия",
+    "iptv m3u плейлист Россия самообновляемый",
+    "iptv плейлист российские каналы рабочий m3u",
+    "бесплатные iptv каналы Россия m3u скачать",
+    "iptv playlist russia m3u github",
+    "russian iptv m3u free auto updated",
+    "iptv m3u россия новости кино",
+    "самообновляемый iptv плейлист m3u россия",
+    "iptv россия плейлист github raw",
+    "free iptv russia m3u8 playlist",
+    "iptv лист Россия рабочие каналы",
+    "iptv m3u russia news movies playlist",
+]
+
+SEED_PLAYLISTS = [
+    "https://iptv-org.github.io/iptv/countries/ru.m3u",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
+    "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+]
+
+SKIP_HOSTS = ("google.", "gstatic.", "youtube.", "youtu.be", "bing.com",
+              "microsoft.", "yandex.", "duckduckgo.", "mojeek.", "w3.org",
+              "schema.org", "policies.", "facebook.", "instagram.", "pinterest.")
+
+
+def log(msg):
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+@dataclass
+class Entry:
+    name: str
+    url: str
+    group: str = ""
+    tvg_id: str = ""
+    tvg_country: str = ""
+    logo: str = ""
+    referrer: str = ""
+    ua: str = ""
+    source: str = "web"
+    score: int = 1
+
+
+# ---------- ручные источники ----------
+def load_manual():
+    urls = []
+    if MANUAL_FILE.exists():
+        for line in MANUAL_FILE.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            u = line.split()[0]
+            if u.startswith("http") and u not in urls:
+                urls.append(u)
+    log(f"sources.txt: ручных источников {len(urls)}")
+    return urls
+
+
+# ---------- поиск ----------
+class EngineBlocked(Exception):
+    pass
+
+
+def _get(url, params=None, timeout=20):
+    proxies = {"http": PROXY, "https": PROXY} if PROXY else None
+    return requests.get(url, params=params, timeout=timeout, proxies=proxies,
+                        headers={"User-Agent": BROWSER_UA,
+                                 "Accept-Language": "ru,en;q=0.8"})
+
+
+def _clean_links(links):
+    out = []
+    for u in links:
+        if not u or not u.startswith("http"):
+            continue
+        host = urlsplit(u).netloc.lower()
+        if any(d in host for d in SKIP_HOSTS):
+            continue
+        if u not in out:
+            out.append(u)
+    return out
+
+
+def eng_google(q):
+    found = []
+    for start in (0, 10):  # num=10 Google больше не поддерживает, листаем через start
+        r = _get("https://www.google.com/search",
+                 params={"q": q, "hl": "ru", "gbv": "1", "start": start,
+                         "tbs": "qdr:m", "filter": "0"})  # qdr:m = за последний месяц
+        low = r.text.lower()
+        if "/sorry/" in r.url or "consent.google" in r.url or "enablejs" in low:
+            raise EngineBlocked("google: капча или JS-стена")
+        soup = BeautifulSoup(r.text, "lxml")
+        for a in soup.select("a[href]"):
+            href = a["href"]
+            if href.startswith("/url?"):
+                qs = parse_qs(urlsplit(href).query)
+                href = (qs.get("q") or qs.get("url") or [""])[0]
+            found.append(href)
+        found = _clean_links(found)
+        if len(found) >= RESULTS_PER_QUERY:
+            break
+        time.sleep(1)
+    return found[:RESULTS_PER_QUERY]
+
+
+def eng_yandex(q):
+    r = _get("https://yandex.ru/search/", params={"text": q, "lr": "213", "within": "77"})
+    if "captcha" in r.url.lower() or "smartcaptcha" in r.text.lower():
+        raise EngineBlocked("yandex: капча")
+    soup = BeautifulSoup(r.text, "lxml")
+    links = [a.get("href", "") for a in soup.select("li.serp-item a[href^='http']")]
+    return _clean_links(links)[:RESULTS_PER_QUERY]
+
+
+def eng_ddg_html(q):
+    r = _get("https://html.duckduckgo.com/html/", params={"q": q, "df": "m", "kl": "ru-ru"})
+    if r.status_code != 200 or "anomaly" in r.text.lower():
+        raise EngineBlocked("duckduckgo html: блокировка")
+    soup = BeautifulSoup(r.text, "lxml")
+    links = []
+    for a in soup.select("a.result__a"):
+        href = a.get("href", "")
+        if "uddg=" in href:
+            href = unquote(parse_qs(urlsplit(href).query).get("uddg", [""])[0])
+        links.append(href)
+    return _clean_links(links)[:RESULTS_PER_QUERY]
+
+
+def eng_bing(q):
+    r = _get("https://www.bing.com/search",
+             params={"q": q, "count": "20", "setlang": "ru",
+                     "qft": " filterui:age-lt43200"})  # 43200 минут = месяц
+    soup = BeautifulSoup(r.text, "lxml")
+    links = [a.get("href", "") for a in soup.select("li.b_algo h2 a[href]")]
+    if not links and ("captcha" in r.url.lower() or "challenge" in r.url.lower()):
+        raise EngineBlocked("bing: капча")
+    return _clean_links(links)[:RESULTS_PER_QUERY]
+
+
+def eng_ddgs(q):
+    from ddgs import DDGS
+    d = DDGS(proxy=PROXY, timeout=10, verify=False)
+    res = d.text(q, region="ru-ru", safesearch="off", timelimit="m",
+                 max_results=RESULTS_PER_QUERY, backend="auto")
+    return _clean_links([x.get("href", "") for x in res])[:RESULTS_PER_QUERY]
+
+
+def eng_mojeek(q):
+    r = _get("https://www.mojeek.com/search", params={"q": q})
+    soup = BeautifulSoup(r.text, "lxml")
+    links = []
+    for li in soup.select("ul.results-standard li"):
+        a = li.find("a", href=True)
+        if a:
+            links.append(a["href"])
+    return _clean_links(links)[:RESULTS_PER_QUERY]
+
+
+ENGINES = [("google", eng_google), ("yandex", eng_yandex),
+           ("duckduckgo", eng_ddg_html), ("bing", eng_bing),
+           ("ddgs", eng_ddgs), ("mojeek", eng_mojeek)]
+
+
+def search_all():
+    urls, dead, empty = set(), set(), {}
+    for q in QUERIES:
+        got = []
+        for name, fn in ENGINES:
+            if name in dead:
+                continue
+            try:
+                got = fn(q)
+            except Exception as e:
+                dead.add(name)
+                log(f"поиск: {name} недоступен ({str(e)[:80]})")
+                continue
+            if got:
+                log(f"поиск: '{q}' -> {name}: {len(got)} ссылок")
+                break
+            empty[name] = empty.get(name, 0) + 1
+            if empty[name] >= 3:
+                dead.add(name)
+        urls.update(got)
+        time.sleep(1.5)
+    log(f"поиск: всего уникальных ссылок {len(urls)}")
+    return list(urls)
+
+
+# ---------- разбор найденных ссылок и второй уровень ----------
+M3U_LINK_RE = re.compile(r'https?://[^\s"\'<>\\]+?\.m3u8?(?:\?[^\s"\'<>\\]*)?', re.I)
+GH_REPO_RE = re.compile(r"https?://github\.com/([A-Za-z0-9_.\-]+/[A-Za-z0-9_.\-]+)")
+
+
+def split_urls(urls):
+    direct, repos, pages = [], set(), []
+    for u in urls:
+        host = urlsplit(u).netloc.lower()
+        if "raw.githubusercontent.com" in host:
+            direct.append(u)
+        elif "github.com" in host:
+            m = re.match(r"https?://github\.com/([\w.\-]+/[\w.\-]+)(?:/(blob|tree)/([^/]+)/(.+))?", u)
+            if not m:
+                continue
+            full = m[1].removesuffix(".git")
+            path = (m[4] or "").split("?")[0]
+            if m[2] == "blob" and re.search(r"\.m3u8?$", path, re.I):
+                direct.append(f"https://raw.githubusercontent.com/{full}/{m[3]}/{path}")
+            else:
+                repos.add(full)
+        elif re.search(r"\.m3u8?(?:$|\?)", u, re.I):
+            direct.append(u)
+        else:
+            pages.append(u)
+    return direct, repos, pages
+
+
+def mine_pages(pages, limit=35):
+    direct, repos, inline = [], set(), []
+    for u in pages[:limit]:
+        try:
+            if re.match(r"https?://t\.me/(?!s/)\w+", u):
+                u = u.replace("t.me/", "t.me/s/", 1)  # публичная лента канала
+            r = _get(u, timeout=20)
+            ctype = r.headers.get("content-type", "")
+            if "html" not in ctype and "text" not in ctype:
+                continue
+            text = r.text[:2_000_000].replace("&amp;", "&")
+            if "#EXTM3U" in text:
+                plain = BeautifulSoup(text, "lxml").get_text("\n") if "<" in text[:200] else text
+                inline.append((u, plain))
+            direct += M3U_LINK_RE.findall(text)
+            repos.update(GH_REPO_RE.findall(text))
+        except Exception:
+            continue
+        time.sleep(0.3)
+    return direct, repos, inline
+
+
+# ---------- GitHub API: только свежие репозитории ----------
+def gh_get(path, params=None):
+    h = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+    if GITHUB_TOKEN:
+        h["Authorization"] = "Bearer " + GITHUB_TOKEN
+    return requests.get("https://api.github.com" + path, params=params, headers=h, timeout=30)
+
+
+def github_repos(extra, forced=frozenset()):
+    repos = {}
+    qs = ["iptv russia", "iptv russian", "iptv россия", "m3u russia",
+          "iptv playlist ru", "iptv русские каналы"]
+    for q in qs:
+        try:
+            r = gh_get("/search/repositories",
+                       {"q": f"{q} pushed:>={CUTOFF:%Y-%m-%d}",
+                        "sort": "updated", "order": "desc", "per_page": 30})
+            if r.status_code != 200:
+                log(f"github: поиск '{q}' -> HTTP {r.status_code}")
+                continue
+            for it in r.json().get("items", []):
+                repos[it["full_name"]] = it.get("default_branch") or "master"
+        except Exception as e:
+            log(f"github: поиск не удался ({str(e)[:60]})")
+        time.sleep(2)
+    for full in extra:
+        full = full.removesuffix(".git")
+        if full.lower().startswith(("topics/", "orgs/", "sponsors/", "collections/")):
+            continue
+        if full in repos:
+            continue
+        try:
+            r = gh_get("/repos/" + full)
+            if r.status_code != 200:
+                continue
+            j = r.json()
+            pushed = datetime.fromisoformat(j["pushed_at"].replace("Z", "+00:00"))
+            if pushed >= CUTOFF or full in forced:  # ручные источники берем без фильтра свежести
+                repos[full] = j.get("default_branch") or "master"
+        except Exception:
+            continue
+    log(f"github: свежих репозиториев {len(repos)}")
+    return repos
+
+
+def github_playlists(repos, label="github"):
+    urls = []
+    ru_file = re.compile(r"(?:^|[^a-z])(?:ru|rus|russian|russia)(?:[^a-z]|$)|россия|русск", re.I)
+    for i, (full, branch) in enumerate(sorted(repos.items())):
+        if i >= 70:
+            break
+        try:
+            r = gh_get(f"/repos/{full}/git/trees/{branch}", {"recursive": "1"})
+            if r.status_code != 200:
+                continue
+            tree = r.json().get("tree", [])
+            files = [t for t in tree if t.get("type") == "blob"
+                     and t["path"].lower().endswith((".m3u", ".m3u8"))
+                     and 0 < t.get("size", 0) < 8_000_000]
+            ru = [t for t in files if ru_file.search(t["path"])]
+            pick = ru or (files if ru_file.search(full) else [])
+            for t in pick[:6]:
+                urls.append(f"https://raw.githubusercontent.com/{full}/{branch}/{quote(t['path'])}")
+        except Exception:
+            continue
+        time.sleep(0.4)
+    log(f"{label}: найдено плейлистов {len(urls)}")
+    return urls
+
+
+# ---------- доверенный источник iptv-org ----------
+CH, LOGOS = {}, {}
+
+
+def base_id(tvg_id):
+    return (tvg_id or "").split("@")[0]
+
+
+def load_iptv_org():
+    entries = []
+    try:
+        for c in requests.get("https://iptv-org.github.io/api/channels.json", timeout=60).json():
+            CH[c["id"]] = c
+        for l in requests.get("https://iptv-org.github.io/api/logos.json", timeout=60).json():
+            if l.get("channel") and l["channel"] not in LOGOS:
+                LOGOS[l["channel"]] = l["url"]
+        streams = requests.get("https://iptv-org.github.io/api/streams.json", timeout=60).json()
+        for s in streams:
+            ch = CH.get(s.get("channel") or "")
+            if not ch or ch.get("country") != "RU" or ch.get("is_nsfw"):
+                continue
+            if not (s.get("url") or "").startswith("http"):
+                continue
+            geo = "Geo-blocked" in (s.get("labels") or [])
+            entries.append(Entry(
+                name=s.get("title") or ch["name"], url=s["url"],
+                group=",".join(ch.get("categories") or []),
+                tvg_id=ch["id"], tvg_country="RU", logo=LOGOS.get(ch["id"], ""),
+                referrer=s.get("referrer") or "", ua=s.get("user_agent") or "",
+                source="iptv-org", score=4 - (2 if geo else 0)))
+        log(f"iptv-org: российских потоков {len(entries)}, каналов в базе {len(CH)}")
+    except Exception as e:
+        log(f"iptv-org: данные недоступны ({str(e)[:80]}), работаем по эвристикам")
+    return entries
+
+
+# ---------- парсинг m3u ----------
+ATTR_RE = re.compile(r'([A-Za-z0-9\-]+)="([^"]*)"')
+
+
+def parse_m3u(text, base_url, source, score):
+    entries = []
+    name, attrs, group, ref, ua = None, {}, "", "", ""
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.startswith("#EXTINF"):
+            attrs = dict(ATTR_RE.findall(line))
+            name = line.split(",", 1)[1].strip() if "," in line else ""
+            group = attrs.get("group-title", "")
+        elif line.startswith("#EXTGRP:"):
+            group = line.split(":", 1)[1].strip() or group
+        elif line.startswith("#EXTVLCOPT:"):
+            opt = line.split(":", 1)[1]
+            low = opt.lower()
+            if low.startswith("http-referrer="):
+                ref = opt.split("=", 1)[1].strip()
+            elif low.startswith("http-user-agent="):
+                ua = opt.split("=", 1)[1].strip()
+        elif line.startswith("#EXTHTTP:"):
+            try:
+                j = json.loads(line.split(":", 1)[1])
+                ref = j.get("referrer") or j.get("Referer") or ref
+                ua = j.get("user-agent") or j.get("User-Agent") or ua
+            except Exception:
+                pass
+        elif line and not line.startswith("#"):
+            if name:
+                url = urljoin(base_url, line)
+                host = urlsplit(url).netloc.lower()
+                if url.startswith("http") and not any(
+                        d in host for d in ("youtube.com", "youtu.be", "twitch.tv")):
+                    entries.append(Entry(name=name, url=url, group=group,
+                                         tvg_id=attrs.get("tvg-id", ""),
+                                         tvg_country=attrs.get("tvg-country", ""),
+                                         logo=attrs.get("tvg-logo", ""),
+                                         referrer=ref, ua=ua, source=source, score=score))
+            name, attrs, group, ref, ua = None, {}, "", "", ""
+    return entries
+
+
+def fetch_playlist(url, source, score, force=False):
+    try:
+        r = _get(url, timeout=25)
+        if r.status_code != 200:
+            return []
+        host = urlsplit(url).netloc.lower()
+        if not force and not host.endswith(("githubusercontent.com", "github.io")):
+            lm = r.headers.get("Last-Modified")
+            if lm:
+                try:
+                    dt = parsedate_to_datetime(lm)
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if dt < CUTOFF - timedelta(days=7):
+                        return []  # лист не обновлялся больше месяца
+                except Exception:
+                    pass
+        text = r.text
+        if "#EXTINF" not in text[:4096]:
+            return []
+        return parse_m3u(text, url, source, score)
+    except Exception:
+        return []
+
+
+# ---------- фильтр: Россия, без спорта ----------
+SPORT_RE = re.compile(
+    r"спорт|sport|матч|match\b|футбол|football|хоккей|hockey|теннис|tennis|"
+    r"баскетбол|basketball|волейбол|volleyball|бокс|boxing|боец|fight\b|ufc|mma\b|"
+    r"кхл|khl|нба|nba|рпл|epl\b|ставки|betting|fonbet|винлайн|winline|"
+    r"экстрим|extreme|конный|старт\b|отрыв", re.I)
+ADULT_RE = re.compile(r"xxx|porn|порно|эротик|erotic|adult|playboy|hustler|brazzers|секс", re.I)
+SHOP_RE = re.compile(r"телемагазин|магазин на диване|shopping|shop\b|ювелир|qvc\b|hsn\b", re.I)
+UKR_CHARS = set("іїєґІЇЄҐ")
+OTHER_RE = re.compile(
+    r"украин|украї|беларус|belarus|казах|kazakh|moldov|молдов|armen|армян|"
+    r"грузи|georg|azerb|азерб|узбек|uzbek|turkmen|kyrgyz|кыргыз|таджик|"
+    r"lithuan|latvi|eston|эстон|латви|литв|америк|german|deutsch|франц|france|"
+    r"итал|ital|испан|espa|турец|турци|turk|израил|israel|индия|india\b|"
+    r"китай|china|япон|japan|коре|korea|польш|poland|серб|serbi|болгар|bulgar|"
+    r"румын|romani|венгр|hungar|чех|czech|словак|slovak|грец|greece", re.I)
+CODE_RE = re.compile(r"\b(ua|by|kz|am|ge|az|uz|md|lt|lv|ee|us|uk|de|fr|tr|il|pl|ro|bg|rs|it|es|cn|jp|kr)\b")
+RU_GROUP_RE = re.compile(r"\bru\b|russia|россия|русск", re.I)
+RU_FLAG = "\U0001F1F7\U0001F1FA"
+RU_WHITELIST = ("первый канал", "россия 1", "россия 24", "россия к", "россия культура",
+                "нтв", "твц", "тв центр", "рен тв", "рен-тв", "стс", "тнт",
+                "пятый канал", "звезда", "отр", "культура", "домашний", "тв-3", "тв3",
+                "пятница", "муз-тв", "муз тв", "карусель", "2x2", "рбк", "известия",
+                "дождь", "настоящее время", "спас", "союз", "тнв", "москва 24",
+                "москва доверие", "лен тв", "лен24", "78 канал", "47 канал",
+                "санкт-петербург", "крым 24", "большая азия", "вместе-рф", "соловьёв")
+
+
+def is_ru(e):
+    if e.tvg_country:
+        return e.tvg_country.upper() == "RU"
+    ch = CH.get(base_id(e.tvg_id))
+    if ch:
+        return ch.get("country") == "RU"
+    n, g = e.name.lower(), e.group.lower()
+    if RU_FLAG in e.name or RU_GROUP_RE.search(e.group):
+        return True
+    if UKR_CHARS & set(e.name):
+        return False
+    if OTHER_RE.search(n + " " + g) or CODE_RE.search(g):
+        return False
+    if any(w in n for w in RU_WHITELIST):
+        return True
+    if STRICT_RU:
+        return False
+    return bool(re.search(r"[а-яё]", n))
+
+
+def keep(e):
+    text = e.name + " " + e.group
+    if SPORT_RE.search(text) or ADULT_RE.search(text):
+        return False
+    if EXCLUDE_SHOP and SHOP_RE.search(text):
+        return False
+    ch = CH.get(base_id(e.tvg_id))
+    if ch and ch.get("is_nsfw"):
+        return False
+    return is_ru(e)
+
+
+# ---------- дедупликация ----------
+def url_key(u):
+    s = urlsplit(u.strip())
+    q = [(k, v) for k, v in parse_qsl(s.query) if not k.lower().startswith("utm_")]
+    return urlunsplit((s.scheme.lower(), s.netloc.lower(), s.path, urlencode(q), ""))
+
+
+def name_key(n):
+    n = n.lower()
+    n = re.sub(r"\b(fhd|hd|sd|uhd|4k|hevc|h265|h264|1080p?|720p?|576p?)\b|\+\d+", " ", n)
+    return re.sub(r"[^a-zа-яё0-9]+", "", n)
+
+
+def quality_bonus(e):
+    b = 1 if e.url.startswith("https") else 0
+    if re.search(r"fhd|1080", e.name, re.I):
+        b += 2
+    elif re.search(r"\bhd\b|720", e.name, re.I):
+        b += 1
+    return b
+
+
+# ---------- проверка живых потоков ----------
+async def stream_ok(session, url, headers, depth=0):
+    async with session.get(url, headers=headers, allow_redirects=True,
+                           proxy=PROXY, ssl=False) as r:
+        if r.status >= 400:
+            return False
+        chunk = await r.content.read(65536)
+        if not chunk:
+            return False
+        head = chunk.lstrip()[:200].lower()
+        if head.startswith((b"<html", b"<!doctype", b"<?xml", b"{")):
+            return False  # заглушка вместо видео
+        if b"#extm3u" in chunk[:1024].lower():
+            if depth >= 3:
+                return False
+            text = chunk.decode("utf-8", "ignore")
+            lines = [l.strip() for l in text.splitlines()
+                     if l.strip() and not l.startswith("#")]
+            if not lines:
+                return False
+            nxt = urljoin(url, lines[0])
+            if "#EXT-X-STREAM-INF" in text:
+                return await stream_ok(session, nxt, headers, depth + 1)
+            async with session.get(nxt, headers=headers, allow_redirects=True,
+                                   proxy=PROXY, ssl=False) as sr:
+                if sr.status >= 400:
+                    return False
+                data = await sr.content.read(32768)
+                return len(data) > 0 and not data.lstrip()[:15].lower().startswith(b"<html")
+        return len(chunk) >= 512  # прямой бинарный поток (ts и подобное)
+
+
+async def check_entry(e, sem, host_sems, session):
+    host = urlsplit(e.url).netloc
+    hs = host_sems.setdefault(host, asyncio.Semaphore(3))
+    async with sem, hs:
+        variants = [
+            {"User-Agent": e.ua or VLC_UA, **({"Referer": e.referrer} if e.referrer else {})},
+            {"User-Agent": VLC_UA},
+        ]
+        for headers in variants:
+            try:
+                if await stream_ok(session, e.url, headers):
+                    return True
+            except Exception:
+                pass
+            await asyncio.sleep(0.5)
+        return False
+
+
+async def check_all(entries):
+    sem = asyncio.Semaphore(CONCURRENCY)
+    host_sems = {}
+    done = 0
+    timeout = aiohttp.ClientTimeout(total=TIMEOUT)
+    conn = aiohttp.TCPConnector(limit=CONCURRENCY * 2, ttl_dns_cache=300)
+
+    async def worker(e):
+        nonlocal done
+        ok = await check_entry(e, sem, host_sems, session)
+        done += 1
+        if done % 200 == 0:
+            log(f"проверка: {done}/{len(entries)}")
+        return ok
+
+    async with aiohttp.ClientSession(timeout=timeout, connector=conn) as session:
+        results = await asyncio.gather(*(worker(e) for e in entries), return_exceptions=True)
+    return [e for e, r in zip(entries, results) if r is True]
+
+
+# ---------- запись результата ----------
+CAT_RU = {"news": "Новости", "movies": "Кино", "series": "Кино", "classic": "Кино",
+          "general": "Общие", "entertainment": "Развлекательные", "comedy": "Развлекательные",
+          "kids": "Детские", "animation": "Детские", "family": "Детские",
+          "documentary": "Познавательные", "science": "Познавательные",
+          "education": "Познавательные", "culture": "Культура", "music": "Музыка",
+          "lifestyle": "Лайфстайл", "cooking": "Лайфстайл", "travel": "Лайфстайл",
+          "outdoor": "Лайфстайл", "auto": "Лайфстайл", "religion": "Религия",
+          "business": "Деловые", "legislative": "Государственные", "weather": "Погода"}
+CAT_ORDER = ["Новости", "Кино", "Общие", "Развлекательные", "Познавательные",
+             "Детские", "Музыка", "Культура", "Лайфстайл", "Деловые",
+             "Государственные", "Религия", "Погода", "Прочее"]
+
+
+def category(e):
+    ch = CH.get(base_id(e.tvg_id))
+    if ch and ch.get("categories"):
+        return CAT_RU.get(ch["categories"][0], "Прочее")
+    g = (e.group + " " + e.name).lower()
+    if re.search(r"кино|movie|film|cinema|сериал", g):
+        return "Кино"
+    if re.search(r"детск|kids|мульт|cartoon", g):
+        return "Детские"
+    if re.search(r"познават|discover|history|истор|природ|наука|science|documentary", g):
+        return "Познавательные"
+    if re.search(r"музык|music|муз", g):
+        return "Музыка"
+    if re.search(r"развлек|entertain", g):
+        return "Развлекательные"
+    if re.search(r"новост|news|вести|24\b", g):
+        return "Новости"
+    if re.search(r"культура|culture", g):
+        return "Культура"
+    return "Общие"
+
+
+def write_m3u(path, entries, with_epg=True):
+    lines = ["#EXTM3U" + (f' url-tvg="{EPG_URL}"' if with_epg and EPG_URL else "")]
+    for e in entries:
+        attrs = ""
+        if e.tvg_id:
+            attrs += f' tvg-id="{e.tvg_id}"'
+        logo = e.logo or LOGOS.get(base_id(e.tvg_id), "")
+        if logo:
+            attrs += f' tvg-logo="{logo}"'
+        lines.append(f'#EXTINF:-1{attrs} group-title="{category(e)}",{e.name}')
+        if e.referrer:
+            lines.append(f"#EXTVLCOPT:http-referrer={e.referrer}")
+        if e.ua:
+            lines.append(f"#EXTVLCOPT:http-user-agent={e.ua}")
+        lines.append(e.url)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def save_history(candidates, alive):
+    path = DATA_DIR / "history.json"
+    old = {}
+    if path.exists():
+        try:
+            old = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            old = {}
+    ok_urls = {url_key(e.url) for e in alive}
+    stamp = NOW.strftime("%Y-%m-%d")
+    for e in candidates:
+        k = url_key(e.url)
+        rec = old.get(k, {})
+        rec["name"] = e.name
+        rec["last_check"] = stamp
+        if k in ok_urls:
+            rec["last_ok"] = stamp
+        old[k] = rec
+    limit = (NOW - timedelta(days=45)).strftime("%Y-%m-%d")
+    old = {k: v for k, v in old.items() if v.get("last_check", "") >= limit}
+    path.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# ---------- главный сценарий ----------
+def main():
+    t0 = time.time()
+    stats = {}
+    seed_entries = load_iptv_org()
+
+    hist_entries = []
+    if OUT_FILE.exists():
+        hist_entries = parse_m3u(OUT_FILE.read_text(encoding="utf-8"), "", "history", 5)
+    stats["вчерашние рабочие"] = len(hist_entries)
+
+    manual = load_manual()
+    m_direct, m_repos, m_pages = split_urls(manual)
+    md2, mr2, m_inline = mine_pages(m_pages, limit=500)
+    m_direct += md2
+    m_repos |= mr2
+    stats["ручных источников"] = len(manual)
+
+    links = search_all()
+    direct, repos_web, pages = split_urls(links)
+    more_direct, more_repos, inline = mine_pages(pages)
+    direct += more_direct
+    repos = github_repos(repos_web | more_repos | m_repos, forced=m_repos)
+    gh_manual = github_playlists({k: v for k, v in repos.items() if k in m_repos}, "github ручные")
+    gh_lists = github_playlists({k: v for k, v in repos.items() if k not in m_repos}, "github поиск")
+
+    ordered = ([(u, "manual", 6, True) for u in m_direct]
+               + [(u, "manual", 6, True) for u in gh_manual]
+               + [(u, "seed", 3, False) for u in SEED_PLAYLISTS]
+               + [(u, "github", 3, False) for u in gh_lists[:100]]
+               + [(u, "web", 1, False) for u in direct[:80]])
+    playlist_urls, seen = [], set()
+    for u, src, sc, force in ordered:
+        k = url_key(u)
+        if k not in seen:
+            seen.add(k)
+            playlist_urls.append((u, src, sc, force))
+
+    entries = list(seed_entries) + list(hist_entries)
+    for u, plain in m_inline:
+        entries += parse_m3u(plain, u, "manual", 6)
+    for u, plain in inline:
+        entries += parse_m3u(plain, u, "web", 1)
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for part in pool.map(lambda x: fetch_playlist(*x), playlist_urls):
+            entries += part
+    stats["плейлистов скачано"] = len(playlist_urls)
+    stats["каналов собрано"] = len(entries)
+
+    filtered = [e for e in entries if keep(e)]
+    stats["после фильтра Россия без спорта"] = len(filtered)
+
+    best = {}
+    for e in filtered:
+        e.score += quality_bonus(e)
+        k = url_key(e.url)
+        if k not in best or e.score > best[k].score:
+            best[k] = e
+    candidates = sorted(best.values(), key=lambda e: -e.score)[:MAX_CHECK]
+    stats["уникальных URL на проверку"] = len(candidates)
+    write_m3u(DATA_DIR / "merged.m3u", candidates, with_epg=False)
+
+    alive = asyncio.run(check_all(candidates))
+    stats["живых потоков"] = len(alive)
+
+    by_name = {}
+    for e in sorted(alive, key=lambda x: -x.score):
+        by_name.setdefault(name_key(e.name) or url_key(e.url), e)
+    final = sorted(by_name.values(),
+                   key=lambda e: (CAT_ORDER.index(category(e)) if category(e) in CAT_ORDER else 99,
+                                  e.name.lower()))
+    stats["каналов в checked.m3u"] = len(final)
+
+    write_m3u(OUT_FILE, final)
+    save_history(candidates, alive)
+    stats["минут работы"] = round((time.time() - t0) / 60, 1)
+    report = "\n".join(f"{k}: {v}" for k, v in stats.items())
+    (DATA_DIR / "report.txt").write_text(report + "\n", encoding="utf-8")
+    log("готово\n" + report)
+
+
+if __name__ == "__main__":
+    main()
