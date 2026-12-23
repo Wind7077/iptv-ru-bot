@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Ежедневный сборщик российских IPTV-каналов для GitHub Actions.
-Поиск (Google -> Yandex -> DuckDuckGo -> Bing -> ddgs -> Mojeek)
+Поиск (Google -> Yandex -> DuckDuckGo -> Bing -> ddgs -> Mojeek) с VLESS-прокси
 + GitHub API + доверенные источники + ручные sources.txt
 -> фильтр "Россия, без спорта и радио" -> проверка потоков -> checked.m3u.
 """
@@ -10,6 +10,7 @@
 import asyncio
 import json
 import os
+import random
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -22,24 +23,26 @@ from urllib.parse import (parse_qs, parse_qsl, quote, unquote, urlencode,
 
 import aiohttp
 import requests
+import yaml
 from bs4 import BeautifulSoup
 
 # --- настройки (меняются через переменные окружения) ---
-DAYS_FRESH = int(os.getenv("DAYS_FRESH", "31"))     # листы старше этого срока отбрасываем
-RESULTS_PER_QUERY = 15                              # первые 15 результатов на запрос
-MAX_CHECK = int(os.getenv("MAX_CHECK", "4000"))     # потолок каналов на проверку за прогон
-CONCURRENCY = int(os.getenv("CONCURRENCY", "25"))   # одновременных проверок
-TIMEOUT = int(os.getenv("TIMEOUT", "12"))           # таймаут одной проверки, сек
-STRICT_RU = os.getenv("STRICT_RU", "0") == "1"      # 1 = только каналы с подтвержденной страной RU
+DAYS_FRESH = int(os.getenv("DAYS_FRESH", "31"))
+RESULTS_PER_QUERY = 15
+MAX_CHECK = int(os.getenv("MAX_CHECK", "4000"))
+CONCURRENCY = int(os.getenv("CONCURRENCY", "25"))
+TIMEOUT = int(os.getenv("TIMEOUT", "12"))
+STRICT_RU = os.getenv("STRICT_RU", "0") == "1"
 EXCLUDE_SHOP = os.getenv("EXCLUDE_SHOP", "1") == "1"
-PROXY = os.getenv("PROXY_URL") or None              # российский прокси, см. README
+PROXY = os.getenv("PROXY_URL") or None
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
 EPG_URL = os.getenv("EPG_URL",
                     "https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz")
 
 OUT_FILE = Path("checked.m3u")
 DATA_DIR = Path("data")
-MANUAL_FILE = Path("sources.txt")                   # ручные источники, читаются всегда
+MANUAL_FILE = Path("sources.txt")
+CONFIG_FILE = Path("config.yaml")
 DATA_DIR.mkdir(exist_ok=True)
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(days=DAYS_FRESH)
@@ -92,6 +95,75 @@ class Entry:
     score: int = 1
 
 
+# ---------- VLESS прокси для обхода капч поисковиков ----------
+PROXY_LIST = []
+PROXY_LAST_LOAD = 0
+PROXY_CACHE_TTL = 3600
+
+
+def load_proxy_list():
+    """Загружает список VLESS-прокси из конфига."""
+    global PROXY_LIST, PROXY_LAST_LOAD
+    
+    if not CONFIG_FILE.exists():
+        return []
+    
+    now = time.time()
+    if PROXY_LIST and (now - PROXY_LAST_LOAD) < PROXY_CACHE_TTL:
+        return PROXY_LIST
+    
+    try:
+        cfg = yaml.safe_load(CONFIG_FILE.read_text(encoding="utf-8"))
+        search_cfg = cfg.get("search", {})
+        if not search_cfg.get("vless_enabled"):
+            return []
+        
+        source = search_cfg.get("vless_source", "")
+        if not source:
+            return []
+        
+        r = requests.get(source, timeout=10)
+        if r.status_code == 200:
+            lines = [l.strip() for l in r.text.splitlines() if l.strip() and not l.startswith("#")]
+            PROXY_LIST = lines
+            PROXY_LAST_LOAD = now
+            log(f"Загружено {len(PROXY_LIST)} прокси")
+        else:
+            log(f"Не удалось загрузить прокси: HTTP {r.status_code}")
+    except Exception as e:
+        log(f"Ошибка загрузки прокси: {e}")
+    
+    return PROXY_LIST
+
+
+def get_random_proxy():
+    """Возвращает случайный прокси из списка."""
+    proxies = load_proxy_list()
+    if not proxies:
+        return None
+    return random.choice(proxies)
+
+
+def parse_vless_proxy(proxy_str):
+    """Преобразует VLESS-строку в формат для requests."""
+    if not proxy_str:
+        return None
+    
+    if proxy_str.startswith(("socks5://", "http://", "https://")):
+        return proxy_str
+    
+    if proxy_str.startswith("vless://"):
+        try:
+            rest = proxy_str[8:]
+            uuid_part, host_part = rest.split("@", 1)
+            host_port = host_part.split("?")[0]
+            return f"socks5://{host_port}"
+        except Exception:
+            return None
+    
+    return None
+
+
 # ---------- ручные источники ----------
 def load_manual():
     urls = []
@@ -112,11 +184,33 @@ class EngineBlocked(Exception):
     pass
 
 
-def _get(url, params=None, timeout=20):
-    proxies = {"http": PROXY, "https": PROXY} if PROXY else None
-    return requests.get(url, params=params, timeout=timeout, proxies=proxies,
-                        headers={"User-Agent": BROWSER_UA,
-                                 "Accept-Language": "ru,en;q=0.8"})
+def _get(url, params=None, timeout=20, use_proxy=True):
+    """HTTP GET с опциональным использованием VLESS-прокси."""
+    proxies = None
+    
+    if use_proxy and load_proxy_list():
+        proxy_str = get_random_proxy()
+        proxy_url = parse_vless_proxy(proxy_str)
+        if proxy_url:
+            proxies = {"http": proxy_url, "https": proxy_url}
+            log(f"Используется прокси: {proxy_url[:50]}...")
+    
+    headers = {"User-Agent": BROWSER_UA, "Accept-Language": "ru,en;q=0.8"}
+    
+    for attempt in range(3):
+        try:
+            r = requests.get(url, params=params, timeout=timeout, 
+                           proxies=proxies, headers=headers)
+            return r
+        except Exception as e:
+            if attempt == 2:
+                raise
+            if use_proxy and load_proxy_list():
+                proxy_str = get_random_proxy()
+                proxy_url = parse_vless_proxy(proxy_str)
+                if proxy_url:
+                    proxies = {"http": proxy_url, "https": proxy_url}
+            time.sleep(1)
 
 
 def _clean_links(links):
@@ -134,34 +228,84 @@ def _clean_links(links):
 
 def eng_google(q):
     found = []
+    vless_tries = 5
+    if CONFIG_FILE.exists():
+        cfg = yaml.safe_load(CONFIG_FILE.read_text(encoding="utf-8"))
+        vless_tries = cfg.get("search", {}).get("vless_tries", 5)
+    
     for start in (0, 10):
-        r = _get("https://www.google.com/search",
-                 params={"q": q, "hl": "ru", "gbv": "1", "start": start,
-                         "tbs": "qdr:m", "filter": "0"})
-        low = r.text.lower()
-        if "/sorry/" in r.url or "consent.google" in r.url or "enablejs" in low:
-            raise EngineBlocked("google: капча или JS-стена")
-        soup = BeautifulSoup(r.text, "lxml")
-        for a in soup.select("a[href]"):
-            href = a["href"]
-            if href.startswith("/url?"):
-                qs = parse_qs(urlsplit(href).query)
-                href = (qs.get("q") or qs.get("url") or [""])[0]
-            found.append(href)
-        found = _clean_links(found)
-        if len(found) >= RESULTS_PER_QUERY:
+        success = False
+        for attempt in range(vless_tries):
+            try:
+                r = _get("https://www.google.com/search",
+                         params={"q": q, "hl": "ru", "gbv": "1", "start": start,
+                                 "tbs": "qdr:m", "filter": "0"},
+                         use_proxy=True)
+                
+                low = r.text.lower()
+                if "/sorry/" in r.url or "consent.google" in r.url:
+                    log(f"Google: капча (попытка {attempt + 1}/{vless_tries})")
+                    time.sleep(2)
+                    continue
+                
+                if "enablejs" in low or "unusual traffic" in low:
+                    log(f"Google: блокировка (попытка {attempt + 1}/{vless_tries})")
+                    time.sleep(2)
+                    continue
+                
+                soup = BeautifulSoup(r.text, "lxml")
+                for a in soup.select("a[href]"):
+                    href = a["href"]
+                    if href.startswith("/url?"):
+                        qs = parse_qs(urlsplit(href).query)
+                        href = (qs.get("q") or qs.get("url") or [""])[0]
+                    found.append(href)
+                
+                found = _clean_links(found)
+                if len(found) >= RESULTS_PER_QUERY:
+                    success = True
+                    break
+            except Exception as e:
+                log(f"Google: ошибка {type(e).__name__} (попытка {attempt + 1}/{vless_tries})")
+                time.sleep(1)
+        
+        if success:
             break
         time.sleep(1)
+    
     return found[:RESULTS_PER_QUERY]
 
 
 def eng_yandex(q):
-    r = _get("https://yandex.ru/search/", params={"text": q, "lr": "213", "within": "77"})
-    if "captcha" in r.url.lower() or "smartcaptcha" in r.text.lower():
-        raise EngineBlocked("yandex: капча")
-    soup = BeautifulSoup(r.text, "lxml")
-    links = [a.get("href", "") for a in soup.select("li.serp-item a[href^='http']")]
-    return _clean_links(links)[:RESULTS_PER_QUERY]
+    found = []
+    vless_tries = 5
+    if CONFIG_FILE.exists():
+        cfg = yaml.safe_load(CONFIG_FILE.read_text(encoding="utf-8"))
+        vless_tries = cfg.get("search", {}).get("vless_tries", 5)
+    
+    for attempt in range(vless_tries):
+        try:
+            r = _get("https://yandex.ru/search/",
+                     params={"text": q, "lr": "213", "within": "77"},
+                     use_proxy=True)
+            
+            low = r.text.lower()
+            if "captcha" in r.url.lower() or "smartcaptcha" in low or "showcaptcha" in r.url.lower():
+                log(f"Yandex: капча (попытка {attempt + 1}/{vless_tries})")
+                time.sleep(2)
+                continue
+            
+            soup = BeautifulSoup(r.text, "lxml")
+            links = [a.get("href", "") for a in soup.select("li.serp-item a[href^='http']")]
+            found = _clean_links(links)[:RESULTS_PER_QUERY]
+            
+            if found:
+                break
+        except Exception as e:
+            log(f"Yandex: ошибка {type(e).__name__} (попытка {attempt + 1}/{vless_tries})")
+            time.sleep(1)
+    
+    return found
 
 
 def eng_ddg_html(q):
@@ -179,14 +323,36 @@ def eng_ddg_html(q):
 
 
 def eng_bing(q):
-    r = _get("https://www.bing.com/search",
-             params={"q": q, "count": "20", "setlang": "ru",
-                     "qft": " filterui:age-lt43200"})
-    soup = BeautifulSoup(r.text, "lxml")
-    links = [a.get("href", "") for a in soup.select("li.b_algo h2 a[href]")]
-    if not links and ("captcha" in r.url.lower() or "challenge" in r.url.lower()):
-        raise EngineBlocked("bing: капча")
-    return _clean_links(links)[:RESULTS_PER_QUERY]
+    found = []
+    vless_tries = 5
+    if CONFIG_FILE.exists():
+        cfg = yaml.safe_load(CONFIG_FILE.read_text(encoding="utf-8"))
+        vless_tries = cfg.get("search", {}).get("vless_tries", 5)
+    
+    for attempt in range(vless_tries):
+        try:
+            r = _get("https://www.bing.com/search",
+                     params={"q": q, "count": "20", "setlang": "ru",
+                             "qft": " filterui:age-lt43200"},
+                     use_proxy=True)
+            
+            low = r.text.lower()
+            if "captcha" in r.url.lower() or "challenge" in r.url.lower():
+                log(f"Bing: капча (попытка {attempt + 1}/{vless_tries})")
+                time.sleep(2)
+                continue
+            
+            soup = BeautifulSoup(r.text, "lxml")
+            links = [a.get("href", "") for a in soup.select("li.b_algo h2 a[href]")]
+            found = _clean_links(links)[:RESULTS_PER_QUERY]
+            
+            if found:
+                break
+        except Exception as e:
+            log(f"Bing: ошибка {type(e).__name__} (попытка {attempt + 1}/{vless_tries})")
+            time.sleep(1)
+    
+    return found
 
 
 def eng_ddgs(q):
@@ -521,12 +687,10 @@ def keep(e):
         return False
     if EXCLUDE_SHOP and SHOP_RE.search(text):
         return False
-    # Фильтр радио
     if RADIO_RE.search(text):
         return False
     if RADIO_RE.search(e.tvg_id):
         return False
-    # Фильтр номерных каналов из подозрительных источников
     if re.match(r"Канал \d+$", e.name) and "kinopremiera" in e.tvg_id:
         return False
     ch = CH.get(base_id(e.tvg_id))
@@ -544,11 +708,8 @@ def url_key(u):
 
 def name_key(n):
     n = n.lower()
-    # Убираем пометки качества
     n = re.sub(r"\b(fhd|hd|sd|uhd|4k|hevc|h265|h264|1080p?|720p?|576p?|orig)\b|\+\d+", " ", n)
-    # Убираем метки доступности
     n = re.sub(r"\[geo-blocked\]|\[not 24/7\]|\(1080p\)|\(720p\)|\(sd\)", "", n)
-    # Убираем пунктуацию и лишние пробелы
     n = re.sub(r"[^a-zа-яё0-9]+", "", n)
     return n
 
@@ -784,7 +945,6 @@ def main():
     alive = asyncio.run(check_all(candidates))
     stats["живых потоков"] = len(alive)
 
-    # Убираем дубликаты по имени
     final = dedup_by_name(alive)
     final = sorted(final,
                    key=lambda e: (CAT_ORDER.index(category(e)) if category(e) in CAT_ORDER else 99,
