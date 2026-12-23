@@ -102,7 +102,6 @@ PROXY_CACHE_TTL = 3600
 
 
 def load_proxy_list():
-    """Загружает список VLESS-прокси из конфига."""
     global PROXY_LIST, PROXY_LAST_LOAD
     
     if not CONFIG_FILE.exists():
@@ -137,7 +136,6 @@ def load_proxy_list():
 
 
 def get_random_proxy():
-    """Возвращает случайный прокси из списка."""
     proxies = load_proxy_list()
     if not proxies:
         return None
@@ -145,7 +143,6 @@ def get_random_proxy():
 
 
 def parse_vless_proxy(proxy_str):
-    """Преобразует VLESS-строку в формат для requests."""
     if not proxy_str:
         return None
     
@@ -185,7 +182,6 @@ class EngineBlocked(Exception):
 
 
 def _get(url, params=None, timeout=20, use_proxy=True):
-    """HTTP GET с опциональным использованием VLESS-прокси."""
     proxies = None
     
     if use_proxy and load_proxy_list():
@@ -454,7 +450,7 @@ def mine_pages(pages, limit=35):
     return direct, repos, inline
 
 
-# ---------- GitHub API: только свежие репозитории ----------
+# ---------- GitHub API ----------
 def gh_get(path, params=None):
     h = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
     if GITHUB_TOKEN:
@@ -629,7 +625,7 @@ def fetch_playlist(url, source, score, force=False):
         return []
 
 
-# ---------- фильтр: Россия, без спорта и радио ----------
+# ---------- фильтр ----------
 SPORT_RE = re.compile(
     r"спорт|sport|матч|match\b|футбол|football|хоккей|hockey|теннис|tennis|"
     r"баскетбол|basketball|волейбол|volleyball|бокс|boxing|боец|fight\b|ufc|mma\b|"
@@ -715,7 +711,6 @@ def name_key(n):
 
 
 def dedup_by_name(entries):
-    """Убирает дубликаты по очищенному имени, оставляя лучший score."""
     seen = {}
     for e in sorted(entries, key=lambda x: -x.score):
         key = name_key(e.name)
