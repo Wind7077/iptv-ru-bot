@@ -1,0 +1,5 @@
+search:
+  vless_enabled: true
+  vless_source: "https://raw.githubusercontent.com/Wind7077/tg-poxies-scan/refs/heads/main/proxy-all.txt"
+  vless_tries: 5
+  vless_timeout: 15
