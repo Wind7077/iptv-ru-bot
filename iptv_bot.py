@@ -4,7 +4,7 @@
 Ежедневный сборщик российских IPTV-каналов для GitHub Actions.
 Поиск (Google -> Yandex -> DuckDuckGo -> Bing -> ddgs -> Mojeek)
 + GitHub API + доверенные источники + ручные sources.txt
--> фильтр "Россия, без спорта" -> проверка потоков -> checked.m3u.
+-> фильтр "Россия, без спорта и радио" -> проверка потоков -> checked.m3u.
 """
 
 import asyncio
@@ -134,10 +134,10 @@ def _clean_links(links):
 
 def eng_google(q):
     found = []
-    for start in (0, 10):  # num=10 Google больше не поддерживает, листаем через start
+    for start in (0, 10):
         r = _get("https://www.google.com/search",
                  params={"q": q, "hl": "ru", "gbv": "1", "start": start,
-                         "tbs": "qdr:m", "filter": "0"})  # qdr:m = за последний месяц
+                         "tbs": "qdr:m", "filter": "0"})
         low = r.text.lower()
         if "/sorry/" in r.url or "consent.google" in r.url or "enablejs" in low:
             raise EngineBlocked("google: капча или JS-стена")
@@ -181,7 +181,7 @@ def eng_ddg_html(q):
 def eng_bing(q):
     r = _get("https://www.bing.com/search",
              params={"q": q, "count": "20", "setlang": "ru",
-                     "qft": " filterui:age-lt43200"})  # 43200 минут = месяц
+                     "qft": " filterui:age-lt43200"})
     soup = BeautifulSoup(r.text, "lxml")
     links = [a.get("href", "") for a in soup.select("li.b_algo h2 a[href]")]
     if not links and ("captcha" in r.url.lower() or "challenge" in r.url.lower()):
@@ -239,7 +239,7 @@ def search_all():
 
 
 # ---------- разбор найденных ссылок и второй уровень ----------
-M3U_LINK_RE = re.compile(r'https?://[^\s"\'<>\\]+?\.m3u8?(?:\?[^\s"\'<>\\]*)?', re.I)
+M3U_LINK_RE = re.compile(r'https?://[^\s"\'<>]+?\.m3u8?(?:\?[^\s"\'<>]*)?', re.I)
 GH_REPO_RE = re.compile(r"https?://github\.com/([A-Za-z0-9_.\-]+/[A-Za-z0-9_.\-]+)")
 
 
@@ -271,7 +271,7 @@ def mine_pages(pages, limit=35):
     for u in pages[:limit]:
         try:
             if re.match(r"https?://t\.me/(?!s/)\w+", u):
-                u = u.replace("t.me/", "t.me/s/", 1)  # публичная лента канала
+                u = u.replace("t.me/", "t.me/s/", 1)
             r = _get(u, timeout=20)
             ctype = r.headers.get("content-type", "")
             if "html" not in ctype and "text" not in ctype:
@@ -325,7 +325,7 @@ def github_repos(extra, forced=frozenset()):
                 continue
             j = r.json()
             pushed = datetime.fromisoformat(j["pushed_at"].replace("Z", "+00:00"))
-            if pushed >= CUTOFF or full in forced:  # ручные источники берем без фильтра свежести
+            if pushed >= CUTOFF or full in forced:
                 repos[full] = j.get("default_branch") or "master"
         except Exception:
             continue
@@ -452,7 +452,7 @@ def fetch_playlist(url, source, score, force=False):
                     if dt.tzinfo is None:
                         dt = dt.replace(tzinfo=timezone.utc)
                     if dt < CUTOFF - timedelta(days=7):
-                        return []  # лист не обновлялся больше месяца
+                        return []
                 except Exception:
                     pass
         text = r.text
@@ -463,7 +463,7 @@ def fetch_playlist(url, source, score, force=False):
         return []
 
 
-# ---------- фильтр: Россия, без спорта ----------
+# ---------- фильтр: Россия, без спорта и радио ----------
 SPORT_RE = re.compile(
     r"спорт|sport|матч|match\b|футбол|football|хоккей|hockey|теннис|tennis|"
     r"баскетбол|basketball|волейбол|volleyball|бокс|boxing|боец|fight\b|ufc|mma\b|"
@@ -471,6 +471,10 @@ SPORT_RE = re.compile(
     r"экстрим|extreme|конный|старт\b|отрыв", re.I)
 ADULT_RE = re.compile(r"xxx|porn|порно|эротик|erotic|adult|playboy|hustler|brazzers|секс", re.I)
 SHOP_RE = re.compile(r"телемагазин|магазин на диване|shopping|shop\b|ювелир|qvc\b|hsn\b", re.I)
+RADIO_RE = re.compile(
+    r"радио|radio\b|fm\b|am\b|вещание|эфир|frequency|"
+    r"вести fm|говори[т]? москва|эхо москвы|маяк|серебряный дождь|наше радио|"
+    r"европа плюс|хит fm|русское радио|ретро fm|авторадио|юмор fm|энергия", re.I)
 UKR_CHARS = set("іїєґІЇЄҐ")
 OTHER_RE = re.compile(
     r"украин|украї|беларус|belarus|казах|kazakh|moldov|молдов|armen|армян|"
@@ -517,6 +521,14 @@ def keep(e):
         return False
     if EXCLUDE_SHOP and SHOP_RE.search(text):
         return False
+    # Фильтр радио
+    if RADIO_RE.search(text):
+        return False
+    if RADIO_RE.search(e.tvg_id):
+        return False
+    # Фильтр номерных каналов из подозрительных источников
+    if re.match(r"Канал \d+$", e.name) and "kinopremiera" in e.tvg_id:
+        return False
     ch = CH.get(base_id(e.tvg_id))
     if ch and ch.get("is_nsfw"):
         return False
@@ -532,8 +544,23 @@ def url_key(u):
 
 def name_key(n):
     n = n.lower()
-    n = re.sub(r"\b(fhd|hd|sd|uhd|4k|hevc|h265|h264|1080p?|720p?|576p?)\b|\+\d+", " ", n)
-    return re.sub(r"[^a-zа-яё0-9]+", "", n)
+    # Убираем пометки качества
+    n = re.sub(r"\b(fhd|hd|sd|uhd|4k|hevc|h265|h264|1080p?|720p?|576p?|orig)\b|\+\d+", " ", n)
+    # Убираем метки доступности
+    n = re.sub(r"\[geo-blocked\]|\[not 24/7\]|\(1080p\)|\(720p\)|\(sd\)", "", n)
+    # Убираем пунктуацию и лишние пробелы
+    n = re.sub(r"[^a-zа-яё0-9]+", "", n)
+    return n
+
+
+def dedup_by_name(entries):
+    """Убирает дубликаты по очищенному имени, оставляя лучший score."""
+    seen = {}
+    for e in sorted(entries, key=lambda x: -x.score):
+        key = name_key(e.name)
+        if key not in seen or e.score > seen[key].score:
+            seen[key] = e
+    return list(seen.values())
 
 
 def quality_bonus(e):
@@ -556,7 +583,7 @@ async def stream_ok(session, url, headers, depth=0):
             return False
         head = chunk.lstrip()[:200].lower()
         if head.startswith((b"<html", b"<!doctype", b"<?xml", b"{")):
-            return False  # заглушка вместо видео
+            return False
         if b"#extm3u" in chunk[:1024].lower():
             if depth >= 3:
                 return False
@@ -574,7 +601,7 @@ async def stream_ok(session, url, headers, depth=0):
                     return False
                 data = await sr.content.read(32768)
                 return len(data) > 0 and not data.lstrip()[:15].lower().startswith(b"<html")
-        return len(chunk) >= 512  # прямой бинарный поток (ts и подобное)
+        return len(chunk) >= 512
 
 
 async def check_entry(e, sem, host_sems, session):
@@ -742,7 +769,7 @@ def main():
     stats["каналов собрано"] = len(entries)
 
     filtered = [e for e in entries if keep(e)]
-    stats["после фильтра Россия без спорта"] = len(filtered)
+    stats["после фильтра Россия без спорта и радио"] = len(filtered)
 
     best = {}
     for e in filtered:
@@ -757,10 +784,9 @@ def main():
     alive = asyncio.run(check_all(candidates))
     stats["живых потоков"] = len(alive)
 
-    by_name = {}
-    for e in sorted(alive, key=lambda x: -x.score):
-        by_name.setdefault(name_key(e.name) or url_key(e.url), e)
-    final = sorted(by_name.values(),
+    # Убираем дубликаты по имени
+    final = dedup_by_name(alive)
+    final = sorted(final,
                    key=lambda e: (CAT_ORDER.index(category(e)) if category(e) in CAT_ORDER else 99,
                                   e.name.lower()))
     stats["каналов в checked.m3u"] = len(final)
