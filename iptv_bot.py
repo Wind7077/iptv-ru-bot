@@ -13,6 +13,8 @@ import os
 import random
 import re
 import shutil
+import subprocess
+import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
@@ -34,9 +36,30 @@ MAX_CHECK = int(os.getenv("MAX_CHECK", "4000"))
 CONCURRENCY = int(os.getenv("CONCURRENCY", "25"))
 TIMEOUT = int(os.getenv("TIMEOUT", "12"))
 FFMPEG = shutil.which(os.getenv("FFMPEG_PATH", "ffmpeg"))
+TESSERACT = shutil.which(os.getenv("TESSERACT_PATH", "tesseract"))
 FFMPEG_SECONDS = 3
 FFMPEG_TIMEOUT = 12
 FFMPEG_CONCURRENCY = 4
+OCR_SAMPLE_SECONDS = 3
+OCR_TIMEOUT = 10
+SUBSCRIPTION_NOTICE_RE = re.compile(
+    r"(?:"
+    r"подписк.{0,160}(?:продл(?:ить|ите|и|ения|ение|евать)|продл(?!ен)\b|"
+    r"проди\w{0,8}|оплат(?:ить|ите|у)|не\s*оплач\w*|"
+    r"оплат.{0,40}(?:не прош|не удалось|ошибк|не выполн)|"
+    r"(?:не удалось|ошибк|не прош).{0,40}оплат|истек\w*|законч\w*|забыли)|"
+    r"(?:продл(?:ить|ите|и|ения|ение|евать)|продл(?!ен)\b|проди\w{0,8}|"
+    r"оплат(?:ить|ите|у)|не\s*оплач\w*|"
+    r"оплат.{0,40}(?:не прош|не удалось|ошибк|не выполн)|"
+    r"(?:не удалось|ошибк|не прош).{0,40}оплат|истек\w*|законч\w*|забыли)"
+    r".{0,160}подписк|"
+    r"оплат.{0,80}подписк.{0,80}(?:не прош|не удалось|ошибк|не выполн)|"
+    r"(?:не прош|не удалось|ошибк|не выполн).{0,80}оплат.{0,80}подписк|"
+    r"забыли.{0,80}(?:продл|проди|подписк)|"
+    r"subscription.{0,160}(?:renew|expired|payment)|"
+    r"(?:renew|expired|payment).{0,160}subscription"
+    r")",
+    re.I | re.S)
 STRICT_RU = os.getenv("STRICT_RU", "0") == "1"
 EXCLUDE_SHOP = os.getenv("EXCLUDE_SHOP", "1") == "1"
 PROXY = os.getenv("PROXY_URL") or None
@@ -796,6 +819,86 @@ async def video_decodable(url, headers, ffmpeg_sem):
     return process.returncode == 0
 
 
+async def inspect_subscription_screen(url, headers, ffmpeg_sem):
+    ffmpeg_headers = ""
+    for name, value in headers.items():
+        value = str(value).replace("\r", "").replace("\n", "")
+        ffmpeg_headers += f"{name}: {value}\r\n"
+    with tempfile.TemporaryDirectory(prefix="iptv-ocr-") as temp_dir:
+        frame_path = Path(temp_dir) / "frames.jpg"
+        command = [
+            FFMPEG, "-nostdin", "-hide_banner", "-loglevel", "error",
+            "-headers", ffmpeg_headers, "-i", url,
+            "-t", str(OCR_SAMPLE_SECONDS), "-map", "0:v:0",
+            "-vf", "fps=1,scale=480:-2,tile=3x1", "-frames:v", "1",
+            "-q:v", "4", "-an", "-sn", "-dn", str(frame_path),
+        ]
+
+        async with ffmpeg_sem:
+            process = await asyncio.create_subprocess_exec(
+                *command,
+                stdout=asyncio.subprocess.DEVNULL,
+                stderr=asyncio.subprocess.PIPE)
+            try:
+                _, stderr = await asyncio.wait_for(
+                    process.communicate(), timeout=FFMPEG_TIMEOUT)
+            except asyncio.TimeoutError:
+                if process.returncode is None:
+                    try:
+                        process.kill()
+                    except ProcessLookupError:
+                        pass
+                await process.communicate()
+                return False, None
+            if process.returncode != 0 or not frame_path.is_file():
+                return False, None
+
+            ocr = None
+            try:
+                ocr = await asyncio.create_subprocess_exec(
+                    TESSERACT, str(frame_path), "stdout", "-l", "rus+eng",
+                    "--psm", "11",
+                    stdout=asyncio.subprocess.PIPE,
+                    stderr=asyncio.subprocess.PIPE,
+                    env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+                stdout, stderr = await asyncio.wait_for(
+                    ocr.communicate(), timeout=OCR_TIMEOUT)
+                if ocr.returncode != 0:
+                    detail = stderr.decode("utf-8", "replace").strip()
+                    raise RuntimeError(detail or "tesseract exited unsuccessfully")
+            except (OSError, RuntimeError, asyncio.TimeoutError) as exc:
+                if ocr and ocr.returncode is None:
+                    try:
+                        ocr.kill()
+                    except ProcessLookupError:
+                        pass
+                    await ocr.communicate()
+                log(f"OCR: распознавание не удалось для потока ({str(exc)[:120]}), канал оставлен")
+                return True, None
+
+        text = stdout.decode("utf-8", "replace").casefold().replace("ё", "е")
+        text = re.sub(r"\s+", " ", text)
+        return True, bool(SUBSCRIPTION_NOTICE_RE.search(text))
+
+
+def verify_tesseract():
+    if not TESSERACT:
+        raise RuntimeError(
+            "Tesseract не найден. Установите tesseract-ocr и tesseract-ocr-rus.")
+    try:
+        result = subprocess.run(
+            [TESSERACT, "--list-langs"], check=True, capture_output=True,
+            text=True, timeout=10)
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise RuntimeError(f"Не удалось проверить Tesseract: {exc}") from exc
+    languages = set(result.stdout.splitlines())
+    missing = {"eng", "rus"} - languages
+    if missing:
+        raise RuntimeError(
+            "В Tesseract отсутствуют языки: " + ", ".join(sorted(missing)) +
+            ". Установите tesseract-ocr-eng и tesseract-ocr-rus.")
+
+
 async def check_entry(e, sem, host_sems, ffmpeg_sem, session):
     host = urlsplit(e.url).netloc
     hs = host_sems.setdefault(host, asyncio.Semaphore(3))
@@ -807,7 +910,16 @@ async def check_entry(e, sem, host_sems, ffmpeg_sem, session):
         for headers in variants:
             try:
                 if await stream_ok(session, e.url, headers):
-                    return await video_decodable(e.url, headers, ffmpeg_sem)
+                    video_ok, subscription_screen = await inspect_subscription_screen(
+                        e.url, headers, ffmpeg_sem)
+                    if not video_ok:
+                        if not await video_decodable(e.url, headers, ffmpeg_sem):
+                            continue
+                        return True
+                    if subscription_screen:
+                        log(f"исключён экран продления подписки: {e.name}")
+                        return False
+                    return True
             except Exception:
                 pass
             await asyncio.sleep(0.5)
@@ -978,6 +1090,7 @@ def save_history(candidates, alive):
 def main():
     if not FFMPEG:
         raise RuntimeError("FFmpeg не найден. Установите FFmpeg и повторите запуск.")
+    verify_tesseract()
     t0 = time.time()
     stats = {}
     seed_entries = load_iptv_org()
