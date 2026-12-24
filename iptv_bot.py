@@ -638,6 +638,7 @@ SPORT_RE = re.compile(
     r"экстрим|extreme|конный|старт\b|отрыв", re.I)
 ADULT_RE = re.compile(r"xxx|porn|порно|эротик|erotic|adult|playboy|hustler|brazzers|секс", re.I)
 SHOP_RE = re.compile(r"телемагазин|магазин на диване|shopping|shop\b|ювелир|qvc\b|hsn\b", re.I)
+SERIES_RE = re.compile(r"\b(?:сериал(?:ы|а)?|series|serials?)\b", re.I)
 RADIO_RE = re.compile(
     r"радио|radio\b|fm\b|am\b|вещание|эфир|frequency|"
     r"вести fm|говори[т]? москва|эхо москвы|маяк|серебряный дождь|наше радио|"
@@ -877,12 +878,59 @@ GENERAL_CHANNEL_RE = re.compile(
     re.I)
 
 
+def general_channel_family(name):
+    name = name.strip().lower()
+    if re.match(r"^(?:первый(?: канал)?|first channel)\b", name):
+        return "первый канал"
+    if re.match(r"^(?:россия[-\s]?1|russia[-\s]?1)\b", name):
+        return "россия 1"
+    if re.match(r"^(?:нтв|ntv)\b", name):
+        return "нтв"
+    return ""
+
+
+def dedup_channels(entries):
+    chosen = {}
+    for e in entries:
+        family = general_channel_family(e.name) if category(e) == "Общие" else ""
+        key = ("general", family) if family else ("name", name_key(e.name))
+        if family:
+            shifted = bool(re.search(r"\+\s*\d+", e.name))
+            localized = bool(re.search(r"[\[(].+[\])]", e.name))
+            rank = (not shifted, not localized, e.score, quality_bonus(e))
+        else:
+            rank = (e.score, quality_bonus(e))
+        if key not in chosen or rank > chosen[key][0]:
+            chosen[key] = (rank, e)
+    return [item[1] for item in chosen.values()]
+
+
 def keep_requested_channel(e):
+    ch = CH.get(base_id(e.tvg_id))
+    if SERIES_RE.search(e.name + " " + e.group + " " + e.tvg_id):
+        return False
+    if ch and "series" in (ch.get("categories") or []):
+        return False
     channel_category = category(e)
     if channel_category == "Кино":
         return True
     return (channel_category == "Общие"
             and bool(GENERAL_CHANNEL_RE.fullmatch(e.name.strip())))
+
+
+PACKAGE_PREFIXES = (
+    "100%", "ANTENNA", "CineMan", "Liberty", "MM", "VF", "VB",
+    "КАДР", "Кинопремьера", "Кинозалы", "Триколор", "StrahTV",
+)
+
+
+def playlist_group(e):
+    channel_category = category(e)
+    if channel_category == "Кино":
+        for prefix in PACKAGE_PREFIXES:
+            if e.name.casefold().startswith(prefix.casefold()):
+                return f"Кино / {prefix}"
+    return channel_category
 
 
 def write_m3u(path, entries, with_epg=True):
@@ -894,7 +942,7 @@ def write_m3u(path, entries, with_epg=True):
         logo = e.logo or LOGOS.get(base_id(e.tvg_id), "")
         if logo:
             attrs += f' tvg-logo="{logo}"'
-        lines.append(f'#EXTINF:-1{attrs} group-title="{category(e)}",{e.name}')
+        lines.append(f'#EXTINF:-1{attrs} group-title="{playlist_group(e)}",{e.name}')
         if e.referrer:
             lines.append(f"#EXTVLCOPT:http-referrer={e.referrer}")
         if e.ua:
@@ -993,9 +1041,10 @@ def main():
     alive = asyncio.run(check_all(candidates))
     stats["живых потоков"] = len(alive)
 
-    final = dedup_by_name(alive)
+    final = dedup_channels(alive)
     final = sorted(final,
                    key=lambda e: (CAT_ORDER.index(category(e)) if category(e) in CAT_ORDER else 99,
+                                  playlist_group(e).lower(),
                                   e.name.lower()))
     stats["каналов в checked.m3u"] = len(final)
 
