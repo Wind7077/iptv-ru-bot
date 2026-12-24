@@ -13,13 +13,50 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install FFmpeg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect channels
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+        run: python iptv_bot.py collect
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidates
+          path: |
+            data/candidates.json
+            data/run-stats.json
+
+  check:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: candidates
+          path: data
+
+      - name: Install FFmpeg and Tesseract
         run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends ffmpeg tesseract-ocr tesseract-ocr-eng tesseract-ocr-rus
 
       - uses: actions/setup-python@v5
@@ -30,11 +67,44 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Collect and check channels
+      - name: Check channel shard
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROXY_URL: ${{ secrets.PROXY_URL }}
-        run: python iptv_bot.py
+        run: python iptv_bot.py check --shard ${{ matrix.shard }} --shards 4 --output data/alive-${{ matrix.shard }}.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alive-${{ matrix.shard }}
+          path: data/alive-${{ matrix.shard }}.json
+
+  publish:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: candidates
+          path: data
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: alive-*
+          path: data/shards
+          merge-multiple: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build checked playlist
+        run: python iptv_bot.py finalize --shard-dir data/shards --shards 4
 
       - name: Commit checked.m3u
         run: |

@@ -7,6 +7,7 @@
 -> фильтр "Россия, без спорта и радио" -> проверка потоков -> checked.m3u.
 """
 
+import argparse
 import asyncio
 import json
 import os
@@ -17,7 +18,7 @@ import subprocess
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -1105,10 +1106,7 @@ def save_history(candidates, alive):
 
 
 # ---------- главный сценарий ----------
-def main():
-    if not FFMPEG:
-        raise RuntimeError("FFmpeg не найден. Установите FFmpeg и повторите запуск.")
-    verify_tesseract()
+def collect_candidates():
     t0 = time.time()
     stats = {}
     seed_entries = load_iptv_org()
@@ -1168,8 +1166,42 @@ def main():
     candidates = sorted(best.values(), key=lambda e: -e.score)[:MAX_CHECK]
     stats["уникальных URL на проверку"] = len(candidates)
     write_m3u(DATA_DIR / "merged.m3u", candidates, with_epg=False)
+    (DATA_DIR / "candidates.json").write_text(
+        json.dumps([asdict(e) for e in candidates], ensure_ascii=False),
+        encoding="utf-8")
+    (DATA_DIR / "run-stats.json").write_text(
+        json.dumps({"stats": stats, "started_at": t0},
+                   ensure_ascii=False),
+        encoding="utf-8")
+    log("сбор кандидатов завершён\n" +
+        "\n".join(f"{k}: {v}" for k, v in stats.items()))
 
-    alive = asyncio.run(check_all(candidates))
+
+def load_entries(path):
+    return [Entry(**item) for item in json.loads(path.read_text(encoding="utf-8"))]
+
+
+def check_shard(shard, shard_count, output):
+    if not FFMPEG:
+        raise RuntimeError("FFmpeg не найден. Установите FFmpeg и повторите запуск.")
+    verify_tesseract()
+    candidates = load_entries(DATA_DIR / "candidates.json")
+    entries = candidates[shard::shard_count]
+    log(f"проверка части {shard + 1}/{shard_count}: {len(entries)} каналов")
+    alive = asyncio.run(check_all(entries))
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps([asdict(e) for e in alive], ensure_ascii=False),
+                      encoding="utf-8")
+    log(f"часть {shard + 1}/{shard_count} завершена: {len(alive)} живых потоков")
+
+
+def finalize(shard_dir, shard_count):
+    candidates = load_entries(DATA_DIR / "candidates.json")
+    alive = []
+    for shard in range(shard_count):
+        alive.extend(load_entries(shard_dir / f"alive-{shard}.json"))
+    run_stats = json.loads((DATA_DIR / "run-stats.json").read_text(encoding="utf-8"))
+    stats = run_stats["stats"]
     stats["живых потоков"] = len(alive)
 
     final = dedup_channels(alive)
@@ -1181,10 +1213,45 @@ def main():
 
     write_m3u(OUT_FILE, final)
     save_history(candidates, alive)
-    stats["минут работы"] = round((time.time() - t0) / 60, 1)
+    stats["минут работы"] = round((time.time() - run_stats["started_at"]) / 60, 1)
     report = "\n".join(f"{k}: {v}" for k, v in stats.items())
     (DATA_DIR / "report.txt").write_text(report + "\n", encoding="utf-8")
     log("готово\n" + report)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", nargs="?", choices=("collect", "check", "finalize"))
+    parser.add_argument("--shard", type=int)
+    parser.add_argument("--shards", type=int, default=4)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--shard-dir", type=Path, default=DATA_DIR)
+    args = parser.parse_args()
+
+    if args.mode == "collect":
+        collect_candidates()
+    elif args.mode == "check":
+        if args.shard is None or not 0 <= args.shard < args.shards or args.shards < 1:
+            parser.error("--shard must be between 0 and --shards - 1")
+        if args.output is None:
+            parser.error("--output is required in check mode")
+        check_shard(args.shard, args.shards, args.output)
+    elif args.mode == "finalize":
+        if args.shards < 1:
+            parser.error("--shards must be at least 1")
+        finalize(args.shard_dir, args.shards)
+    else:
+        if not FFMPEG:
+            raise RuntimeError("FFmpeg не найден. Установите FFmpeg и повторите запуск.")
+        verify_tesseract()
+        # Keep the original single-process mode for local runs.
+        collect_candidates()
+        candidates = load_entries(DATA_DIR / "candidates.json")
+        alive = asyncio.run(check_all(candidates))
+        (DATA_DIR / "alive-0.json").write_text(
+            json.dumps([asdict(e) for e in alive], ensure_ascii=False),
+            encoding="utf-8")
+        finalize(DATA_DIR, 1)
 
 
 if __name__ == "__main__":
