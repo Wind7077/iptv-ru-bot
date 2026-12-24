@@ -60,6 +60,22 @@ SUBSCRIPTION_NOTICE_RE = re.compile(
     r"(?:renew|expired|payment).{0,160}subscription"
     r")",
     re.I | re.S)
+ACCESS_NOTICE_RE = re.compile(
+    r"(?:"
+    r"(?:недоступ|не\s+доступ).{0,120}(?:канал|террит|подписк|провер)|"
+    r"(?:канал|террит|подписк|провер).{0,120}(?:недоступ|не\s+доступ)|"
+    r"террит.{0,120}(?:недоступ|не\s+доступ|подписк|истек|огранич|заблок)|"
+    r"(?:недоступ|не\s+доступ|подписк|истек|огранич|заблок).{0,120}террит|"
+    r"провер.{0,100}(?:недоступ|не\s+доступ|террит|истек|оплат)|"
+    r"(?:недоступ|не\s+доступ|террит|истек|оплат).{0,100}провер|"
+    r"провер.{0,100}канал.{0,100}(?:недоступ|не\s+доступ|террит|"
+    r"подписк|истек|оплат|огранич|закрыт|заблок)|"
+    r"(?:недоступ|не\s+доступ|террит|подписк|истек|оплат|огранич|"
+    r"закрыт|заблок).{0,100}канал.{0,100}провер|"
+    r"провер.{0,80}доступ.{0,80}канал|"
+    r"канал.{0,80}доступ.{0,80}провер"
+    r")",
+    re.I | re.S)
 STRICT_RU = os.getenv("STRICT_RU", "0") == "1"
 EXCLUDE_SHOP = os.getenv("EXCLUDE_SHOP", "1") == "1"
 PROXY = os.getenv("PROXY_URL") or None
@@ -878,7 +894,9 @@ async def inspect_subscription_screen(url, headers, ffmpeg_sem):
 
         text = stdout.decode("utf-8", "replace").casefold().replace("ё", "е")
         text = re.sub(r"\s+", " ", text)
-        return True, bool(SUBSCRIPTION_NOTICE_RE.search(text))
+        warning = (SUBSCRIPTION_NOTICE_RE.search(text)
+                   or ACCESS_NOTICE_RE.search(text))
+        return True, bool(warning)
 
 
 def verify_tesseract():
