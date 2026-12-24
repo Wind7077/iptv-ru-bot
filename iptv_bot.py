@@ -12,6 +12,7 @@ import json
 import os
 import random
 import re
+import shutil
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
@@ -32,6 +33,10 @@ RESULTS_PER_QUERY = 15
 MAX_CHECK = int(os.getenv("MAX_CHECK", "4000"))
 CONCURRENCY = int(os.getenv("CONCURRENCY", "25"))
 TIMEOUT = int(os.getenv("TIMEOUT", "12"))
+FFMPEG = shutil.which(os.getenv("FFMPEG_PATH", "ffmpeg"))
+FFMPEG_SECONDS = 3
+FFMPEG_TIMEOUT = 12
+FFMPEG_CONCURRENCY = 4
 STRICT_RU = os.getenv("STRICT_RU", "0") == "1"
 EXCLUDE_SHOP = os.getenv("EXCLUDE_SHOP", "1") == "1"
 PROXY = os.getenv("PROXY_URL") or None
@@ -760,7 +765,37 @@ async def stream_ok(session, url, headers, depth=0):
         return len(chunk) >= 512
 
 
-async def check_entry(e, sem, host_sems, session):
+async def video_decodable(url, headers, ffmpeg_sem):
+    ffmpeg_headers = ""
+    for name, value in headers.items():
+        value = str(value).replace("\r", "").replace("\n", "")
+        ffmpeg_headers += f"{name}: {value}\r\n"
+    command = [
+        FFMPEG, "-nostdin", "-hide_banner", "-loglevel", "error",
+        "-headers", ffmpeg_headers, "-i", url,
+        "-t", str(FFMPEG_SECONDS), "-map", "0:v:0",
+        "-an", "-sn", "-dn", "-f", "null", "-",
+    ]
+
+    async with ffmpeg_sem:
+        process = await asyncio.create_subprocess_exec(
+            *command,
+            stdout=asyncio.subprocess.DEVNULL,
+            stderr=asyncio.subprocess.DEVNULL)
+        try:
+            await asyncio.wait_for(process.wait(), timeout=FFMPEG_TIMEOUT)
+        except asyncio.TimeoutError:
+            if process.returncode is None:
+                try:
+                    process.kill()
+                except ProcessLookupError:
+                    pass
+            await process.wait()
+            return False
+    return process.returncode == 0
+
+
+async def check_entry(e, sem, host_sems, ffmpeg_sem, session):
     host = urlsplit(e.url).netloc
     hs = host_sems.setdefault(host, asyncio.Semaphore(3))
     async with sem, hs:
@@ -771,7 +806,7 @@ async def check_entry(e, sem, host_sems, session):
         for headers in variants:
             try:
                 if await stream_ok(session, e.url, headers):
-                    return True
+                    return await video_decodable(e.url, headers, ffmpeg_sem)
             except Exception:
                 pass
             await asyncio.sleep(0.5)
@@ -780,6 +815,7 @@ async def check_entry(e, sem, host_sems, session):
 
 async def check_all(entries):
     sem = asyncio.Semaphore(CONCURRENCY)
+    ffmpeg_sem = asyncio.Semaphore(FFMPEG_CONCURRENCY)
     host_sems = {}
     done = 0
     timeout = aiohttp.ClientTimeout(total=TIMEOUT)
@@ -787,7 +823,7 @@ async def check_all(entries):
 
     async def worker(e):
         nonlocal done
-        ok = await check_entry(e, sem, host_sems, session)
+        ok = await check_entry(e, sem, host_sems, ffmpeg_sem, session)
         done += 1
         if done % 200 == 0:
             log(f"проверка: {done}/{len(entries)}")
@@ -834,6 +870,21 @@ def category(e):
     return "Общие"
 
 
+GENERAL_CHANNEL_RE = re.compile(
+    r"^(?:первый(?: канал)?|россия[-\s]?1|russia[-\s]?1|нтв|ntv)"
+    r"(?:\s+(?:[+-]\d+|hd|sd|fhd|uhd|4k|50|60|европа|europe|"
+    r"\([^)]*\)|\[[^]]*\]))*$",
+    re.I)
+
+
+def keep_requested_channel(e):
+    channel_category = category(e)
+    if channel_category == "Кино":
+        return True
+    return (channel_category == "Общие"
+            and bool(GENERAL_CHANNEL_RE.fullmatch(e.name.strip())))
+
+
 def write_m3u(path, entries, with_epg=True):
     lines = ["#EXTM3U" + (f' url-tvg="{EPG_URL}"' if with_epg and EPG_URL else "")]
     for e in entries:
@@ -877,6 +928,8 @@ def save_history(candidates, alive):
 
 # ---------- главный сценарий ----------
 def main():
+    if not FFMPEG:
+        raise RuntimeError("FFmpeg не найден. Установите FFmpeg и повторите запуск.")
     t0 = time.time()
     stats = {}
     seed_entries = load_iptv_org()
@@ -924,8 +977,8 @@ def main():
     stats["плейлистов скачано"] = len(playlist_urls)
     stats["каналов собрано"] = len(entries)
 
-    filtered = [e for e in entries if keep(e)]
-    stats["после фильтра Россия без спорта и радио"] = len(filtered)
+    filtered = [e for e in entries if keep(e) and keep_requested_channel(e)]
+    stats["после фильтра Россия, кино и выбранные общие каналы"] = len(filtered)
 
     best = {}
     for e in filtered:
