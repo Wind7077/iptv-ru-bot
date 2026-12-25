@@ -77,6 +77,20 @@ ACCESS_NOTICE_RE = re.compile(
     r"канал.{0,80}доступ.{0,80}провер"
     r")",
     re.I | re.S)
+PACKAGE_ACCESS_NOTICE_RE = re.compile(
+    r"(?:оплат\w*|подключ\w*|активир\w*|приобрест\w*|пополн\w*).{0,100}"
+    r"(?:пакет\w*|подписк\w*|канал\w*|просмотр\w*|услуг\w*|доступ\w*)|"
+    r"(?:пакет\w*|подписк\w*|канал\w*|просмотр\w*|услуг\w*|доступ\w*).{0,100}"
+    r"(?:оплат\w*|подключ\w*|активир\w*|приобрест\w*|пополн\w*)|"
+    r"(?:закодир\w*|кодир\w*).{0,100}(?:канал\w*|пакет\w*|подписк\w*)|"
+    r"(?:канал\w*|пакет\w*|подписк\w*).{0,100}(?:закодир\w*|кодир\w*)",
+    re.I | re.S)
+TRICOLOR_ACCESS_NOTICE_RE = re.compile(
+    r"(?:триколор|tricolor).{0,120}"
+    r"(?:оплат\w*|подключ\w*|подписк\w*|пакет\w*|закодир\w*|кодир\w*|доступ\w*)|"
+    r"(?:оплат\w*|подключ\w*|подписк\w*|пакет\w*|закодир\w*|кодир\w*|доступ\w*).{0,120}"
+    r"(?:триколор|tricolor)",
+    re.I | re.S)
 STRICT_RU = os.getenv("STRICT_RU", "0") == "1"
 EXCLUDE_SHOP = os.getenv("EXCLUDE_SHOP", "1") == "1"
 PROXY = os.getenv("PROXY_URL") or None
@@ -895,9 +909,14 @@ async def inspect_subscription_screen(url, headers, ffmpeg_sem):
 
         text = stdout.decode("utf-8", "replace").casefold().replace("ё", "е")
         text = re.sub(r"\s+", " ", text)
-        warning = (SUBSCRIPTION_NOTICE_RE.search(text)
-                   or ACCESS_NOTICE_RE.search(text))
-        return True, bool(warning)
+        return True, has_access_notice(text)
+
+
+def has_access_notice(text):
+    return bool(SUBSCRIPTION_NOTICE_RE.search(text)
+                or ACCESS_NOTICE_RE.search(text)
+                or PACKAGE_ACCESS_NOTICE_RE.search(text)
+                or TRICOLOR_ACCESS_NOTICE_RE.search(text))
 
 
 def verify_tesseract():
@@ -1053,18 +1072,33 @@ PACKAGE_PREFIXES = (
     "100%", "ANTENNA", "CineMan", "Liberty", "MM", "VF", "VB",
     "КАДР", "Кинопремьера", "Кинозалы", "Триколор", "StrahTV",
 )
+NTV_PLUS_CHANNEL_RE = re.compile(
+    r"^(?:кинопремьера|кинохит|киномикс|киносвидание|мужское\s+кино|"
+    r"киносемья|кинокомедия|киносерия|киноужас|кино\s*тв)\b",
+    re.I)
 
 
-def playlist_group(e):
+def channel_memory_key(e):
+    channel_id = base_id(e.tvg_id).strip().casefold()
+    if channel_id:
+        return f"id:{channel_id}"
+    return f"name:{name_key(e.name)}"
+
+
+def playlist_group(e, new_channel_keys=None):
+    if new_channel_keys and channel_memory_key(e) in new_channel_keys:
+        return "Новые каналы"
     channel_category = category(e)
     if channel_category == "Кино":
+        if NTV_PLUS_CHANNEL_RE.match(e.name.strip()):
+            return "НТВ+"
         for prefix in PACKAGE_PREFIXES:
             if e.name.casefold().startswith(prefix.casefold()):
                 return f"Кино / {prefix}"
     return channel_category
 
 
-def write_m3u(path, entries, with_epg=True):
+def write_m3u(path, entries, with_epg=True, new_channel_keys=None):
     lines = ["#EXTM3U" + (f' url-tvg="{EPG_URL}"' if with_epg and EPG_URL else "")]
     for e in entries:
         attrs = ""
@@ -1073,13 +1107,40 @@ def write_m3u(path, entries, with_epg=True):
         logo = e.logo or LOGOS.get(base_id(e.tvg_id), "")
         if logo:
             attrs += f' tvg-logo="{logo}"'
-        lines.append(f'#EXTINF:-1{attrs} group-title="{playlist_group(e)}",{e.name}')
+        lines.append(
+            f'#EXTINF:-1{attrs} group-title="{playlist_group(e, new_channel_keys)}",{e.name}')
         if e.referrer:
             lines.append(f"#EXTVLCOPT:http-referrer={e.referrer}")
         if e.ua:
             lines.append(f"#EXTVLCOPT:http-user-agent={e.ua}")
         lines.append(e.url)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def load_channel_memory():
+    path = DATA_DIR / "channels.json"
+    if path.exists():
+        memory = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(memory, dict):
+            raise ValueError(f"Некорректный формат памяти каналов: {path}")
+        return memory
+
+    memory = {}
+    if OUT_FILE.exists():
+        previous = parse_m3u(OUT_FILE.read_text(encoding="utf-8"), "", "history", 5)
+        for e in previous:
+            memory[channel_memory_key(e)] = {
+                "name": e.name,
+                "first_seen": "baseline",
+                "last_seen": "baseline",
+            }
+    return memory
+
+
+def save_channel_memory(memory):
+    path = DATA_DIR / "channels.json"
+    path.write_text(json.dumps(memory, ensure_ascii=False, indent=1) + "\n",
+                    encoding="utf-8")
 
 
 def save_history(candidates, alive):
@@ -1205,13 +1266,26 @@ def finalize(shard_dir, shard_count):
     stats["живых потоков"] = len(alive)
 
     final = dedup_channels(alive)
+    channel_memory = load_channel_memory()
+    new_channel_keys = {
+        channel_memory_key(e) for e in final
+        if channel_memory_key(e) not in channel_memory
+    }
+    stamp = NOW.strftime("%Y-%m-%d")
+    for e in final:
+        key = channel_memory_key(e)
+        record = channel_memory.setdefault(
+            key, {"name": e.name, "first_seen": stamp})
+        record["name"] = e.name
+        record["last_seen"] = stamp
     final = sorted(final,
                    key=lambda e: (CAT_ORDER.index(category(e)) if category(e) in CAT_ORDER else 99,
-                                  playlist_group(e).lower(),
+                                  playlist_group(e, new_channel_keys).lower(),
                                   e.name.lower()))
     stats["каналов в checked.m3u"] = len(final)
 
-    write_m3u(OUT_FILE, final)
+    write_m3u(OUT_FILE, final, new_channel_keys=new_channel_keys)
+    save_channel_memory(channel_memory)
     save_history(candidates, alive)
     stats["минут работы"] = round((time.time() - run_stats["started_at"]) / 60, 1)
     report = "\n".join(f"{k}: {v}" for k, v in stats.items())

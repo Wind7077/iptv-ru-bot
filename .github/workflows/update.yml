@@ -110,7 +110,7 @@ jobs:
         run: |
           git config user.name "iptv-bot"
           git config user.email "actions@github.com"
-          git add checked.m3u data/history.json
+          git add checked.m3u data/history.json data/channels.json
           if ! git diff --cached --quiet; then
             git commit -m "auto: checked.m3u $(date -u +%F)"
             git fetch origin main
