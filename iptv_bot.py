@@ -32,7 +32,7 @@ from bs4 import BeautifulSoup
 
 # --- настройки (меняются через переменные окружения) ---
 DAYS_FRESH = int(os.getenv("DAYS_FRESH", "31"))
-RESULTS_PER_QUERY = 15
+RESULTS_PER_QUERY = 7
 MAX_CHECK = int(os.getenv("MAX_CHECK", "4000"))
 CONCURRENCY = int(os.getenv("CONCURRENCY", "25"))
 TIMEOUT = int(os.getenv("TIMEOUT", "12"))
@@ -693,6 +693,11 @@ SPORT_RE = re.compile(
 ADULT_RE = re.compile(r"xxx|porn|порно|эротик|erotic|adult|playboy|hustler|brazzers|секс", re.I)
 SHOP_RE = re.compile(r"телемагазин|магазин на диване|shopping|shop\b|ювелир|qvc\b|hsn\b", re.I)
 SERIES_RE = re.compile(r"\b(?:сериал(?:ы|а)?|series|serials?)\b", re.I)
+INDIAN_ASIAN_RE = re.compile(
+    r"индийск|india\b|indian\b|indiysk|indiisk|hindi\b|болливуд|bollywood|азиат|"
+    r"(?<![а-яё])ази[яи](?![а-яё])|asian\b|asia\b|"
+    r"дорам|dorama|аниме|anime\b|китай|china\b|chinese\b|япон|japan\b|"
+    r"japanese\b|коре[яй]|korean\b", re.I)
 RADIO_RE = re.compile(
     r"радио|radio\b|fm\b|am\b|вещание|эфир|frequency|"
     r"вести fm|говори[т]? москва|эхо москвы|маяк|серебряный дождь|наше радио|"
@@ -738,7 +743,9 @@ def is_ru(e):
 
 
 def keep(e):
-    text = e.name + " " + e.group
+    text = e.name + " " + e.group + " " + e.tvg_id
+    if INDIAN_ASIAN_RE.search(text):
+        return False
     if SPORT_RE.search(text) or ADULT_RE.search(text):
         return False
     if EXCLUDE_SHOP and SHOP_RE.search(text):
@@ -1057,12 +1064,14 @@ def dedup_channels(entries):
 
 def keep_requested_channel(e):
     ch = CH.get(base_id(e.tvg_id))
-    if SERIES_RE.search(e.name + " " + e.group + " " + e.tvg_id):
+    is_ntv_plus = is_ntv_plus_channel(e.name)
+    if not is_ntv_plus and SERIES_RE.search(
+            e.name + " " + e.group + " " + e.tvg_id):
         return False
-    if ch and "series" in (ch.get("categories") or []):
+    if not is_ntv_plus and ch and "series" in (ch.get("categories") or []):
         return False
     channel_category = category(e)
-    if channel_category == "Кино":
+    if is_ntv_plus or channel_category == "Кино":
         return True
     return (channel_category == "Общие"
             and bool(GENERAL_CHANNEL_RE.fullmatch(e.name.strip())))
@@ -1074,8 +1083,25 @@ PACKAGE_PREFIXES = (
 )
 NTV_PLUS_CHANNEL_RE = re.compile(
     r"^(?:кинопремьера|кинохит|киномикс|киносвидание|мужское\s+кино|"
-    r"киносемья|кинокомедия|киносерия|киноужас|кино\s*тв)\b",
+    r"киносемья|кинокомедия|киносерия|кино\s*ужас|кино\s*тв|"
+    r"наше\s+новое\s+кино|родное\s+кино|настоящее\s+страшное\s+телевидение|"
+    r"нств|нтв\s+хит|нтв\s+сериал)$",
     re.I)
+CHANNEL_QUALITY_SUFFIX_RE = re.compile(
+    r"\s*(?:[-–—]\s*)?(?:fhd|uhd|hd|sd|4k|1080p?|720p|orig(?:inal)?)\s*$",
+    re.I)
+CHANNEL_ALIAS_SUFFIX_RE = re.compile(r"\s*\(нств\)\s*$", re.I)
+
+
+def is_ntv_plus_channel(name):
+    canonical = name.strip()
+    while True:
+        normalized = CHANNEL_ALIAS_SUFFIX_RE.sub("", canonical).strip()
+        normalized = CHANNEL_QUALITY_SUFFIX_RE.sub("", normalized).strip()
+        if normalized == canonical:
+            break
+        canonical = normalized
+    return bool(NTV_PLUS_CHANNEL_RE.fullmatch(canonical))
 
 
 def channel_memory_key(e):
@@ -1088,10 +1114,10 @@ def channel_memory_key(e):
 def playlist_group(e, new_channel_keys=None):
     if new_channel_keys and channel_memory_key(e) in new_channel_keys:
         return "Новые каналы"
+    if is_ntv_plus_channel(e.name):
+        return "НТВ+"
     channel_category = category(e)
     if channel_category == "Кино":
-        if NTV_PLUS_CHANNEL_RE.match(e.name.strip()):
-            return "НТВ+"
         for prefix in PACKAGE_PREFIXES:
             if e.name.casefold().startswith(prefix.casefold()):
                 return f"Кино / {prefix}"

@@ -20,10 +20,33 @@ class ChannelCategorizationTests(unittest.TestCase):
         for name in (
                 "Кинопремьера HD", "Кинохит", "Киномикс", "Киносвидание",
                 "Мужское кино HD", "Киносемья", "Кинокомедия", "Киносерия",
-                "КИНОУЖАС", "Кино ТВ"):
+                "КИНОУЖАС", "Кино ТВ", "Наше новое кино", "Родное кино",
+                "Настоящее страшное телевидение (НСТВ)", "НТВ Хит",
+                "НТВ Сериал HD"):
             with self.subTest(name=name):
                 entry = iptv_bot.Entry(name=name, url="https://example.test/live")
                 self.assertEqual(iptv_bot.playlist_group(entry), "НТВ+")
+
+    def test_only_exact_ntv_plus_names_are_grouped_as_ntv_plus(self):
+        entry = iptv_bot.Entry(
+            name="Кинопремьера — tinyurl 2246 (Новый!)",
+            url="https://example.test/live")
+        self.assertEqual(
+            iptv_bot.playlist_group(entry), "Кино / Кинопремьера")
+
+    def test_indian_and_asian_channels_are_excluded(self):
+        for name in (
+                "Индийское кино", "Bollywood HD", "Азиатские ужасы",
+                "Дорама HD orig", "Китайский фильм", "Большая Азия",
+                "Indiyskoye Kino", "Korean Cinema"):
+            with self.subTest(name=name):
+                entry = iptv_bot.Entry(name=name, url="https://example.test/live")
+                self.assertFalse(iptv_bot.keep(entry))
+
+    def test_ntv_serial_is_kept_as_an_explicit_ntv_plus_channel(self):
+        entry = iptv_bot.Entry(
+            name="НТВ Сериал HD", url="https://example.test/live")
+        self.assertTrue(iptv_bot.keep_requested_channel(entry))
 
     def test_dedup_prefers_previously_published_live_stream(self):
         previous = iptv_bot.Entry(
