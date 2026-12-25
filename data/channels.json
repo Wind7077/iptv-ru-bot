@@ -777,7 +777,7 @@
  "name:ника": {
   "name": "Ника",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "name:ннтв": {
   "name": "ННТВ",
@@ -977,7 +977,7 @@
  "id:spas": {
   "name": "Спас",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "id:страшное hd": {
   "name": "Страшное HD",
@@ -2296,6 +2296,26 @@
  },
  "name:победа": {
   "name": "Победа",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:cityedenkinoaction.ru": {
+  "name": "Сити Эдем КиноЭкшен",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:viasat-nature": {
+  "name": "Viju Nature",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:документалкиишоу": {
+  "name": "Документалки и шоу",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:viasat-history": {
+  "name": "Viju History",
   "first_seen": "2026-12-25",
   "last_seen": "2026-12-25"
  }
