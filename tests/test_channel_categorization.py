@@ -48,6 +48,31 @@ class ChannelCategorizationTests(unittest.TestCase):
             name="НТВ Сериал HD", url="https://example.test/live")
         self.assertTrue(iptv_bot.keep_requested_channel(entry))
 
+    def test_viju_channels_are_kept_in_their_own_group(self):
+        names = (
+            "viju TV1000", "viju TV1000 Action HD", "viju TV1000 русское",
+            "viju TV1000 russkoe",
+            "viju TV1000 Romantica", "viju TV1000 Новелла",
+            "viju+ Premiere", "viju+ Megahit", "viju+ Comedy",
+            "viju+ Serial", "viju Explore", "viju History", "viju Nature",
+            "viju+ Planet", "Da Vinci",
+        )
+        for name in names:
+            with self.subTest(name=name):
+                entry = iptv_bot.Entry(
+                    name=name, url="https://example.test/live", tvg_id="viju.ru")
+                self.assertTrue(iptv_bot.keep(entry))
+                self.assertTrue(iptv_bot.keep_requested_channel(entry))
+                self.assertEqual(
+                    iptv_bot.playlist_group(entry), "Киноканалы viju TV1000")
+
+    def test_viju_group_takes_precedence_over_new_channel_group(self):
+        entry = iptv_bot.Entry(
+            name="Da Vinci", url="https://example.test/live", tvg_id="davinci.ru")
+        key = iptv_bot.channel_memory_key(entry)
+        self.assertEqual(
+            iptv_bot.playlist_group(entry, {key}), "Киноканалы viju TV1000")
+
     def test_dedup_prefers_previously_published_live_stream(self):
         previous = iptv_bot.Entry(
             name="Кинохит HD", url="https://example.test/working",

@@ -759,7 +759,7 @@ def keep(e):
     ch = CH.get(base_id(e.tvg_id))
     if ch and ch.get("is_nsfw"):
         return False
-    return is_ru(e)
+    return is_viju_channel(e.name) or is_ru(e)
 
 
 # ---------- дедупликация ----------
@@ -1065,13 +1065,14 @@ def dedup_channels(entries):
 def keep_requested_channel(e):
     ch = CH.get(base_id(e.tvg_id))
     is_ntv_plus = is_ntv_plus_channel(e.name)
-    if not is_ntv_plus and SERIES_RE.search(
+    is_viju = is_viju_channel(e.name)
+    if not (is_ntv_plus or is_viju) and SERIES_RE.search(
             e.name + " " + e.group + " " + e.tvg_id):
         return False
-    if not is_ntv_plus and ch and "series" in (ch.get("categories") or []):
+    if not (is_ntv_plus or is_viju) and ch and "series" in (ch.get("categories") or []):
         return False
     channel_category = category(e)
-    if is_ntv_plus or channel_category == "Кино":
+    if is_ntv_plus or is_viju or channel_category == "Кино":
         return True
     return (channel_category == "Общие"
             and bool(GENERAL_CHANNEL_RE.fullmatch(e.name.strip())))
@@ -1091,6 +1092,25 @@ CHANNEL_QUALITY_SUFFIX_RE = re.compile(
     r"\s*(?:[-–—]\s*)?(?:fhd|uhd|hd|sd|4k|1080p?|720p|orig(?:inal)?)\s*$",
     re.I)
 CHANNEL_ALIAS_SUFFIX_RE = re.compile(r"\s*\(нств\)\s*$", re.I)
+VIJU_CHANNEL_NAMES = {
+    name_key(name) for name in (
+        "viju TV1000",
+        "viju TV1000 Action",
+        "viju TV1000 русское",
+        "viju TV1000 russkoe",
+        "viju TV1000 Romantica",
+        "viju TV1000 Новелла",
+        "viju+ Premiere",
+        "viju+ Megahit",
+        "viju+ Comedy",
+        "viju+ Serial",
+        "viju Explore",
+        "viju History",
+        "viju Nature",
+        "viju+ Planet",
+        "Da Vinci",
+    )
+}
 
 
 def is_ntv_plus_channel(name):
@@ -1104,6 +1124,10 @@ def is_ntv_plus_channel(name):
     return bool(NTV_PLUS_CHANNEL_RE.fullmatch(canonical))
 
 
+def is_viju_channel(name):
+    return name_key(name) in VIJU_CHANNEL_NAMES
+
+
 def channel_memory_key(e):
     channel_id = base_id(e.tvg_id).strip().casefold()
     if channel_id:
@@ -1112,6 +1136,8 @@ def channel_memory_key(e):
 
 
 def playlist_group(e, new_channel_keys=None):
+    if is_viju_channel(e.name):
+        return "Киноканалы viju TV1000"
     if new_channel_keys and channel_memory_key(e) in new_channel_keys:
         return "Новые каналы"
     if is_ntv_plus_channel(e.name):
