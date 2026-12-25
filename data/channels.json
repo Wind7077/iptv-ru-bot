@@ -1,0 +1,2272 @@
+{
+ "id:2x2": {
+  "name": "2x2",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:4екатеринбург": {
+  "name": "4 Екатеринбург",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:bcu сваты hd": {
+  "name": "BCU Сваты HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:bollywood.ru": {
+  "name": "Bollywood HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cinema.ru": {
+  "name": "Cinema (SD)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:domkino.ru": {
+  "name": "Dom kino",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:dorama.ru": {
+  "name": "Dorama",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline выживание hd": {
+  "name": "GoldLine Выживание HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline голые и cмешные hd": {
+  "name": "GoldLine Голые и cмешные HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:goldline детектив hd": {
+  "name": "GoldLine Детектив HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline короткие истории hd": {
+  "name": "GoldLine Короткие истории HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline невский hd": {
+  "name": "GoldLine Невский HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline остров hd": {
+  "name": "GoldLine Остров HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline паранормальное hd": {
+  "name": "GoldLine Паранормальное HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline психо hd": {
+  "name": "GoldLine Психо HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:goldline улика hd": {
+  "name": "GoldLine Улика HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:horosheekino.ru": {
+  "name": "Horoshee Kino",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:indiyskoyekino.ru": {
+  "name": "Indiyskoye Kino",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv бумажный дом hd": {
+  "name": "Kernel TV Бумажный дом HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv время hd": {
+  "name": "Kernel TV Время HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv герой hd": {
+  "name": "Kernel TV Герой HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv доктор hd": {
+  "name": "Kernel TV Доктор HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv комедия hd": {
+  "name": "Kernel TV Комедия HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv космос hd": {
+  "name": "Kernel TV Космос HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv марвел vs dc hd": {
+  "name": "Kernel TV Марвел vs DC HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv новинки hd": {
+  "name": "Kernel TV Новинки HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv сваты hd": {
+  "name": "Kernel TV Сваты HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kernel tv счастливого нового года hd": {
+  "name": "Kernel TV Счастливого нового года HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kineko.ru": {
+  "name": "Kineko",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinotv.ru": {
+  "name": "КИНОТВ",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinoman.ru": {
+  "name": "Kinoman",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinomix.ru": {
+  "name": "Kinomix",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinopremyera.ru": {
+  "name": "Kinopremyera (1080p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinosemja.ru": {
+  "name": "Kinosemja",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinoseriya.ru": {
+  "name": "Kinoseriya",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinouzhas.ru": {
+  "name": "Kinouzhas",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kion хит hd": {
+  "name": "KION Хит HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mosfilmgoldcollection.ru": {
+  "name": "Mosfilm Gold Collection",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:muzhskoekino.ru": {
+  "name": "Muzhskoe kino",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:muzhskoy.ru": {
+  "name": "Muzhskoy HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:nanoнано": {
+  "name": "Nano Нано",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:nashenovoekino.ru": {
+  "name": "Nashe Novoe Kino",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:pg рукино hd": {
+  "name": "PG РуКино HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:retrovisionкинопанорама": {
+  "name": "Retrovision Кинопанорама",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:russkiyroman.ru": {
+  "name": "Russkiy roman",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:sanktpeterburg.ru": {
+  "name": "Sankt-Peterburg HD (720p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:smotrim100gorkogo.ru": {
+  "name": "Smotrim 100% Gorkogo (1080p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:smotrim100klassika.ru": {
+  "name": "Smotrim 100% Klassika (1080p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:starcinema.ru": {
+  "name": "Star Cinema",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:starfamily.ru": {
+  "name": "Star Family (1080p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:tv21.ru": {
+  "name": "TV 21",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:tv1000russiankinoglobal.ru": {
+  "name": "TV1000 Russian Kino Global",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:tv1000кино": {
+  "name": "TV1000 кино",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:tv1000ркино": {
+  "name": "TV1000 р кино",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:tv1000русскоекино": {
+  "name": "TV1000 Русское кино",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:tviksel военное кино hd": {
+  "name": "Tviksel Военное кино HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:tviksel детское кино hd": {
+  "name": "Tviksel Детское кино HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:veles киноплёнка": {
+  "name": "VeleS Киноплёнка",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:veles ссср": {
+  "name": "VeleS СССР",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vhs-ка hd": {
+  "name": "VHS-ка HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:vijutv1000.ru": {
+  "name": "viju TV1000",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:vijutv1000action.ru": {
+  "name": "viju TV1000 action HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:vijutv1000russkoe.ru": {
+  "name": "viju TV1000 russkoe",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:viju tv1000 новелла hd": {
+  "name": "viju TV1000 новелла HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:viju tv1000 русское hd": {
+  "name": "Viju TV1000 Русское HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:yosso tv new кино": {
+  "name": "Yosso TV New Кино",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:yosso tv забавное": {
+  "name": "Yosso TV Забавное",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:yosso tv ковбойское": {
+  "name": "Yosso TV Ковбойское",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:yosso tv русские фильмы": {
+  "name": "Yosso TV Русские Фильмы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:yosso tv советские фильмы": {
+  "name": "Yosso TV Советские Фильмы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:yosso tv трагичное": {
+  "name": "Yosso TV Трагичное",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:азиатскиеужасы": {
+  "name": "Азиатские ужасы",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:андийцы": {
+  "name": "Андийцы",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:арис24": {
+  "name": "Арис 24",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:арт": {
+  "name": "Арт",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:блокбастер hd": {
+  "name": "Блокбастер HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:большаяазия": {
+  "name": "Большая Азия",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:волга": {
+  "name": "Волга",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:волга24": {
+  "name": "Волга 24",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:восточнаяевропа": {
+  "name": "Восточная Европа",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:всётв": {
+  "name": "Всё ТВ HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:день победы hd": {
+  "name": "День Победы HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:детское": {
+  "name": "Детское",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:детскоекино": {
+  "name": "Детское кино",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:длявсейсемьи": {
+  "name": "Для всей семьи",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:дом кино премиум hd": {
+  "name": "Дом Кино Премиум HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:дорама hd orig": {
+  "name": "Дорама HD orig",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:дорамы": {
+  "name": "Дорамы",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:душевное hd": {
+  "name": "Душевное HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:евразия": {
+  "name": "Евразия",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:еврокино hd orig": {
+  "name": "Еврокино HD orig",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 1": {
+  "name": "Зал 1",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 10": {
+  "name": "Зал 10",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 11": {
+  "name": "Зал 11",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 12": {
+  "name": "Зал 12",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 2": {
+  "name": "Зал 2",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 3": {
+  "name": "Зал 3",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 4": {
+  "name": "Зал 4",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 5": {
+  "name": "Зал 5",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 6": {
+  "name": "Зал 6",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 7": {
+  "name": "Зал 7",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 8": {
+  "name": "Зал 8",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:зал 9": {
+  "name": "Зал 9",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:иллюзион+ hd orig": {
+  "name": "Иллюзион+ HD orig",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:индийское": {
+  "name": "Индийское",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:индийское кино": {
+  "name": "ИНДИЙСКОЕ КИНО",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:истоки": {
+  "name": "Истоки",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:камеди hd": {
+  "name": "Камеди HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:канадаиавстралия": {
+  "name": "Канада и Австралия",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинеко hd": {
+  "name": "Кинеко HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:kino1.ru": {
+  "name": "Кино 1 International",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кино24": {
+  "name": "Кино 24",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:кино uhd 4k": {
+  "name": "Кино UHD 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:кинопоследнийконцертвлужниках": {
+  "name": "Кино- Последний концерт в Лужниках",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинокомедия hd": {
+  "name": "Кинокомедия HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:кинокульт hd": {
+  "name": "КиноКульт HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:киноман": {
+  "name": "Киноман",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:киноменю": {
+  "name": "КиноМеню",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:киномикс hd": {
+  "name": "Киномикс HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:кинопоказ hd": {
+  "name": "Кинопоказ HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:киносат": {
+  "name": "Киносат",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:киносвидание hd": {
+  "name": "Киносвидание HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:kinosezon": {
+  "name": "КиноСезон (1080p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:киносемья hd": {
+  "name": "Киносемья HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:киносерия hd": {
+  "name": "Киносерия HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:киноужас": {
+  "name": "КИНОУЖАС",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинохит hd": {
+  "name": "Кинохит HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:классикакино": {
+  "name": "Классика Кино",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:классикакино2": {
+  "name": "Классика Кино (2)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:комедии": {
+  "name": "Комедии",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:комедийное hd": {
+  "name": "Комедийное HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:комедийныебоевики": {
+  "name": "Комедийные боевики",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:комедия": {
+  "name": "Комедия",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:космосибудущее": {
+  "name": "Космос и будущее",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:красная линия": {
+  "name": "Красная Линия",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:krasnaya-linia": {
+  "name": "Красная линия (480p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:криминальныекомедии": {
+  "name": "Криминальные комедии",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:лавстори hd": {
+  "name": "Лавстори HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:любимое hd": {
+  "name": "Любимое HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:любимое кино hd": {
+  "name": "Любимое кино HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:moskva-24": {
+  "name": "М24 Москва",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:мелодрамы": {
+  "name": "Мелодрамы",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:мистербин": {
+  "name": "Мистер Бин",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:мистика": {
+  "name": "Мистика",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:doverie": {
+  "name": "Москва Доверие",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:мосфильм. золотая коллекция +4 hd": {
+  "name": "Мосфильм. Золотая коллекция +4 HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:мужское кино hd": {
+  "name": "Мужское Кино HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:ucmjjw8ybeuxdh": {
+  "name": "Музыка Кино International",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:мультач": {
+  "name": "Мультач",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:мультфильмы": {
+  "name": "Мультфильмы",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:мюзиклы": {
+  "name": "Мюзиклы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:наш кинопоказ hd": {
+  "name": "Наш Кинопоказ HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:наше hd": {
+  "name": "Наше HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:наше мужское hd": {
+  "name": "Наше Мужское HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:наше новое кино hd": {
+  "name": "Наше Новое Кино HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:ника": {
+  "name": "Ника",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:ннтв": {
+  "name": "ННТВ",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:новоекино": {
+  "name": "Новое Кино",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:нст": {
+  "name": "НСТ",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:nst.ru": {
+  "name": "НСТ (Настоящее Страшное Телевидение)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:ntvlaw.ru": {
+  "name": "НТВ Право",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:ntv-xit": {
+  "name": "НТВ Хит (576p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:остросюжетное hd": {
+  "name": "Остросюжетное HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:otr": {
+  "name": "ОТР",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:пореальнымсобытиям": {
+  "name": "По реальным событиям",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:победа hd": {
+  "name": "Победа HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:подростковое": {
+  "name": "Подростковое",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:премиальное fhd": {
+  "name": "Премиальное FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:премиальное hd 50": {
+  "name": "Премиальное HD 50",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:проживотных": {
+  "name": "Про животных",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:про любовь hd": {
+  "name": "Про Любовь HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:пёс": {
+  "name": "Пёс",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:радостьмоя": {
+  "name": "Радость моя",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:ретро": {
+  "name": "Ретро",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:ретрофантастика": {
+  "name": "Ретро-фантастика",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:родное кино": {
+  "name": "РОДНОЕ КИНО",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:романтическиекомедии": {
+  "name": "Романтические комедии",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:романтичное": {
+  "name": "Романтичное HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:российскиекомедии": {
+  "name": "Российские комедии",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:русский бестселлер orig": {
+  "name": "Русский бестселлер orig",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:russkiydetektiv.ru": {
+  "name": "Русский детектив",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:русский иллюзион hd": {
+  "name": "Русский иллюзион HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:русский роман hd": {
+  "name": "Русский роман HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:сапфир hd": {
+  "name": "Сапфир HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:сваты": {
+  "name": "Сваты",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:сказки": {
+  "name": "Сказки",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:скандинавское": {
+  "name": "Скандинавское",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:скораяпомощь": {
+  "name": "Скорая помощь",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:смайл": {
+  "name": "Смайл",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:советская киноклассика hd": {
+  "name": "Советская киноклассика HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:советскиедетективы": {
+  "name": "Советские детективы",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:советскиекомедии": {
+  "name": "Советские комедии",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:советское": {
+  "name": "Советское",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:sovkino": {
+  "name": "Советское кино (720p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:солнце": {
+  "name": "Солнце",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:spas": {
+  "name": "Спас",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:страшное hd": {
+  "name": "Страшное HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:sts-love": {
+  "name": "СТС Love",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:супергерои": {
+  "name": "Супергерои",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:тв 21 orig": {
+  "name": "ТВ 21 orig",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:твое тв hd": {
+  "name": "Твое ТВ HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:tvoetv-humor": {
+  "name": "Твоё ТВ - Юмор (1080p)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:тюрьмаипобег": {
+  "name": "Тюрьма и побег",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:феникс плюс кино hd": {
+  "name": "Феникс плюс Кино HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:феникс+ кино": {
+  "name": "Феникс+ Кино",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:хит hd": {
+  "name": "Хит HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:шокирующее hd": {
+  "name": "Шокирующее HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:шоубеннихилла": {
+  "name": "Шоу Бенни Хилла",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:шпионское": {
+  "name": "Шпионское",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:экранизации": {
+  "name": "Экранизации",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:юургу": {
+  "name": "ЮУРГУ",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:100горького": {
+  "name": "100% Горького",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100детское": {
+  "name": "100% Детское",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100кодному": {
+  "name": "100% К одному",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100классика": {
+  "name": "100% Классика",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100любовь": {
+  "name": "100% Любовь",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100мужское": {
+  "name": "100% Мужское",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100праздник": {
+  "name": "100% Праздник",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100токшоу": {
+  "name": "100% Ток-шоу",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:100факты": {
+  "name": "100% Факты",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antenna2000smovies.ru": {
+  "name": "ANTENNA 2000s Movies",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antenna70smovies.ru": {
+  "name": "ANTENNA 70s Movies",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antenna80smovies.ru": {
+  "name": "ANTENNA 80s Movies",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennaadventure.ru": {
+  "name": "ANTENNA Adventure",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennaamoral.ru": {
+  "name": "ANTENNA Amoral",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennachinahongkong.ru": {
+  "name": "ANTENNA China & Hong Kong",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennacrime.ru": {
+  "name": "ANTENNA Crime",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennadetective.ru": {
+  "name": "ANTENNA Detective",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennadisastermovies.ru": {
+  "name": "ANTENNA Disaster Movies",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennafantasy.ru": {
+  "name": "ANTENNA Fantasy",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennagermancinema.ru": {
+  "name": "ANTENNA German Cinema",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennahistorymovies.ru": {
+  "name": "ANTENNA History Movies",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennahollywoodclassics.ru": {
+  "name": "ANTENNA Hollywood Classics",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennakoreancinema.ru": {
+  "name": "ANTENNA Korean Cinema",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennamafiagangsters.ru": {
+  "name": "ANTENNA Mafia & Gangsters",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennamartialarts.ru": {
+  "name": "ANTENNA Martial Arts",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennamonsterszombies.ru": {
+  "name": "ANTENNA Monsters & Zombies",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennanewreleases.ru": {
+  "name": "ANTENNA New Releases",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennanoir.ru": {
+  "name": "ANTENNA Noir",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennawesterns.ru": {
+  "name": "ANTENNA Westerns",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman дубляж ссср hd": {
+  "name": "CineMan Дубляж СССР HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman катастрофы hd": {
+  "name": "CineMan Катастрофы HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman лесник hd": {
+  "name": "CineMan Лесник HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman мелодрама hd": {
+  "name": "CineMan Мелодрама HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman ментовские войны hd": {
+  "name": "CineMan Ментовские войны HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman пёс + лихач hd": {
+  "name": "CineMan ПёС + ЛИХАЧ HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman расследование авиакатастроф hd": {
+  "name": "CineMan Расследование авиакатастроф HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:cineman сваты hd": {
+  "name": "CineMan Сваты HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman триллер hd": {
+  "name": "CineMan Триллер HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:cineman ужасы hd": {
+  "name": "CineMan Ужасы HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman фитнес": {
+  "name": "CineMan Фитнес",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty аниме fhd": {
+  "name": "Liberty Аниме FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty боевики fhd": {
+  "name": "Liberty Боевики FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty кино eng 4k": {
+  "name": "Liberty Кино ENG 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty кино ukr fhd": {
+  "name": "Liberty Кино UKR FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty комедии fhd": {
+  "name": "Liberty Комедии FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty короткометражки fhd": {
+  "name": "Liberty Короткометражки FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty легенда 4k": {
+  "name": "Liberty Легенда 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty марвел fhd": {
+  "name": "Liberty Марвел FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty мелодрамы fhd": {
+  "name": "Liberty Мелодрамы FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty мим fhd": {
+  "name": "Liberty МиМ FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty мульт eng 4k": {
+  "name": "Liberty Мульт ENG 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty планктон fhd": {
+  "name": "Liberty Планктон FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty русфильм 4k": {
+  "name": "Liberty РусФильм 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty сваты fhd": {
+  "name": "Liberty Сваты FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty семейный 4k": {
+  "name": "Liberty Семейный 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty симпсоны fhd": {
+  "name": "Liberty Симпсоны FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty сказки fhd": {
+  "name": "Liberty Сказки FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty союз 4k": {
+  "name": "Liberty Союз 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty триллеры 4k": {
+  "name": "Liberty Триллеры 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty турк фильм 4k": {
+  "name": "Liberty Турк Фильм 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty ужасы 4k": {
+  "name": "Liberty Ужасы 4K",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:liberty фантастика fhd": {
+  "name": "Liberty Фантастика FHD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm ussr детектив hd": {
+  "name": "MM USSR Детектив HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm ussr драма hd": {
+  "name": "MM USSR Драма HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm ussr комедия hd": {
+  "name": "MM USSR Комедия HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm ussr приключения hd": {
+  "name": "MM USSR Приключения HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm ussr сказки hd": {
+  "name": "MM USSR Сказки HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm агата кристи hd": {
+  "name": "MM Агата Кристи HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm боевик classic hd": {
+  "name": "MM Боевик Classic HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm боевик hd": {
+  "name": "MM Боевик HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm вестерн hd": {
+  "name": "MM Вестерн HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm воронины hd": {
+  "name": "MM Воронины HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm грайндхаус hd": {
+  "name": "MM Грайндхаус HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm катастрофа hd": {
+  "name": "MM Катастрофа HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm киберпанк hd": {
+  "name": "MM Киберпанк HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm кинофестиваль hd": {
+  "name": "MM Кинофестиваль HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm комедия classic hd": {
+  "name": "MM Комедия Classic HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm комедия hd": {
+  "name": "MM Комедия HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm криминал hd": {
+  "name": "MM Криминал HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm крутые 90-е hd": {
+  "name": "MM Крутые 90-е HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm кунг-фу hd": {
+  "name": "MM Кунг-Фу HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm мифология hd": {
+  "name": "MM Мифология HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm нуар hd": {
+  "name": "MM Нуар HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm погружение hd": {
+  "name": "MM Погружение HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm полицейский с рублёвки hd": {
+  "name": "MM Полицейский с Рублёвки HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm приключения hd": {
+  "name": "MM Приключения HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm сваты hd": {
+  "name": "MM Сваты HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm семейный 1 hd": {
+  "name": "MM Семейный 1 HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm семейный 2 hd": {
+  "name": "MM Семейный 2 HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm синематограф hd": {
+  "name": "MM Синематограф HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm ситком 2.0 hd": {
+  "name": "MM Ситком 2.0 HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm ситком hd": {
+  "name": "MM Ситком HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm скорость hd": {
+  "name": "MM Скорость HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm стивен кинг hd": {
+  "name": "MM Стивен Кинг HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm супергерои hd": {
+  "name": "MM Супергерои HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm триллер hd": {
+  "name": "MM Триллер HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm ужастик hd": {
+  "name": "MM Ужастик HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:mm фантастика hd": {
+  "name": "MM Фантастика HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm фобия hd": {
+  "name": "MM Фобия HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:strahtv байки из склепа": {
+  "name": "StrahTV Байки из склепа",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv громовы": {
+  "name": "StrahTV Громовы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv интерны тв": {
+  "name": "StrahTV Интерны ТВ",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv коломбо": {
+  "name": "StrahTV Коломбо",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv космо hd": {
+  "name": "StrahTV Космо HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv однажды в милиции": {
+  "name": "StrahTV Однажды в милиции",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv репка hd": {
+  "name": "StrahTV Репка HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv сваты": {
+  "name": "StrahTV Сваты",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv страх 2.0 hd": {
+  "name": "StrahTV Страх 2.0 HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv страх hd": {
+  "name": "StrahTV Страх HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv универ тв": {
+  "name": "StrahTV Универ ТВ",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv фантастика 2.0 hd": {
+  "name": "StrahTV Фантастика 2.0 HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv хит hd": {
+  "name": "StrahTV Хит HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:strahtv юнит hd": {
+  "name": "StrahTV Юнит HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vb назад в ссср hd": {
+  "name": "VB Назад в СССР HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vb спецназ-диверсант hd": {
+  "name": "VB Спецназ-Диверсант HD",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf без цензуры": {
+  "name": "VF Без цензуры",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf бесстыжие": {
+  "name": "VF Бесстыжие",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf вестерн": {
+  "name": "VF Вестерн",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf владимир высоцкий": {
+  "name": "VF Владимир Высоцкий",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf военные": {
+  "name": "VF Военные",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf гарри поттер": {
+  "name": "VF Гарри Поттер",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf два с половиной человека": {
+  "name": "VF Два с половиной человека",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf доктор хаус": {
+  "name": "VF Доктор Хаус",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf карточный домик": {
+  "name": "VF Карточный домик",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf киностудия им. горького": {
+  "name": "VF Киностудия им. Горького",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf криминал": {
+  "name": "VF Криминал",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf мосфильм": {
+  "name": "VF Мосфильм",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf мыльные оперы": {
+  "name": "VF Мыльные оперы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf наша победа": {
+  "name": "VF Наша победа",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf наша раша": {
+  "name": "VF Наша Раша",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf одесская киностудия": {
+  "name": "VF Одесская киностудия",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf оскар": {
+  "name": "VF Оскар",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf премьера": {
+  "name": "VF Премьера",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf реальные пацаны": {
+  "name": "VF Реальные пацаны",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf рижская киностудия": {
+  "name": "VF Рижская киностудия",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf с новым годом!": {
+  "name": "VF С новым годом!",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf сваты": {
+  "name": "VF Сваты",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf свердловская киностудия": {
+  "name": "VF Свердловская киностудия",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf сверхъестественное": {
+  "name": "VF Сверхъестественное",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf солдаты": {
+  "name": "VF Солдаты",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf счастливы вместе": {
+  "name": "VF Счастливы Вместе",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf тайны следствия": {
+  "name": "VF Тайны следствия",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf ужасы": {
+  "name": "VF Ужасы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf ужасы vhs": {
+  "name": "VF Ужасы VHS",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf универ": {
+  "name": "VF Универ",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf ходячие мертвецы": {
+  "name": "VF Ходячие мертвецы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:vf чернобыль": {
+  "name": "VF Чернобыль",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:кадраниме": {
+  "name": "КАДР Аниме",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрартхаус": {
+  "name": "КАДР Артхаус",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрбоевик": {
+  "name": "КАДР Боевик",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрвоенное": {
+  "name": "КАДР Военное",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:кадрдетектив": {
+  "name": "КАДР Детектив",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрдок": {
+  "name": "КАДР Док",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадристория": {
+  "name": "КАДР История",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:кадркино": {
+  "name": "КАДР Кино",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадркомедия": {
+  "name": "КАДР Комедия",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрмалыши": {
+  "name": "КАДР Малыши",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрмелодрама": {
+  "name": "КАДР Мелодрама",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрмульт": {
+  "name": "КАДР Мульт",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрнаука": {
+  "name": "КАДР Наука",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "name:кадрновинки": {
+  "name": "КАДР Новинки",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрприключения": {
+  "name": "КАДР Приключения",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрродное": {
+  "name": "КАДР Родное",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрсоветское": {
+  "name": "КАДР Советское",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадртриллер": {
+  "name": "КАДР Триллер",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадружасы": {
+  "name": "КАДР Ужасы",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрфантастика": {
+  "name": "КАДР Фантастика",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрхиты": {
+  "name": "КАДР Хиты",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы1": {
+  "name": "Кинозалы 1",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы10": {
+  "name": "Кинозалы 10",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы11": {
+  "name": "Кинозалы 11",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы12": {
+  "name": "Кинозалы 12",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы13": {
+  "name": "Кинозалы 13",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы14": {
+  "name": "Кинозалы 14",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы2": {
+  "name": "Кинозалы 2",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы3": {
+  "name": "Кинозалы 3",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы4": {
+  "name": "Кинозалы 4",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы5": {
+  "name": "Кинозалы 5",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы6s": {
+  "name": "Кинозалы 6s",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы7": {
+  "name": "Кинозалы 7",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы8": {
+  "name": "Кинозалы 8",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинозалы9": {
+  "name": "Кинозалы 9",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:kinopremiera-hd": {
+  "name": "Кинопремьера — tinyurl 2297 (Новый!)",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинопремьера hd orig": {
+  "name": "Кинопремьера HD orig",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:триколор знание": {
+  "name": "Триколор Знание",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:триколор ментовские войны": {
+  "name": "Триколор Ментовские войны",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:триколор след": {
+  "name": "Триколор След",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:триколор советские мультфильмы": {
+  "name": "Триколор Советские мультфильмы",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:триколор шерлок холмс и доктор ватсон": {
+  "name": "Триколор Шерлок Холмс и доктор Ватсон",
+  "first_seen": "baseline",
+  "last_seen": "baseline"
+ },
+ "id:ntv.ru": {
+  "name": "NTV HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:russia1.ru": {
+  "name": "Russia-1 HD",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:pervy-mn1": {
+  "name": "Первый -1",
+  "first_seen": "baseline",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennawar.ru": {
+  "name": "ANTENNA War",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:новогоднее": {
+  "name": "Новогоднее",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:великаяотечественная": {
+  "name": "Великая Отечественная",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:боевики": {
+  "name": "Боевики",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадркульт": {
+  "name": "КАДР Культ",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:pervy": {
+  "name": "Первый",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:yu": {
+  "name": "Ю",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:толк": {
+  "name": "Толк",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:липецкоевремя": {
+  "name": "Липецкое время",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:kionхит hd": {
+  "name": "KIONХИТ HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman фитнес hd": {
+  "name": "CineMan Фитнес HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm затмение hd": {
+  "name": "MM Затмение HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:кинохит": {
+  "name": "КиноХит",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:наше новое кино": {
+  "name": "НАШЕ НОВОЕ КИНО",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:русский бестселлер": {
+  "name": "Русский бестселлер",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинокомедия": {
+  "name": "КИНОКОМЕДИЯ",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:мосфильм. золотая коллекция": {
+  "name": "Мосфильм. Золотая коллекция",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:ограбления": {
+  "name": "Ограбления",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:азиатскиебоевики": {
+  "name": "Азиатские боевики",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:высокийрейтинг": {
+  "name": "Высокий рейтинг",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрболливуд": {
+  "name": "КАДР Болливуд",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:киномикс": {
+  "name": "КИНОМИКС HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:киносвидание": {
+  "name": "КИНОСВИДАНИЕ",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинопремьера": {
+  "name": "КИНОПРЕМЬЕРА",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennaepicslegends.ru": {
+  "name": "ANTENNA Epics & Legends",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:аниме": {
+  "name": "Аниме",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:семейныекомедии": {
+  "name": "Семейные комедии",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:выживание": {
+  "name": "Выживание",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:психологическиетриллеры": {
+  "name": "Психологические триллеры",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрсемья": {
+  "name": "КАДР Семья",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:детективы": {
+  "name": "Детективы",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:тайна": {
+  "name": "Тайна",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:cineman ссср hd": {
+  "name": "CineMan СССР HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm ужасы hd": {
+  "name": "MM Ужасы HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:победа": {
+  "name": "ПОБЕДА",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:русский иллюзион": {
+  "name": "Русский Иллюзион",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:еврокино": {
+  "name": "Еврокино",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:русский роман": {
+  "name": "Русский роман",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:мужскоекино": {
+  "name": "Мужское кино",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:antennahorror.ru": {
+  "name": "ANTENNA Horror",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:комедииужасов": {
+  "name": "Комедии ужасов",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:российское": {
+  "name": "Российское",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:женское": {
+  "name": "Женское",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрмир": {
+  "name": "КАДР Мир",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:кадрприрода": {
+  "name": "КАДР Природа",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:прима": {
+  "name": "Прима",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:mm драма hd": {
+  "name": "MM Драма HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:премиальное hd": {
+  "name": "Премиальное HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:иллюзион+": {
+  "name": "Иллюзион+",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинопоказ": {
+  "name": "Кинопоказ",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:кинеко": {
+  "name": "КИНЕКО",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ }
+}

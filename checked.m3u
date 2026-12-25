@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz"
-#EXTINF:-1 tvg-id="2x2" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/2x2.png" group-title="Кино",2x2
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/702/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-4-ekaterinburg.png" group-title="Кино",4 Екатеринбург
 https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=Wnh3wL2YwGJKpi2P6wcjYA&e=2097192848
 #EXTINF:-1 tvg-id="BCU Сваты HD" tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" group-title="Кино",BCU Сваты HD
@@ -15,8 +13,6 @@ http://185.121.1.163:8083/DomKino/index.m3u8
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="GoldLine Выживание HD" tvg-logo="https://icon.uspeh.my/icon/GL_Survival.png" group-title="Кино",GoldLine Выживание HD
 https://live.uspeh.my/8571/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="GoldLine Голые и cмешные HD" tvg-logo="https://icon.uspeh.my/icon/GL_Naked_and_Funny.png" group-title="Кино",GoldLine Голые и cмешные HD
-https://live.uspeh.my/8570/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="GoldLine Детектив HD" tvg-logo="https://icon.uspeh.my/icon/GL_Detektiv.png" group-title="Кино",GoldLine Детектив HD
 https://live.uspeh.my/8573/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="GoldLine Короткие истории HD" tvg-logo="https://icon.uspeh.my/icon/GL_Brief.png" group-title="Кино",GoldLine Короткие истории HD
@@ -71,8 +67,6 @@ http://185.121.1.163:8083/Kinosemya/index.m3u8
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Kinouzhas.ru" tvg-logo="https://i.imgur.com/mAcAAQF.png" group-title="Кино",Kinouzhas
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
-#EXTINF:-1 tvg-id="KION Хит HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/KION%20Хит%20HD.png" group-title="Кино",KION Хит HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/20211/index.m3u8
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru" tvg-logo="https://i.imgur.com/95Y8jb6.png" group-title="Кино",Mosfilm Gold Collection
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-logo="https://i.imgur.com/8RN3tQC.png" group-title="Кино",Muzhskoe kino
@@ -83,8 +77,6 @@ https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=CKjoIbQCKuJ6HQwRjUmx9A&e=2097153912
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-logo="https://i.imgur.com/IOxIsPj.png" group-title="Кино",Nashe Novoe Kino
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-#EXTINF:-1 tvg-id="PG РуКино HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/PG%20РуКино%20HD.png" group-title="Кино",PG РуКино HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11096/index.m3u8
 #EXTINF:-1 group-title="Кино",Retrovision Кинопанорама
 https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/index.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-logo="https://i.imgur.com/cQN0P2B.png" group-title="Кино",Russkiy roman
@@ -107,40 +99,16 @@ http://213.91.179.28:8000/play/a0bx
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 group-title="Кино",TV1000 р кино
 http://tv.ttk.mx:9183
-#EXTINF:-1 group-title="Кино",TV1000 Русское кино
-https://str5.tvcom.uz/66/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 tvg-id="Tviksel Военное кино HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Tviksel%20Военное%20кино%20HD.png" group-title="Кино",Tviksel Военное кино HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18072/index.m3u8
-#EXTINF:-1 tvg-id="Tviksel Детское кино HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Tviksel%20Детское%20кино%20HD.png" group-title="Кино",Tviksel Детское кино HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18073/index.m3u8
-#EXTINF:-1 tvg-id="VeleS Киноплёнка" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VeleS%20Киноплёнка.png" group-title="Кино",VeleS Киноплёнка
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31638/index.m3u8
-#EXTINF:-1 tvg-id="VeleS СССР" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VeleS%20СССР.png" group-title="Кино",VeleS СССР
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31643/index.m3u8
-#EXTINF:-1 tvg-id="VHS-ка HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VHS-ка%20HD.png" group-title="Кино",VHS-ка HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/5006/index.m3u8
+#EXTINF:-1 tvg-id="VHS-ка HD" tvg-logo="https://icon.uspeh.my/icon/VHS.png" group-title="Кино",VHS-ка HD
+https://live.uspeh.my/8962/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-logo="https://i.imgur.com/ZMsyjSr.png" group-title="Кино",viju TV1000
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000action.ru" tvg-logo="https://i.imgur.com/TMmyuzh.png" group-title="Кино",viju TV1000 action HD
 http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-logo="https://i.imgur.com/Meak2y4.png" group-title="Кино",viju TV1000 russkoe
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
-#EXTINF:-1 tvg-id="Viju TV1000 Новелла HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Viju%20TV1000%20Новелла%20HD.png" group-title="Кино",Viju TV1000 Новелла HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2002/index.m3u8
-#EXTINF:-1 tvg-id="Viju TV1000 Русское HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Viju%20TV1000%20Русское%20HD.png" group-title="Кино",Viju TV1000 Русское HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/6388/index.m3u8
-#EXTINF:-1 tvg-id="Yosso TV New Кино" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Yosso%20TV%20New%20Кино.png" group-title="Кино",Yosso TV New Кино
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14177/index.m3u8
-#EXTINF:-1 tvg-id="Yosso TV Забавное" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Yosso%20TV%20Забавное.png" group-title="Кино",Yosso TV Забавное
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14234/index.m3u8
-#EXTINF:-1 tvg-id="Yosso TV Ковбойское" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Yosso%20TV%20Ковбойское.png" group-title="Кино",Yosso TV Ковбойское
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14235/index.m3u8
-#EXTINF:-1 tvg-id="Yosso TV Русские Фильмы" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Yosso%20TV%20Русские%20Фильмы.png" group-title="Кино",Yosso TV Русские Фильмы
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14174/index.m3u8
-#EXTINF:-1 tvg-id="Yosso TV Советские Фильмы" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Yosso%20TV%20Советские%20Фильмы.png" group-title="Кино",Yosso TV Советские Фильмы
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14175/index.m3u8
-#EXTINF:-1 tvg-id="Yosso TV Трагичное" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Yosso%20TV%20Трагичное.png" group-title="Кино",Yosso TV Трагичное
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14219/index.m3u8
+#EXTINF:-1 tvg-id="viju TV1000 новелла HD" tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0.png" group-title="Кино",viju TV1000 новелла HD
+https://live.uspeh.my/8973/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-aziatskie-uzhasy.png" group-title="Кино",Азиатские ужасы
 https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/catcast-andiytsy.png" group-title="Кино",Андийцы
@@ -149,20 +117,14 @@ https://v2.catcast.tv/content/34114/index.m3u8
 https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/art.png" group-title="Кино",Арт
 http://185.23.80.23:8080/ART/index.m3u8
-#EXTINF:-1 tvg-id="Блокбастер HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Блокбастер%20HD.png" group-title="Кино",Блокбастер HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2436/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-bolshaya-aziya.png" group-title="Кино",Большая Азия
 https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=RmI8oVByTTxcF8I6RpTmbg&e=2097153913
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-volga.png" group-title="Кино",Волга
-https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=RG45Gei7gpyi4yiFbdTAVg&e=2097192852
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-volga-24.png" group-title="Кино",Волга 24
 https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=zSmxr8hSl7PcCBVTba7Y5w&e=2097192853
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vostochnaya-evropa.png" group-title="Кино",Восточная Европа
 https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
 #EXTINF:-1 group-title="Кино",Всё ТВ HD
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
-#EXTINF:-1 tvg-id="День Победы HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/День%20Победы%20HD.png" group-title="Кино",День Победы HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/5054/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-detskoe.png" group-title="Кино",Детское
 https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 group-title="Кино",Детское кино
@@ -171,118 +133,58 @@ https://kino-1.catcast.tv/content/40427/index.m3u8
 https://live.antenna-tv.com/dlya-semi/index.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Кино",Дом Кино
 https://streaming.thestream.cyou/live/44.m3u8
-#EXTINF:-1 tvg-id="Дом Кино Премиум HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Дом%20Кино%20Премиум%20HD.png" group-title="Кино",Дом Кино Премиум HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/911/index.m3u8
-#EXTINF:-1 tvg-id="Дорама HD orig" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Дорама%20HD%20orig.png" group-title="Кино",Дорама HD orig
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9224/index.m3u8
+#EXTINF:-1 tvg-id="Дом Кино Премиум HD" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%83%D0%BC%20HD%20orig.png" group-title="Кино",Дом Кино Премиум HD
+https://live.uspeh.my/8313/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-doramy.png" group-title="Кино",Дорамы
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209
-#EXTINF:-1 tvg-id="Душевное HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Душевное%20HD.png" group-title="Кино",Душевное HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/914/index.m3u8
+#EXTINF:-1 tvg-id="Душевное HD" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%83%D1%88%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5%20%D0%BA%D0%B8%D0%BD%D0%BE%20HD%20orig.png" group-title="Кино",Душевное HD
+https://live.uspeh.my/8296/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-evraziya.png" group-title="Кино",Евразия
 https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=0ELgFLJCzU3s7uPdSW2DDQ&e=2097192861
-#EXTINF:-1 tvg-id="Еврокино HD orig" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Еврокино%20HD%20orig.png" group-title="Кино",Еврокино HD orig
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9078/index.m3u8
-#EXTINF:-1 tvg-id="Зал 1" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%201.png" group-title="Кино",Зал 1
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2568/index.m3u8
-#EXTINF:-1 tvg-id="Зал 10" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%2010.png" group-title="Кино",Зал 10
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2577/index.m3u8
-#EXTINF:-1 tvg-id="Зал 11" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%2011.png" group-title="Кино",Зал 11
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2578/index.m3u8
-#EXTINF:-1 tvg-id="Зал 12" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%2012.png" group-title="Кино",Зал 12
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2579/index.m3u8
-#EXTINF:-1 tvg-id="Зал 2" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%202.png" group-title="Кино",Зал 2
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2569/index.m3u8
-#EXTINF:-1 tvg-id="Зал 3" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%203.png" group-title="Кино",Зал 3
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2570/index.m3u8
-#EXTINF:-1 tvg-id="Зал 4" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%204.png" group-title="Кино",Зал 4
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2571/index.m3u8
-#EXTINF:-1 tvg-id="Зал 5" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%205.png" group-title="Кино",Зал 5
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2572/index.m3u8
-#EXTINF:-1 tvg-id="Зал 6" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%206.png" group-title="Кино",Зал 6
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2573/index.m3u8
-#EXTINF:-1 tvg-id="Зал 7" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%207.png" group-title="Кино",Зал 7
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2574/index.m3u8
-#EXTINF:-1 tvg-id="Зал 8" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%208.png" group-title="Кино",Зал 8
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2575/index.m3u8
-#EXTINF:-1 tvg-id="Зал 9" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Зал%209.png" group-title="Кино",Зал 9
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2576/index.m3u8
-#EXTINF:-1 tvg-id="Иллюзион+ HD orig" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Иллюзион+%20HD%20orig.png" group-title="Кино",Иллюзион+ HD orig
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9079/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-indiyskoe.png" group-title="Кино",Индийское
 https://live.antenna-tv.com/indiyskoe/index.m3u8
-#EXTINF:-1 tvg-id="Индийское Кино" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Индийское%20Кино.png" group-title="Кино",Индийское Кино
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/146/index.m3u8
+#EXTINF:-1 tvg-id="ИНДИЙСКОЕ КИНО" tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D0%B4%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" group-title="Кино",ИНДИЙСКОЕ КИНО
+https://live.uspeh.my/8038/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-istoki.png" group-title="Кино",Истоки
 https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=UFcObdXgmj-_Y1_UEbQXUg&e=2097192868
-#EXTINF:-1 tvg-id="Камеди HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Камеди%20HD.png" group-title="Кино",Камеди HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2441/index.m3u8
+#EXTINF:-1 tvg-id="Камеди HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BC%D0%B5%D0%B4%D0%B8%20HD%20orig.png" group-title="Кино",Камеди HD
+https://live.uspeh.my/8942/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kanada-i-avstraliya.png" group-title="Кино",Канада и Австралия
 https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
-#EXTINF:-1 tvg-id="Кинеко HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кинеко%20HD.png" group-title="Кино",Кинеко HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9135/index.m3u8
 #EXTINF:-1 tvg-id="Kino1.ru" tvg-logo="https://i.imgur.com/zsCPLs4.png" group-title="Кино",Кино 1 International
 https://autopilot.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино 24
 http://185.249.173.133:3333/play/a09p/index.m3u8
-#EXTINF:-1 tvg-id="Кино UHD 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кино%20UHD%204K.png" group-title="Кино",Кино UHD 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/5004/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино- Последний концерт в Лужниках
 https://v2.catcast.tv/videos/ch40908/171120210453_112762/video.mp4
-#EXTINF:-1 tvg-id="Кинокомедия HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кинокомедия%20HD.png" group-title="НТВ+",Кинокомедия HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/7248/index.m3u8
-#EXTINF:-1 tvg-id="КиноКульт HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/КиноКульт%20HD.png" group-title="Кино",КиноКульт HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31914/index.m3u8
-#EXTINF:-1 tvg-id="Киноман" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Киноман.png" group-title="Кино",Киноман
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2121/index.m3u8
 #EXTINF:-1 group-title="Кино",КиноМеню
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
-#EXTINF:-1 tvg-id="Киномикс HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Киномикс%20HD.png" group-title="НТВ+",Киномикс HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/7249/index.m3u8
-#EXTINF:-1 tvg-id="Кинопоказ HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кинопоказ%20HD.png" group-title="Кино",Кинопоказ HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2439/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносат
 https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
-#EXTINF:-1 tvg-id="Киносвидание HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Киносвидание%20HD.png" group-title="НТВ+",Киносвидание HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/7245/index.m3u8
 #EXTINF:-1 tvg-id="kinosezon" tvg-logo="https://iptvx.one/picons/kinosezon.png" group-title="Кино",КиноСезон (1080p)
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 tvg-id="Киносемья HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Киносемья%20HD.png" group-title="НТВ+",Киносемья HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/7244/index.m3u8
-#EXTINF:-1 tvg-id="Киносерия HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Киносерия%20HD.png" group-title="НТВ+",Киносерия HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19229/index.m3u8
-#EXTINF:-1 tvg-id="KinoTV.ru" tvg-logo="https://i.imgur.com/sMpamNO.png" group-title="НТВ+",КИНОТВ
-https://vod.tuva.ru/kinotv/index.m3u8
-#EXTINF:-1 tvg-id="КИНОУЖАС" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%83%D0%B6%D0%B0%D1%81%20HD%20orig.png" group-title="НТВ+",КИНОУЖАС
-https://live.uspeh.my/8357/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="Кинохит HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кинохит%20HD.png" group-title="НТВ+",Кинохит HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/7250/index.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино
 https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино (2)
 https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komedii.png" group-title="Кино",Комедии
 https://live.antenna-tv.com/komedii/index.m3u8
-#EXTINF:-1 tvg-id="Комедийное HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Комедийное%20HD.png" group-title="Кино",Комедийное HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/912/index.m3u8
+#EXTINF:-1 tvg-id="Комедийное HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D0%B9%D0%BD%D0%BE%D0%B5%20HD%20orig.png" group-title="Кино",Комедийное HD
+https://live.uspeh.my/8323/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komediynye-boeviki.png" group-title="Кино",Комедийные боевики
 https://live.antenna-tv.com/komedii-boeviki/index.m3u8
-#EXTINF:-1 tvg-id="Комедия" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Комедия.png" group-title="Кино",Комедия
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/733/index.m3u8
+#EXTINF:-1 tvg-id="Комедия" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20orig.png" group-title="Кино",Комедия
+https://live.uspeh.my/8648/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kosmos-i-budushchee.png" group-title="Кино",Космос и будущее
 https://live.antenna-tv.com/kosmos/index.m3u8
 #EXTINF:-1 tvg-id="Красная Линия" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20orig.png" group-title="Кино",Красная Линия
 https://live.uspeh.my/8390/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="krasnaya-linia" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" group-title="Кино",Красная линия (480p)
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kriminalnye-komedii.png" group-title="Кино",Криминальные комедии
-https://live.antenna-tv.com/krimkom/index.m3u8
-#EXTINF:-1 tvg-id="Лавстори HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Лавстори%20HD.png" group-title="Кино",Лавстори HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2034/index.m3u8
-#EXTINF:-1 tvg-id="Любимое HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Любимое%20HD.png" group-title="Кино",Любимое HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2106/index.m3u8
-#EXTINF:-1 tvg-id="Любимое Кино HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Любимое%20Кино%20HD.png" group-title="Кино",Любимое Кино HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/20014/index.m3u8
+#EXTINF:-1 tvg-id="Любимое HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20HD%20orig.png" group-title="Кино",Любимое HD
+https://live.uspeh.my/8310/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Любимое кино HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" group-title="Кино",Любимое кино HD
+https://live.uspeh.my/8946/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://ngrch.github.io/iptv/logos/m24.png" group-title="Кино",М24 Москва
 https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=ysXhIE6sLXBt9IuFNPIDpA&e=2097153898
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-melodramy.png" group-title="Кино",Мелодрамы
@@ -293,30 +195,16 @@ https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
 https://live.antenna-tv.com/mistika/index.m3u8
 #EXTINF:-1 tvg-id="doverie" tvg-logo="https://ngrch.github.io/iptv/logos/moskva-doverie.png" group-title="Кино",Москва Доверие
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
-#EXTINF:-1 tvg-id="Мосфильм. Золотая коллекция +4 HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Мосфильм.%20Золотая%20коллекция%20+4%20HD.png" group-title="Кино",Мосфильм. Золотая коллекция +4 HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17022/index.m3u8
-#EXTINF:-1 tvg-id="Мужское Кино HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Мужское%20Кино%20HD.png" group-title="НТВ+",Мужское Кино HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10045/index.m3u8
 #EXTINF:-1 tvg-id="UCMJJw8ybEUxDH" group-title="Кино",Музыка Кино International
 https://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-multach.png" group-title="Кино",Мультач
 https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=1BFfixHvZoUuC4ebgWjtzA&e=2097192872
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-multfilmy.png" group-title="Кино",Мультфильмы
 https://live.antenna-tv.com/multfilmy/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-myuzikly.png" group-title="Кино",Мюзиклы
-https://live.antenna-tv.com/myuzikly/index.m3u8
-#EXTINF:-1 tvg-id="Наш Кинопоказ HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Наш%20Кинопоказ%20HD.png" group-title="Кино",Наш Кинопоказ HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2434/index.m3u8
 #EXTINF:-1 tvg-id="Наше HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20HD.png" group-title="Кино",Наше HD
 https://live.uspeh.my/8059/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="Наше Мужское HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Наше%20Мужское%20HD.png" group-title="Кино",Наше Мужское HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2440/index.m3u8
-#EXTINF:-1 tvg-id="Наше Новое Кино HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Наше%20Новое%20Кино%20HD.png" group-title="Кино",Наше Новое Кино HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19231/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-nika.png" group-title="Кино",Ника
-https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=nk4RJbzpd-WY_iOpffMSXw&e=2097192851
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-nntv.png" group-title="Кино",ННТВ
-https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=3gXZnzCU0PlAynGXw7urtg&e=2096112146
+#EXTINF:-1 tvg-id="Наше Мужское HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20HD%20orig.png" group-title="Кино",Наше Мужское HD
+https://live.uspeh.my/8740/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 group-title="Кино",Новое Кино
 http://176.113.48.221:8986/34
 #EXTINF:-1 tvg-id="НСТ" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%A1%D0%A2%20orig.png" group-title="Кино",НСТ
@@ -327,50 +215,30 @@ http://85.117.61.97:8000/play/a019/index.m3u8
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://i.imgur.com/FfKBvz5.png" group-title="Кино",НТВ Хит (576p)
 https://cdn.ntv.ru/th_hit/playlist.m3u8
-#EXTINF:-1 tvg-id="Остросюжетное HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Остросюжетное%20HD.png" group-title="Кино",Остросюжетное HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/904/index.m3u8
+#EXTINF:-1 tvg-id="Остросюжетное HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D1%81%D1%8E%D0%B6%D0%B5%D1%82%D0%BD%D0%BE%D0%B5%20HD%20orig.png" group-title="Кино",Остросюжетное HD
+https://live.uspeh.my/8184/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="otr" tvg-logo="https://ngrch.github.io/iptv/logos/otr.png" group-title="Кино",ОТР
 https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=LH5S5qEP4JGhP8BL3GY_1g&e=2097192867
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-po-realnym-sobytiyam.png" group-title="Кино",По реальным событиям
 https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
-#EXTINF:-1 tvg-id="Победа HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Победа%20HD.png" group-title="Кино",Победа HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/5052/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-podrostkovoe.png" group-title="Кино",Подростковое
 https://live.antenna-tv.com/podrostki/index.m3u8
-#EXTINF:-1 tvg-id="Премиальное FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Премиальное%20FHD.png" group-title="Кино",Премиальное FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2410/index.m3u8
-#EXTINF:-1 tvg-id="Премиальное HD 50" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Премиальное%20HD%2050.png" group-title="Кино",Премиальное HD 50
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10017/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-pro-zhivotnykh.png" group-title="Кино",Про животных
 https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
-#EXTINF:-1 tvg-id="Про Любовь HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Про%20Любовь%20HD.png" group-title="Кино",Про Любовь HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2430/index.m3u8
+#EXTINF:-1 tvg-id="Про Любовь HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D0%BE%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C%20HD%20orig.png" group-title="Кино",Про Любовь HD
+https://live.uspeh.my/8940/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 group-title="Кино",Пёс
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-radost-moya.png" group-title="Кино",Радость моя
 https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=EghdTSCn4GrKfbkuc2r8Pg&e=2097192873
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-retro.png" group-title="Кино",Ретро
 https://live.antenna-tv.com/retro-kino/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-retro-fantastika.png" group-title="Кино",Ретро-фантастика
-https://live.antenna-tv.com/retro-fantastika/index.m3u8
 #EXTINF:-1 tvg-id="РОДНОЕ КИНО" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" group-title="Кино",РОДНОЕ КИНО
 https://live.uspeh.my/8096/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-romanticheskie-komedii.png" group-title="Кино",Романтические комедии
-https://live.antenna-tv.com/romkom/index.m3u8
-#EXTINF:-1 group-title="Кино",Романтичное HD
-https://live.uspeh.my/8948/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskie-komedii.png" group-title="Кино",Российские комедии
 https://live.antenna-tv.com/russkie-komedii/index.m3u8
-#EXTINF:-1 tvg-id="Русский бестселлер orig" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Русский%20бестселлер%20orig.png" group-title="Кино",Русский бестселлер orig
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9141/index.m3u8
 #EXTINF:-1 tvg-id="RusskiyDetektiv.ru@SD" tvg-logo="https://i.imgur.com/H3qhN8S.png" group-title="Кино",Русский детектив
 https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
-#EXTINF:-1 tvg-id="Русский иллюзион HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Русский%20иллюзион%20HD.png" group-title="Кино",Русский иллюзион HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2114/index.m3u8
-#EXTINF:-1 tvg-id="Русский роман HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Русский%20роман%20HD.png" group-title="Кино",Русский роман HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2076/index.m3u8
-#EXTINF:-1 tvg-id="Сапфир HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Сапфир%20HD.png" group-title="Кино",Сапфир HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/6389/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-svaty.png" group-title="Кино",Сваты
 https://live.antenna-tv.com/eshe-svaty/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-skazki.png" group-title="Кино",Сказки
@@ -379,52 +247,34 @@ https://live.antenna-tv.com/skazki/index.m3u8
 https://live.antenna-tv.com/skandinavskoe/index.m3u8
 #EXTINF:-1 group-title="Кино",Скорая помощь
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-smayl.png" group-title="Кино",Смайл
-https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043
-#EXTINF:-1 tvg-id="Советская киноклассика HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Советская%20киноклассика%20HD.png" group-title="Кино",Советская киноклассика HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2146/index.m3u8
+#EXTINF:-1 tvg-id="Советская киноклассика HD" tvg-logo="https://icon.uspeh.my/icon/sov.png" group-title="Кино",Советская киноклассика HD
+https://live.uspeh.my/9461/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-sovetskie-detektivy.png" group-title="Кино",Советские детективы
 https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-sovetskie-komedii.png" group-title="Кино",Советские комедии
 https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-sovetskoe.png" group-title="Кино",Советское
-https://live.antenna-tv.com/sovetskoe/index.m3u8
 #EXTINF:-1 tvg-id="sovkino" tvg-logo="https://iptvx.one/picons/sovkino.png" group-title="Кино",Советское кино (720p)
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-solntse.png" group-title="Кино",Солнце
 https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=-Z5yYix-SPEg_gw-Szt6-Q&e=2097192874
-#EXTINF:-1 tvg-id="spas" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png" group-title="Кино",Спас
-https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=ZdqXeZ9-89UzU_VaIUkiBQ&e=2097192870
-#EXTINF:-1 tvg-id="Страшное HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Страшное%20HD.png" group-title="Кино",Страшное HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/7247/index.m3u8
+#EXTINF:-1 tvg-id="Страшное HD" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%82%D1%80%D0%B0%D1%88%D0%BD%D0%BE%D0%B5%20HD.png" group-title="Кино",Страшное HD
+https://live.uspeh.my/8198/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png" group-title="Кино",СТС Love
 https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=29aA4KNn1aV6d_vJSvKt7Q&e=2097153902
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-supergeroi.png" group-title="Кино",Супергерои
 https://live.antenna-tv.com/supergeroi/index.m3u8
-#EXTINF:-1 tvg-id="ТВ 21 orig" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/ТВ%2021%20orig.png" group-title="Кино",ТВ 21 orig
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9130/index.m3u8
-#EXTINF:-1 tvg-id="Твое ТВ HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Твое%20ТВ%20HD.png" group-title="Кино",Твое ТВ HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14229/index.m3u8
 #EXTINF:-1 tvg-id="tvoetv-humor" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp" group-title="Кино",Твоё ТВ - Юмор (1080p)
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-tyurma-i-pobeg.png" group-title="Кино",Тюрьма и побег
 https://live.antenna-tv.com/tyurma/index.m3u8
-#EXTINF:-1 tvg-id="Феникс плюс Кино HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Феникс%20плюс%20Кино%20HD.png" group-title="Кино",Феникс плюс Кино HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/16154/index.m3u8
 #EXTINF:-1 tvg-id="Феникс+ Кино" tvg-logo="https://icon.uspeh.my/icon/%D0%A4%D0%B5%D0%BD%D0%B8%D0%BA%D1%81%20%D0%BF%D0%BB%D1%8E%D1%81%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" group-title="Кино",Феникс+ Кино
 https://live.uspeh.my/8412/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="Хит HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Хит%20HD.png" group-title="Кино",Хит HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/2438/index.m3u8
-#EXTINF:-1 tvg-id="Шокирующее HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Шокирующее%20HD.png" group-title="Кино",Шокирующее HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/6299/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-shou-benni-khilla.png" group-title="Кино",Шоу Бенни Хилла
 https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-shpionskoe.png" group-title="Кино",Шпионское
 https://live.antenna-tv.com/shpionskoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-ekranizatsii.png" group-title="Кино",Экранизации
 https://live.antenna-tv.com/ekranizacii/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-yuurgu.png" group-title="Кино",ЮУРГУ
-https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=60jSLL3FiMyPniziz_mSwQ&e=2097192846
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-gorkogo.png" group-title="Кино / 100%",100% Горького
 https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-detskoe.png" group-title="Кино / 100%",100% Детское
@@ -495,70 +345,20 @@ https://live.uspeh.my/8955/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8802/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="CineMan ПёС + ЛИХАЧ HD" tvg-logo="https://icon.uspeh.my/icon/cineman-pes.png" group-title="Кино / CineMan",CineMan ПёС + ЛИХАЧ HD
 https://live.uspeh.my/8824/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="CineMan Расследование авиакатастроф HD" tvg-logo="https://icon.uspeh.my/icon/cineman-aircrash.png" group-title="Кино / CineMan",CineMan Расследование авиакатастроф HD
-https://live.uspeh.my/8826/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="CineMan Сваты HD" tvg-logo="https://icon.uspeh.my/icon/cineman-svaty.png" group-title="Кино / CineMan",CineMan Сваты HD
 https://live.uspeh.my/8825/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="CineMan Триллер HD" tvg-logo="https://icon.uspeh.my/icon/cineman-thriller.png" group-title="Кино / CineMan",CineMan Триллер HD
-https://live.uspeh.my/8954/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="CineMan Ужасы HD" tvg-logo="https://icon.uspeh.my/icon/cineman-uzhasy.png" group-title="Кино / CineMan",CineMan Ужасы HD
 https://live.uspeh.my/8960/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="CineMan Фитнес" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/CineMan%20Фитнес.png" group-title="Кино / CineMan",CineMan Фитнес
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31629/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Аниме FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Аниме%20FHD.png" group-title="Кино / Liberty",Liberty Аниме FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17029/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Боевики FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Боевики%20FHD.png" group-title="Кино / Liberty",Liberty Боевики FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15096/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Кино ENG 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Кино%20ENG%204K.png" group-title="Кино / Liberty",Liberty Кино ENG 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17060/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Кино UKR FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Кино%20UKR%20FHD.png" group-title="Кино / Liberty",Liberty Кино UKR FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31660/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Комедии FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Комедии%20FHD.png" group-title="Кино / Liberty",Liberty Комедии FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/16054/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Короткометражки FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Короткометражки%20FHD.png" group-title="Кино / Liberty",Liberty Короткометражки FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15091/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Легенда 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Легенда%204K.png" group-title="Кино / Liberty",Liberty Легенда 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19308/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Марвел FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Марвел%20FHD.png" group-title="Кино / Liberty",Liberty Марвел FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15090/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Мелодрамы FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Мелодрамы%20FHD.png" group-title="Кино / Liberty",Liberty Мелодрамы FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15095/index.m3u8
-#EXTINF:-1 tvg-id="Liberty МиМ FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20МиМ%20FHD.png" group-title="Кино / Liberty",Liberty МиМ FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19306/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Мульт ENG 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Мульт%20ENG%204K.png" group-title="Кино / Liberty",Liberty Мульт ENG 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17061/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Планктон FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Планктон%20FHD.png" group-title="Кино / Liberty",Liberty Планктон FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/20140/index.m3u8
-#EXTINF:-1 tvg-id="Liberty РусФильм 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20РусФильм%204K.png" group-title="Кино / Liberty",Liberty РусФильм 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18046/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Сваты FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Сваты%20FHD.png" group-title="Кино / Liberty",Liberty Сваты FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15164/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Семейный 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Семейный%204K.png" group-title="Кино / Liberty",Liberty Семейный 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18178/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Симпсоны FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Симпсоны%20FHD.png" group-title="Кино / Liberty",Liberty Симпсоны FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15111/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Сказки FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Сказки%20FHD.png" group-title="Кино / Liberty",Liberty Сказки FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19304/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Союз 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Союз%204K.png" group-title="Кино / Liberty",Liberty Союз 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19307/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Триллеры 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Триллеры%204K.png" group-title="Кино / Liberty",Liberty Триллеры 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15089/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Турк Фильм 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Турк%20Фильм%204K.png" group-title="Кино / Liberty",Liberty Турк Фильм 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19303/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Ужасы 4K" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Ужасы%204K.png" group-title="Кино / Liberty",Liberty Ужасы 4K
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15088/index.m3u8
-#EXTINF:-1 tvg-id="Liberty Фантастика FHD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Liberty%20Фантастика%20FHD.png" group-title="Кино / Liberty",Liberty Фантастика FHD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/19403/index.m3u8
 #EXTINF:-1 tvg-id="MM USSR Детектив HD" tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%94%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%20HD.png" group-title="Кино / MM",MM USSR Детектив HD
 https://live.uspeh.my/8656/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="MM USSR Драма HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20USSR%20Драма%20HD.png" group-title="Кино / MM",MM USSR Драма HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13022/index.m3u8
-#EXTINF:-1 tvg-id="MM USSR Комедия HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20USSR%20Комедия%20HD.png" group-title="Кино / MM",MM USSR Комедия HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13019/index.m3u8
+#EXTINF:-1 tvg-id="MM USSR Драма HD" tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%20HD.png" group-title="Кино / MM",MM USSR Драма HD
+https://live.uspeh.my/8894/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="MM USSR Комедия HD" tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" group-title="Кино / MM",MM USSR Комедия HD
+https://live.uspeh.my/8744/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM USSR Приключения HD" tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" group-title="Кино / MM",MM USSR Приключения HD
 https://live.uspeh.my/8615/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="MM USSR Сказки HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20USSR%20Сказки%20HD.png" group-title="Кино / MM",MM USSR Сказки HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13021/index.m3u8
+#EXTINF:-1 tvg-id="MM USSR Сказки HD" tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8%20HD.png" group-title="Кино / MM",MM USSR Сказки HD
+https://live.uspeh.my/8616/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="MM Агата Кристи HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%90%D0%B3%D0%B0%D1%82%D0%B0%20%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%20HD.png" group-title="Кино / MM",MM Агата Кристи HD
 https://live.uspeh.my/8618/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM Боевик Classic HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%91%D0%BE%D0%B5%D0%B2%D0%B8%D0%BA%20Classic%20HD.png" group-title="Кино / MM",MM Боевик Classic HD
@@ -569,170 +369,52 @@ https://live.uspeh.my/8745/video.m3u8?token=CnzFfhGywnYLtwQr
 https://live.uspeh.my/8619/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="MM Воронины HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B8%D0%BD%D1%8B%20HD.png" group-title="Кино / MM",MM Воронины HD
 https://live.uspeh.my/8620/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="MM Грайндхаус HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Грайндхаус%20HD.png" group-title="Кино / MM",MM Грайндхаус HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13025/index.m3u8
-#EXTINF:-1 tvg-id="MM Катастрофа HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Катастрофа%20HD.png" group-title="Кино / MM",MM Катастрофа HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13034/index.m3u8
-#EXTINF:-1 tvg-id="MM Киберпанк HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Киберпанк%20HD.png" group-title="Кино / MM",MM Киберпанк HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13036/index.m3u8
-#EXTINF:-1 tvg-id="MM Кинофестиваль HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Кинофестиваль%20HD.png" group-title="Кино / MM",MM Кинофестиваль HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31621/index.m3u8
-#EXTINF:-1 tvg-id="MM Комедия Classic HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Комедия%20Classic%20HD.png" group-title="Кино / MM",MM Комедия Classic HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13037/index.m3u8
+#EXTINF:-1 tvg-id="MM Катастрофа HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D0%B0%20HD.png" group-title="Кино / MM",MM Катастрофа HD
+https://live.uspeh.my/8746/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="MM Киберпанк HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%BF%D0%B0%D0%BD%D0%BA%20HD.png" group-title="Кино / MM",MM Киберпанк HD
+https://live.uspeh.my/8545/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="MM Кинофестиваль HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%B8%D0%BD%D0%BE%D1%84%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C%20HD.png" group-title="Кино / MM",MM Кинофестиваль HD
+https://live.uspeh.my/8658/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="MM Комедия Classic HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20Classic%20HD.png" group-title="Кино / MM",MM Комедия Classic HD
+https://live.uspeh.my/8789/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="MM Комедия HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" group-title="Кино / MM",MM Комедия HD
 https://live.uspeh.my/8708/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="MM Криминал HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Криминал%20HD.png" group-title="Кино / MM",MM Криминал HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13039/index.m3u8
-#EXTINF:-1 tvg-id="MM Крутые 90-е HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Крутые%2090-е%20HD.png" group-title="Кино / MM",MM Крутые 90-е HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13040/index.m3u8
-#EXTINF:-1 tvg-id="MM Кунг-Фу HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Кунг-Фу%20HD.png" group-title="Кино / MM",MM Кунг-Фу HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13041/index.m3u8
-#EXTINF:-1 tvg-id="MM Мифология HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Мифология%20HD.png" group-title="Кино / MM",MM Мифология HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13044/index.m3u8
+#EXTINF:-1 tvg-id="MM Кунг-Фу HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D1%83%D0%BD%D0%B3-%D0%A4%D1%83%20HD.png" group-title="Кино / MM",MM Кунг-Фу HD
+https://live.uspeh.my/8559/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="MM Мифология HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9C%D0%B8%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%20HD.png" group-title="Кино / MM",MM Мифология HD
+https://live.uspeh.my/8625/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM Нуар HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9D%D1%83%D0%B0%D1%80%20HD.png" group-title="Кино / MM",MM Нуар HD
 https://live.uspeh.my/8733/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="MM Погружение HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Погружение%20HD.png" group-title="Кино / MM",MM Погружение HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13047/index.m3u8
-#EXTINF:-1 tvg-id="MM Полицейский с Рублёвки HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Полицейский%20с%20Рублёвки%20HD.png" group-title="Кино / MM",MM Полицейский с Рублёвки HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13049/index.m3u8
-#EXTINF:-1 tvg-id="MM Приключения HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Приключения%20HD.png" group-title="Кино / MM",MM Приключения HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13048/index.m3u8
+#EXTINF:-1 tvg-id="MM Приключения HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" group-title="Кино / MM",MM Приключения HD
+https://live.uspeh.my/8779/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="MM Сваты HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" group-title="Кино / MM",MM Сваты HD
 https://live.uspeh.my/8893/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="MM Семейный 1 HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Семейный%201%20HD.png" group-title="Кино / MM",MM Семейный 1 HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13097/index.m3u8
-#EXTINF:-1 tvg-id="MM Семейный 2 HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Семейный%202%20HD.png" group-title="Кино / MM",MM Семейный 2 HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13098/index.m3u8
-#EXTINF:-1 tvg-id="MM Синематограф HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Синематограф%20HD.png" group-title="Кино / MM",MM Синематограф HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13061/index.m3u8
+#EXTINF:-1 tvg-id="MM Семейный 1 HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%201%20HD.png" group-title="Кино / MM",MM Семейный 1 HD
+https://live.uspeh.my/8442/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM Ситком 2.0 HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B8%D1%82%D0%BA%D0%BE%D0%BC%202.0%20HD.png" group-title="Кино / MM",MM Ситком 2.0 HD
 https://live.uspeh.my/8623/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM Ситком HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B8%D1%82%D0%BA%D0%BE%D0%BC%20HD.png" group-title="Кино / MM",MM Ситком HD
 https://live.uspeh.my/8628/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="MM Скорость HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Скорость%20HD.png" group-title="Кино / MM",MM Скорость HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13053/index.m3u8
-#EXTINF:-1 tvg-id="MM Стивен Кинг HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Стивен%20Кинг%20HD.png" group-title="Кино / MM",MM Стивен Кинг HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13055/index.m3u8
+#EXTINF:-1 tvg-id="MM Стивен Кинг HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D1%82%D0%B8%D0%B2%D0%B5%D0%BD%20%D0%9A%D0%B8%D0%BD%D0%B3%20HD.png" group-title="Кино / MM",MM Стивен Кинг HD
+https://live.uspeh.my/8629/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="MM Супергерои HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B8%20HD.png" group-title="Кино / MM",MM Супергерои HD
 https://live.uspeh.my/8710/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="MM Триллер HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A2%D1%80%D0%B8%D0%BB%D0%BB%D0%B5%D1%80%20HD.png" group-title="Кино / MM",MM Триллер HD
 https://live.uspeh.my/8778/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="MM Ужастик HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Ужастик%20HD.png" group-title="Кино / MM",MM Ужастик HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13059/index.m3u8
 #EXTINF:-1 tvg-id="MM Фантастика HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A4%D0%B0%D0%BD%D1%82%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20HD.png" group-title="Кино / MM",MM Фантастика HD
 https://live.uspeh.my/8631/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
-#EXTINF:-1 tvg-id="MM Фобия HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/MM%20Фобия%20HD.png" group-title="Кино / MM",MM Фобия HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13063/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Байки из склепа" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Байки%20из%20склепа.png" group-title="Кино / StrahTV",StrahTV Байки из склепа
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31711/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Громовы" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Громовы.png" group-title="Кино / StrahTV",StrahTV Громовы
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31712/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Интерны ТВ" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Интерны%20ТВ.png" group-title="Кино / StrahTV",StrahTV Интерны ТВ
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11060/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Коломбо" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Коломбо.png" group-title="Кино / StrahTV",StrahTV Коломбо
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31713/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Космо HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Космо%20HD.png" group-title="Кино / StrahTV",StrahTV Космо HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11065/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Однажды в милиции" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Однажды%20в%20милиции.png" group-title="Кино / StrahTV",StrahTV Однажды в милиции
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31715/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Репка HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Репка%20HD.png" group-title="Кино / StrahTV",StrahTV Репка HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31719/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Сваты" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Сваты.png" group-title="Кино / StrahTV",StrahTV Сваты
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11062/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Страх 2.0 HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Страх%202.0%20HD.png" group-title="Кино / StrahTV",StrahTV Страх 2.0 HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31720/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Страх HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Страх%20HD.png" group-title="Кино / StrahTV",StrahTV Страх HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11069/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Универ ТВ" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Универ%20ТВ.png" group-title="Кино / StrahTV",StrahTV Универ ТВ
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11063/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Фантастика 2.0 HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Фантастика%202.0%20HD.png" group-title="Кино / StrahTV",StrahTV Фантастика 2.0 HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31722/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Хит HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Хит%20HD.png" group-title="Кино / StrahTV",StrahTV Хит HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11064/index.m3u8
-#EXTINF:-1 tvg-id="StrahTV Юнит HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/StrahTV%20Юнит%20HD.png" group-title="Кино / StrahTV",StrahTV Юнит HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11071/index.m3u8
-#EXTINF:-1 tvg-id="VB Назад в СССР HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VB%20Назад%20в%20СССР%20HD.png" group-title="Кино / VB",VB Назад в СССР HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/20175/index.m3u8
-#EXTINF:-1 tvg-id="VB Спецназ-Диверсант HD" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VB%20Спецназ-Диверсант%20HD.png" group-title="Кино / VB",VB Спецназ-Диверсант HD
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/20176/index.m3u8
-#EXTINF:-1 tvg-id="VF Без цензуры" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Без%20цензуры.png" group-title="Кино / VF",VF Без цензуры
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17017/index.m3u8
-#EXTINF:-1 tvg-id="VF Бесстыжие" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Бесстыжие.png" group-title="Кино / VF",VF Бесстыжие
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10075/index.m3u8
-#EXTINF:-1 tvg-id="VF Вестерн" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Вестерн.png" group-title="Кино / VF",VF Вестерн
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/31553/index.m3u8
-#EXTINF:-1 tvg-id="VF Владимир Высоцкий" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Владимир%20Высоцкий.png" group-title="Кино / VF",VF Владимир Высоцкий
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10066/index.m3u8
-#EXTINF:-1 tvg-id="VF Военные" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Военные.png" group-title="Кино / VF",VF Военные
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10082/index.m3u8
-#EXTINF:-1 tvg-id="VF Гарри Поттер" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Гарри%20Поттер.png" group-title="Кино / VF",VF Гарри Поттер
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14230/index.m3u8
-#EXTINF:-1 tvg-id="VF Два с половиной человека" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Два%20с%20половиной%20человека.png" group-title="Кино / VF",VF Два с половиной человека
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10062/index.m3u8
-#EXTINF:-1 tvg-id="VF Доктор Хаус" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Доктор%20Хаус.png" group-title="Кино / VF",VF Доктор Хаус
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17016/index.m3u8
-#EXTINF:-1 tvg-id="VF Карточный домик" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Карточный%20домик.png" group-title="Кино / VF",VF Карточный домик
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/14221/index.m3u8
-#EXTINF:-1 tvg-id="VF Киностудия им. Горького" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Киностудия%20им.%20Горького.png" group-title="Кино / VF",VF Киностудия им. Горького
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18122/index.m3u8
-#EXTINF:-1 tvg-id="VF Криминал" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Криминал.png" group-title="Кино / VF",VF Криминал
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13093/index.m3u8
-#EXTINF:-1 tvg-id="VF Мосфильм" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Мосфильм.png" group-title="Кино / VF",VF Мосфильм
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10084/index.m3u8
-#EXTINF:-1 tvg-id="VF Мыльные оперы" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Мыльные%20оперы.png" group-title="Кино / VF",VF Мыльные оперы
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13088/index.m3u8
-#EXTINF:-1 tvg-id="VF Наша победа" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Наша%20победа.png" group-title="Кино / VF",VF Наша победа
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10083/index.m3u8
-#EXTINF:-1 tvg-id="VF Наша Раша" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Наша%20Раша.png" group-title="Кино / VF",VF Наша Раша
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17010/index.m3u8
-#EXTINF:-1 tvg-id="VF Одесская киностудия" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Одесская%20киностудия.png" group-title="Кино / VF",VF Одесская киностудия
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18120/index.m3u8
-#EXTINF:-1 tvg-id="VF Оскар" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Оскар.png" group-title="Кино / VF",VF Оскар
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/11122/index.m3u8
-#EXTINF:-1 tvg-id="VF Премьера" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Премьера.png" group-title="Кино / VF",VF Премьера
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10051/index.m3u8
-#EXTINF:-1 tvg-id="VF Реальные пацаны" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Реальные%20пацаны.png" group-title="Кино / VF",VF Реальные пацаны
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17015/index.m3u8
-#EXTINF:-1 tvg-id="VF Рижская киностудия" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Рижская%20киностудия.png" group-title="Кино / VF",VF Рижская киностудия
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18123/index.m3u8
-#EXTINF:-1 tvg-id="VF С новым годом!" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20С%20новым%20годом!.png" group-title="Кино / VF",VF С новым годом!
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15524/index.m3u8
-#EXTINF:-1 tvg-id="VF Сваты" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Сваты.png" group-title="Кино / VF",VF Сваты
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13080/index.m3u8
-#EXTINF:-1 tvg-id="VF Свердловская киностудия" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Свердловская%20киностудия.png" group-title="Кино / VF",VF Свердловская киностудия
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18124/index.m3u8
-#EXTINF:-1 tvg-id="VF Сверхъестественное" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Сверхъестественное.png" group-title="Кино / VF",VF Сверхъестественное
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17003/index.m3u8
-#EXTINF:-1 tvg-id="VF Солдаты" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Солдаты.png" group-title="Кино / VF",VF Солдаты
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13081/index.m3u8
-#EXTINF:-1 tvg-id="VF Счастливы Вместе" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Счастливы%20Вместе.png" group-title="Кино / VF",VF Счастливы Вместе
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9242/index.m3u8
-#EXTINF:-1 tvg-id="VF Тайны следствия" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Тайны%20следствия.png" group-title="Кино / VF",VF Тайны следствия
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13082/index.m3u8
-#EXTINF:-1 tvg-id="VF Ужасы" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Ужасы.png" group-title="Кино / VF",VF Ужасы
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10008/index.m3u8
-#EXTINF:-1 tvg-id="VF Ужасы VHS" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Ужасы%20VHS.png" group-title="Кино / VF",VF Ужасы VHS
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/10010/index.m3u8
-#EXTINF:-1 tvg-id="VF Универ" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Универ.png" group-title="Кино / VF",VF Универ
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/13084/index.m3u8
-#EXTINF:-1 tvg-id="VF Ходячие мертвецы" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Ходячие%20мертвецы.png" group-title="Кино / VF",VF Ходячие мертвецы
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17014/index.m3u8
-#EXTINF:-1 tvg-id="VF Чернобыль" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/VF%20Чернобыль.png" group-title="Кино / VF",VF Чернобыль
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/17001/index.m3u8
+#EXTINF:-1 tvg-id="MM Фобия HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A4%D0%BE%D0%B1%D0%B8%D1%8F%20HD.png" group-title="Кино / MM",MM Фобия HD
+https://live.uspeh.my/8994/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-anime.png" group-title="Кино / КАДР",КАДР Аниме
 https://live.antenna-tv.com/kadr-anime/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-artkhaus.png" group-title="Кино / КАДР",КАДР Артхаус
 https://live.antenna-tv.com/kadr-arthaus/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-boevik.png" group-title="Кино / КАДР",КАДР Боевик
 https://live.antenna-tv.com/kadr-boevik/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-voennoe.png" group-title="Кино / КАДР",КАДР Военное
-https://live.antenna-tv.com/kadr-voennoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-detektiv.png" group-title="Кино / КАДР",КАДР Детектив
 https://live.antenna-tv.com/kadr-detektiv/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-dok.png" group-title="Кино / КАДР",КАДР Док
 https://live.antenna-tv.com/kadr-dok/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-istoriya.png" group-title="Кино / КАДР",КАДР История
-https://live.antenna-tv.com/kadr-istoriya/index.m3u8
 #EXTINF:-1 group-title="Кино / КАДР",КАДР Кино
 https://live.antenna-tv.com/kadr-kino/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-komediya.png" group-title="Кино / КАДР",КАДР Комедия
@@ -743,8 +425,6 @@ https://live.antenna-tv.com/kadr-malyshi/index.m3u8
 https://live.antenna-tv.com/kadr-melodrama/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-mult.png" group-title="Кино / КАДР",КАДР Мульт
 https://live.antenna-tv.com/kadr-mult/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-nauka.png" group-title="Кино / КАДР",КАДР Наука
-https://live.antenna-tv.com/kadr-nauka/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-novinki.png" group-title="Кино / КАДР",КАДР Новинки
 https://live.antenna-tv.com/kadr-novinki/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priklyucheniya.png" group-title="Кино / КАДР",КАДР Приключения
@@ -789,6 +469,108 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/index.m3u8
 #EXTINF:-1 group-title="Кино / Кинозалы",Кинозалы 9
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="Новые каналы",ANTENNA Epics & Legends
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorror.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="Новые каналы",ANTENNA Horror
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWar.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="Новые каналы",ANTENNA War
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="CineMan СССР HD" tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%A1%D0%A1%D0%A1%D0%A0%20HD.png" group-title="Новые каналы",CineMan СССР HD
+https://live.uspeh.my/9121/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="CineMan Фитнес HD" tvg-logo="https://icon.uspeh.my/icon/cineman-fitnes.png" group-title="Новые каналы",CineMan Фитнес HD
+https://live.uspeh.my/8771/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="KIONХИТ HD" tvg-logo="https://icon.uspeh.my/icon/KION%20%D0%A5%D0%B8%D1%82%20HD.png" group-title="Новые каналы",KIONХИТ HD
+https://live.uspeh.my/8966/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="MM Драма HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%20HD.png" group-title="Новые каналы",MM Драма HD
+https://live.uspeh.my/8634/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="MM Затмение HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%97%D0%B0%D1%82%D0%BC%D0%B5%D0%BD%D0%B8%D0%B5%20HD.png" group-title="Новые каналы",MM Затмение HD
+https://live.uspeh.my/8685/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="MM Ужасы HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A3%D0%B6%D0%B0%D1%81%D1%8B%20HD.png" group-title="Новые каналы",MM Ужасы HD
+https://live.uspeh.my/8725/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-aziatskie-boeviki.png" group-title="Новые каналы",Азиатские боевики
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-anime.png" group-title="Новые каналы",Аниме
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-boeviki.png" group-title="Новые каналы",Боевики
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-velikaya-otechestvennaya.png" group-title="Новые каналы",Великая Отечественная
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vyzhivanie.png" group-title="Новые каналы",Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vysokiy-reyting.png" group-title="Новые каналы",Высокий рейтинг
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-detektivy.png" group-title="Новые каналы",Детективы
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=BGS5CKV4OuYPbYa96L75ag&e=2097192839
+#EXTINF:-1 tvg-id="Еврокино" tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE%20HD%20orig.png" group-title="Новые каналы",Еврокино
+https://live.uspeh.my/8034/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-zhenskoe.png" group-title="Новые каналы",Женское
+https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:-1 tvg-id="Иллюзион+" tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD+%20HD%20orig.png" group-title="Новые каналы",Иллюзион+
+https://live.uspeh.my/8134/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-bollivud.png" group-title="Новые каналы",КАДР Болливуд
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-kult.png" group-title="Новые каналы",КАДР Культ
+https://live.antenna-tv.com/kadr-kult/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-mir.png" group-title="Новые каналы",КАДР Мир
+https://live.antenna-tv.com/kadr-mir/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priroda.png" group-title="Новые каналы",КАДР Природа
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-semya.png" group-title="Новые каналы",КАДР Семья
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:-1 tvg-id="КИНЕКО" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" group-title="Новые каналы",КИНЕКО
+https://live.uspeh.my/8370/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="КИНОКОМЕДИЯ" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" group-title="Новые каналы",КИНОКОМЕДИЯ
+https://live.uspeh.my/8042/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 group-title="Новые каналы",КИНОМИКС HD
+http://176.113.48.221:8986/67
+#EXTINF:-1 tvg-id="Кинопоказ" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%20HD%20orig.png" group-title="Новые каналы",Кинопоказ
+https://live.uspeh.my/8139/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="КИНОПРЕМЬЕРА" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80%D0%B0%20HD%20orig.png" group-title="Новые каналы",КИНОПРЕМЬЕРА
+https://live.uspeh.my/8199/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="КИНОСВИДАНИЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20HD.png" group-title="Новые каналы",КИНОСВИДАНИЕ
+https://live.uspeh.my/8041/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 group-title="Новые каналы",КиноХит
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komedii-uzhasov.png" group-title="Новые каналы",Комедии ужасов
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-lipetskoe-vremya.png" group-title="Новые каналы",Липецкое время
+https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511
+#EXTINF:-1 tvg-id="Мосфильм. Золотая коллекция" tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.%20%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20HD.png" group-title="Новые каналы",Мосфильм. Золотая коллекция
+https://live.uspeh.my/8707/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 group-title="Новые каналы",Мужское кино
+http://176.113.48.221:8986/136
+#EXTINF:-1 tvg-id="НАШЕ НОВОЕ КИНО" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD.png" group-title="Новые каналы",НАШЕ НОВОЕ КИНО
+https://live.uspeh.my/8044/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-novogodnee.png" group-title="Новые каналы",Новогоднее
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-ogrableniya.png" group-title="Новые каналы",Ограбления
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1 tvg-id="pervy" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png" group-title="Новые каналы",Первый
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895
+#EXTINF:-1 tvg-id="ПОБЕДА" tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0%20HD.png" group-title="Новые каналы",ПОБЕДА
+https://live.uspeh.my/8391/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Премиальное HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20FHD.png" group-title="Новые каналы",Премиальное HD
+https://live.uspeh.my/8028/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-prima.png" group-title="Новые каналы",Прима
+https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=eueLbmHnRoX8F-wiSzuwLQ&e=2097192869
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-psikhologicheskie-trillery.png" group-title="Новые каналы",Психологические триллеры
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskoe.png" group-title="Новые каналы",Российское
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:-1 tvg-id="Русский бестселлер" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D0%B5%D1%81%D1%82%D1%81%D0%B5%D0%BB%D0%BB%D0%B5%D1%80%20orig.png" group-title="Новые каналы",Русский бестселлер
+https://live.uspeh.my/8162/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Русский Иллюзион" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD%20HD%20orig.png" group-title="Новые каналы",Русский Иллюзион
+https://live.uspeh.my/8132/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Русский роман" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%20orig.png" group-title="Новые каналы",Русский роман
+https://live.uspeh.my/8010/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png" group-title="Новые каналы",Семейные комедии
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tayna.png" group-title="Новые каналы",Тайна
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tolk.png" group-title="Новые каналы",Толк
+https://bl.rutube.ru/livestream/0115cdc35fb5234242a89de98137dca9/index.m3u8?s=o_a7ZG2Efb0B0Eq_8hq80g&e=2097192862
+#EXTINF:-1 tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Новые каналы",Ю
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="НТВ+",Кинопремьера 2000
 https://tinyurl.com/4tfv9tup/2000/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="НТВ+",Кинопремьера 2001
@@ -1009,12 +791,8 @@ https://tinyurl.com/4tfv9tup/2155/index.m3u8
 https://tinyurl.com/4tfv9tup/2156/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" tvg-logo="https://epgx.site/p/kinopremiera.png" group-title="НТВ+",Кинопремьера HD [IPTVMIR]
 http://starcius-cinema.com/10167/index.m3u8?token=010101010101
-#EXTINF:-1 tvg-id="Кинопремьера HD orig" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кинопремьера%20HD%20orig.png" group-title="НТВ+",Кинопремьера HD orig
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9020/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="НТВ+",Кинопремьера — CineMan tinyurl (Новый!)
 https://tinyurl.com/upwnsw7p/11001/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="НТВ+",Кинопремьера — kazmazpaz (Новый!)
-http://88b9da48.kazmazpaz.ru/iptv/D7M94NBVB5DLFS/742/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="НТВ+",Кинопремьера — tinyurl 2157 (Новый!)
 https://tinyurl.com/4tfv9tup/2157/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="НТВ+",Кинопремьера — tinyurl 2162 (Новый!)
@@ -1167,16 +945,10 @@ https://tinyurl.com/4tfv9tup/2296/index.m3u8
 https://tinyurl.com/4tfv9tup/2297/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="НТВ+",Кинопремьера — tinyurl 2298 (Новый!)
 https://tinyurl.com/4tfv9tup/2298/index.m3u8
-#EXTINF:-1 tvg-id="Триколор Знание" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Триколор%20Знание.png" group-title="Кино / Триколор",Триколор Знание
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18134/index.m3u8
-#EXTINF:-1 tvg-id="Триколор Ментовские войны" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Триколор%20Ментовские%20войны.png" group-title="Кино / Триколор",Триколор Ментовские войны
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18128/index.m3u8
-#EXTINF:-1 tvg-id="Триколор След" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Триколор%20След.png" group-title="Кино / Триколор",Триколор След
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18127/index.m3u8
-#EXTINF:-1 tvg-id="Триколор Советские мультфильмы" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Триколор%20Советские%20мультфильмы.png" group-title="Кино / Триколор",Триколор Советские мультфильмы
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18135/index.m3u8
-#EXTINF:-1 tvg-id="Триколор Шерлок Холмс и доктор Ватсон" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Триколор%20Шерлок%20Холмс%20и%20доктор%20Ватсон.png" group-title="Кино / Триколор",Триколор Шерлок Холмс и доктор Ватсон
-http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/18126/index.m3u8
+#EXTINF:-1 tvg-id="KinoTV.ru" tvg-logo="https://i.imgur.com/sMpamNO.png" group-title="НТВ+",КИНОТВ
+https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 tvg-id="КИНОУЖАС" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%83%D0%B6%D0%B0%D1%81%20HD%20orig.png" group-title="НТВ+",КИНОУЖАС
+https://live.uspeh.my/8357/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="NTV.ru" tvg-logo="https://real.su/wp-content/uploads/2019/12/%D0%9D%D0%A2%D0%92_HD-20220826-123641.png" group-title="Общие",NTV HD
 https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-logo="https://uut-telecom.ru/wp-content/uploads/2021/12/rossiya-1-hd.png" group-title="Общие",Russia-1 HD
