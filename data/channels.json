@@ -145,7 +145,7 @@
   "last_seen": "2026-12-25"
  },
  "id:kinotv.ru": {
-  "name": "КИНОТВ",
+  "name": "Kino TV",
   "first_seen": "baseline",
   "last_seen": "2026-12-25"
  },
@@ -682,7 +682,7 @@
  "name:криминальныекомедии": {
   "name": "Криминальные комедии",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "id:лавстори hd": {
   "name": "Лавстори HD",
@@ -752,7 +752,7 @@
  "name:мюзиклы": {
   "name": "Мюзиклы",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "id:наш кинопоказ hd": {
   "name": "Наш Кинопоказ HD",
@@ -872,7 +872,7 @@
  "name:ретрофантастика": {
   "name": "Ретро-фантастика",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "id:родное кино": {
   "name": "РОДНОЕ КИНО",
@@ -882,7 +882,7 @@
  "name:романтическиекомедии": {
   "name": "Романтические комедии",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "name:романтичное": {
   "name": "Романтичное HD",
@@ -942,7 +942,7 @@
  "name:смайл": {
   "name": "Смайл",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "id:советская киноклассика hd": {
   "name": "Советская киноклассика HD",
@@ -962,7 +962,7 @@
  "name:советское": {
   "name": "Советское",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "id:sovkino": {
   "name": "Советское кино (720p)",
@@ -1052,7 +1052,7 @@
  "name:юургу": {
   "name": "ЮУРГУ",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "name:100горького": {
   "name": "100% Горького",
@@ -1807,7 +1807,7 @@
  "name:кадрвоенное": {
   "name": "КАДР Военное",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "name:кадрдетектив": {
   "name": "КАДР Детектив",
@@ -1822,7 +1822,7 @@
  "name:кадристория": {
   "name": "КАДР История",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "name:кадркино": {
   "name": "КАДР Кино",
@@ -1852,7 +1852,7 @@
  "name:кадрнаука": {
   "name": "КАДР Наука",
   "first_seen": "baseline",
-  "last_seen": "baseline"
+  "last_seen": "2026-12-25"
  },
  "name:кадрновинки": {
   "name": "КАДР Новинки",
@@ -2266,6 +2266,36 @@
  },
  "id:кинеко": {
   "name": "КИНЕКО",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:tayna": {
+  "name": "Тайна (576p)",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:анимач": {
+  "name": "Анимач",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:русскийроман": {
+  "name": "Русский роман",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "id:ntvseries.ru": {
+  "name": "НТВ Сериал",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:премиальное": {
+  "name": "Премиальное HD",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ "name:победа": {
+  "name": "Победа",
   "first_seen": "2026-12-25",
   "last_seen": "2026-12-25"
  }

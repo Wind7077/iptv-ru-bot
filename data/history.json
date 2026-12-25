@@ -333,7 +333,7 @@
  "https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8": {
   "name": "Russia-1 HD",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8": {
   "name": "Russia-1 HD",
@@ -358,12 +358,12 @@
  "https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Белгород)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Благовещенск)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Брянск)",
@@ -398,7 +398,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Иваново)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Йошкар-Ола)",
@@ -418,7 +418,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Калуга)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Кемерово)",
@@ -438,12 +438,12 @@
  "https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Курган)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Кызыл)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Липецк)",
@@ -478,7 +478,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/orel/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Орёл)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Оренбург)",
@@ -498,7 +498,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Петропавловск-Камчатский)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Псков)",
@@ -518,7 +518,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Санкт-Петербург)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Саранск)",
@@ -538,7 +538,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Тамбов)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8": {
   "name": "Россия 1 HD (Тверь)",
@@ -643,7 +643,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8": {
   "name": "Russia-1 (1080p)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8": {
   "name": "Russia-1 +9 (1080p)",
@@ -1375,7 +1375,7 @@
  "https://streaming.televizor-24-tochka.ru/live/4.m3u8": {
   "name": "Первый канал",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-25"
  },
  "http://31.148.48.15/Pervii_kanal_HD/index.m3u8": {
   "name": "Первый канал",
@@ -1407,7 +1407,7 @@
   "last_ok": "2026-12-23"
  },
  "https://cityeden.catcast.tv/content/34393/index.m3u8": {
-  "name": "Сити Эдем КиноАзия",
+  "name": "Сити Эдем - КиноАзия",
   "last_check": "2026-12-25",
   "last_ok": "2026-12-23"
  },
@@ -1794,7 +1794,7 @@
   "last_ok": "2026-12-23"
  },
  "http://flussonic.linkintel.ru/ntv/index.m3u8": {
-  "name": "NTV (Russia) HD (1080p)",
+  "name": "NTV (1080p)",
   "last_check": "2026-12-25"
  },
  "https://cdn.ntv.ru/ntv1/playlist.m3u8": {
@@ -1844,8 +1844,8 @@
  },
  "https://cdn.ntv.ru/th_serial/playlist.m3u8": {
   "name": "НТВ Сериал",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "https://cdn.ntv.ru/th_style/playlist.m3u8": {
   "name": "НТВ Стиль",
@@ -2044,7 +2044,7 @@
  "http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8": {
   "name": "Russia-1 (Алания) (1080p)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8": {
   "name": "Russia-1 (Амур) (1080p)",
@@ -2089,7 +2089,7 @@
  "http://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8": {
   "name": "Russia-1 (Волгоград-ТРВ) (1080p)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/vologda/russia1-sd/index.m3u8": {
   "name": "Россия 1 (Вологда)",
@@ -2339,7 +2339,7 @@
  "http://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8": {
   "name": "Russia-1 (Смоленск) (1080p)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/sochi/russia1-sd/index.m3u8": {
   "name": "Россия 1 (Сочи)",
@@ -3319,7 +3319,7 @@
  },
  "https://strm.yandex.ru/kal/ntv_serial_new/ntv_serial_new0.m3u8": {
   "name": "НТВ Сериал HD",
-  "last_check": "2026-12-24"
+  "last_check": "2026-12-25"
  },
  "https://strm.yandex.ru/kal/ntv_stil/ntv_stil0.m3u8": {
   "name": "НТВ Стиль HD",
@@ -4087,7 +4087,7 @@
   "last_ok": "2026-12-23"
  },
  "http://flussonic.linkintel.ru/cinema/index.m3u8": {
-  "name": "Cinema (Russia) (576p)",
+  "name": "Cinema (576p)",
   "last_check": "2026-12-25"
  },
  "http://catchup.videoline.ru/cinema/playlist.m3u8": {
@@ -4470,7 +4470,7 @@
   "last_ok": "2026-12-23"
  },
  "http://31.148.5.241/kanal_4/index.m3u8": {
-  "name": "NTV (Russia) (576p)",
+  "name": "NTV (576p)",
   "last_check": "2026-12-25"
  },
  "http://176.118.197.101/NTV/index.m3u8": {
@@ -5209,7 +5209,7 @@
  "https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https": {
   "name": "Тайна (576p)",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-25"
  },
  "https://strm.yandex.ru/kal/kinohit_belarus/kinohit_belarus0.m3u8": {
   "name": "Кинохит",
@@ -15328,7 +15328,7 @@
  },
  "http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/16062/index.m3u8": {
   "name": "НТВ Хит HD",
-  "last_check": "2026-12-23",
+  "last_check": "2026-12-25",
   "last_ok": "2026-12-23"
  },
  "http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/15119/index.m3u8": {
@@ -17338,7 +17338,7 @@
  },
  "https://s7.merlive.am/mosfilm/index.m3u8": {
   "name": "Mosfilm Gold Collection",
-  "last_check": "2026-12-24"
+  "last_check": "2026-12-25"
  },
  "https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8": {
   "name": "Mult",
@@ -17375,7 +17375,7 @@
  },
  "https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8": {
   "name": "NTV",
-  "last_check": "2026-12-24"
+  "last_check": "2026-12-25"
  },
  "https://s7.merlive.am/ntvpravo/index.m3u8": {
   "name": "NTV Law",
@@ -17451,7 +17451,7 @@
  },
  "https://s7.merlive.am/starsinema/index.m3u8": {
   "name": "Star Cinema",
-  "last_check": "2026-12-24"
+  "last_check": "2026-12-25"
  },
  "https://tshift-1.telecoma.tv/sts/index.m3u8": {
   "name": "STS",
@@ -18014,7 +18014,7 @@
  "https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852": {
   "name": "Анимач",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-25"
  },
  "https://s84942.cdn.ngenix.net/hls/CH_R28_AOT/variant.m3u8": {
   "name": "АОТВ | Амурская область",
@@ -18403,7 +18403,7 @@
  "https://live.antenna-tv.com/kadr-voennoe/index.m3u8": {
   "name": "КАДР Военное",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live.antenna-tv.com/kadr-detektiv/index.m3u8": {
   "name": "КАДР Детектив",
@@ -18418,7 +18418,7 @@
  "https://live.antenna-tv.com/kadr-istoriya/index.m3u8": {
   "name": "КАДР История",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live.antenna-tv.com/kadr-kino/index.m3u8": {
   "name": "КАДР Кино",
@@ -18458,7 +18458,7 @@
  "https://live.antenna-tv.com/kadr-nauka/index.m3u8": {
   "name": "КАДР Наука",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live.antenna-tv.com/kadr-novinki/index.m3u8": {
   "name": "КАДР Новинки",
@@ -18678,7 +18678,7 @@
  "https://live.antenna-tv.com/krimkom/index.m3u8": {
   "name": "Криминальные комедии",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=2xwALHvZxapXXO_J_be2_g&e=2097192847": {
   "name": "Крым 24",
@@ -18807,7 +18807,7 @@
  "https://live.antenna-tv.com/myuzikly/index.m3u8": {
   "name": "Мюзиклы",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=xnLCaCP1x_dY6PgDuaR9wg&e=2095679016": {
   "name": "Наше Аниме",
@@ -18881,8 +18881,8 @@
  },
  "https://cdn.ntv.ru/th_hit/index.m3u8": {
   "name": "НТВ Хит",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8": {
   "name": "НТК | Калмыкия",
@@ -19104,7 +19104,7 @@
  "https://live.antenna-tv.com/retro-fantastika/index.m3u8": {
   "name": "Ретро-фантастика",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=kmXLJjh3VgpaL_M8man53A&e=2097192871": {
   "name": "Рик и Морти",
@@ -19129,7 +19129,7 @@
  "https://live.antenna-tv.com/romkom/index.m3u8": {
   "name": "Романтические комедии",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live.antenna-tv.com/russkie-komedii/index.m3u8": {
   "name": "Российские комедии",
@@ -19283,7 +19283,7 @@
  "https://live.antenna-tv.com/sovetskoe/index.m3u8": {
   "name": "Советское",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8": {
   "name": "Солнце",
@@ -19557,7 +19557,7 @@
  "https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=60jSLL3FiMyPniziz_mSwQ&e=2097192846": {
   "name": "ЮУРГУ",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://s34351.cdn.ngenix.net/hls/CH_R14_YKT/variant.m3u8": {
   "name": "Якутия 24 | Якутия",
@@ -19865,8 +19865,8 @@
  },
  "https://cdn.ntv.ru/th_serial/index.m3u8": {
   "name": "НТВ Сериал",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8": {
   "name": "Че +2",
@@ -20207,7 +20207,7 @@
  "https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043": {
   "name": "Смайл",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=Wnh3wL2YwGJKpi2P6wcjYA&e=2097192848": {
   "name": "4 Екатеринбург",
@@ -20757,8 +20757,8 @@
  },
  "https://flussonic.mkpnet.ru/tv-937f4570528e773b/video.m3u8": {
   "name": "Кинокомедия",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "http://176.118.197.101/Kinoseria/mono.m3u8": {
   "name": "Киносерия HD",
@@ -22968,7 +22968,7 @@
  },
  "http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/744/index.m3u8": {
   "name": "НТВ Сериал",
-  "last_check": "2026-12-24",
+  "last_check": "2026-12-25",
   "last_ok": "2026-12-24"
  },
  "http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/726/index.m3u8": {
@@ -23148,7 +23148,7 @@
  },
  "http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9147/index.m3u8": {
   "name": "НТВ Сериал orig",
-  "last_check": "2026-12-24",
+  "last_check": "2026-12-25",
   "last_ok": "2026-12-24"
  },
  "http://2477fd5f.cbilant.com/iptv/WCSZMUM84X4689VHGC7UDAQQ/9148/index.m3u8": {
@@ -24411,8 +24411,8 @@
  },
  "http://cdn2.ntv.ru/th_hit/playlist.m3u8": {
   "name": "НТВ Хит",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "http://31.210.208.171:8080/lubimoe_kino/index.m3u8?token=+W2MSER": {
   "name": "Любимое кино",
@@ -24583,7 +24583,7 @@
  "https://live.uspeh.my/8802/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott": {
   "name": "CineMan Ментовские войны HD",
   "last_check": "2026-12-25",
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "https://live.uspeh.my/8948/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott": {
   "name": "Романтичное HD",
@@ -25519,8 +25519,8 @@
  },
  "https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v1a1/mono.ts.m3u8": {
   "name": "НТВ",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8": {
   "name": "Первый канал",
@@ -25529,13 +25529,13 @@
  },
  "https://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8": {
   "name": "Кино ТВ",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8": {
   "name": "Победа",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "https://live.uspeh.my/8136/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott": {
   "name": "Дом Кино",
@@ -26252,8 +26252,8 @@
  },
  "http://vod.tuva.ru/rusroman/index.m3u8": {
   "name": "Русский роман",
-  "last_check": "2026-12-24",
-  "last_ok": "2026-12-24"
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  },
  "http://5.188.221.43:8080/play/kinosat": {
   "name": "КИНОСАТ",
@@ -26857,5 +26857,15 @@
  "http://m3u.uspeh-bil.ru/ru/token=JNbLLwxquHVfzGHP&type=ott": {
   "name": "MM Скорость HD",
   "last_check": "2026-12-25"
+ },
+ "http://cdn.ntv.ru/th_serial/playlist.m3u8": {
+  "name": "НТВ Сериал",
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
+ },
+ "http://cdn.ntv.ru/th_style/playlist.m3u8": {
+  "name": "НТВ Хит",
+  "last_check": "2026-12-25",
+  "last_ok": "2026-12-25"
  }
 }
