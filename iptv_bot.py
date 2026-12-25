@@ -1049,7 +1049,7 @@ def dedup_channels(entries):
             localized = bool(re.search(r"[\[(].+[\])]", e.name))
             rank = (not shifted, not localized, e.score, quality_bonus(e))
         else:
-            rank = (e.score, quality_bonus(e))
+            rank = (e.source == "history", e.score, quality_bonus(e))
         if key not in chosen or rank > chosen[key][0]:
             chosen[key] = (rank, e)
     return [item[1] for item in chosen.values()]

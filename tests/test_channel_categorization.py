@@ -25,6 +25,18 @@ class ChannelCategorizationTests(unittest.TestCase):
                 entry = iptv_bot.Entry(name=name, url="https://example.test/live")
                 self.assertEqual(iptv_bot.playlist_group(entry), "НТВ+")
 
+    def test_dedup_prefers_previously_published_live_stream(self):
+        previous = iptv_bot.Entry(
+            name="Кинохит HD", url="https://example.test/working",
+            source="history", score=5)
+        newly_found = iptv_bot.Entry(
+            name="Кинохит FHD", url="https://example.test/placeholder",
+            source="manual", score=20)
+
+        selected = iptv_bot.dedup_channels([newly_found, previous])
+
+        self.assertEqual(selected, [previous])
+
     def test_first_seen_channels_can_be_grouped_separately(self):
         entry = iptv_bot.Entry(
             name="Киномикс HD", url="https://example.test/live", tvg_id="KinoMix.ru")
