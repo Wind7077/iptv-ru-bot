@@ -25,7 +25,7 @@
   "last_seen": "2026-12-26"
  },
  "id:domkino.ru": {
-  "name": "Дом Кино",
+  "name": "Dom kino",
   "first_seen": "baseline",
   "last_seen": "2026-12-26"
  },
@@ -702,7 +702,7 @@
  "id:moskva-24": {
   "name": "М24 Москва",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "name:мелодрамы": {
   "name": "Мелодрамы",
@@ -742,7 +742,7 @@
  "name:мультач": {
   "name": "Мультач",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "name:мультфильмы": {
   "name": "Мультфильмы",
@@ -867,7 +867,7 @@
  "name:ретро": {
   "name": "Ретро",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "name:ретрофантастика": {
   "name": "Ретро-фантастика",
@@ -892,7 +892,7 @@
  "name:российскиекомедии": {
   "name": "Российские комедии",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "id:русский бестселлер orig": {
   "name": "Русский бестселлер orig",
@@ -942,7 +942,7 @@
  "name:смайл": {
   "name": "Смайл",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "id:советская киноклассика hd": {
   "name": "Советская киноклассика HD",
@@ -972,12 +972,12 @@
  "name:солнце": {
   "name": "Солнце",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "id:spas": {
   "name": "Спас",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "id:страшное hd": {
   "name": "Страшное HD",
@@ -987,7 +987,7 @@
  "id:sts-love": {
   "name": "СТС Love",
   "first_seen": "baseline",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "name:супергерои": {
   "name": "Супергерои",
@@ -1965,7 +1965,7 @@
   "last_seen": "2026-12-26"
  },
  "id:kinopremiera-hd": {
-  "name": "Кинопремьера — tinyurl 2294 (Новый!)",
+  "name": "Кинопремьера 1584",
   "first_seen": "baseline",
   "last_seen": "2026-12-26"
  },
@@ -2047,7 +2047,7 @@
  "id:yu": {
   "name": "Ю",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "name:толк": {
   "name": "Толк",
@@ -2147,7 +2147,7 @@
  "name:семейныекомедии": {
   "name": "Семейные комедии",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "name:выживание": {
   "name": "Выживание",
@@ -2172,7 +2172,7 @@
  "name:тайна": {
   "name": "Тайна",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "id:cineman ссср hd": {
   "name": "CineMan СССР HD",
@@ -2277,7 +2277,7 @@
  "name:анимач": {
   "name": "Анимач",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "name:русскийроман": {
   "name": "Русский роман",
@@ -2317,7 +2317,7 @@
  "id:viasat-history": {
   "name": "Viju History",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "id:cityedenkinomistika.ru": {
   "name": "Сити Эдем КиноМистика",
