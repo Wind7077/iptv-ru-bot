@@ -601,7 +601,7 @@
   "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8": {
-  "name": "Russia-1 +4",
+  "name": "Russia-1 (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -611,7 +611,7 @@
   "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8": {
-  "name": "Russia-1 +5",
+  "name": "Russia-1 (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -621,7 +621,7 @@
   "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8": {
-  "name": "Russia-1 +6",
+  "name": "Russia-1 (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -631,7 +631,7 @@
   "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8": {
-  "name": "Russia-1 +7",
+  "name": "Russia-1 (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
@@ -641,7 +641,7 @@
   "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8": {
-  "name": "Russia-1 +8",
+  "name": "Russia-1 (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -651,7 +651,7 @@
   "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8": {
-  "name": "Russia-1",
+  "name": "Russia-1 (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -1100,7 +1100,7 @@
  "https://live.antenna-tv.com/70s/index.m3u8": {
   "name": "ANTENNA 70s Movies",
   "last_check": "2026-12-27",
-  "last_ok": "2026-12-26"
+  "last_ok": "2026-12-27"
  },
  "https://live.antenna-tv.com/80s/index.m3u8": {
   "name": "ANTENNA 80s Movies",
@@ -1225,7 +1225,7 @@
  "https://live.antenna-tv.com/monstry/index.m3u8": {
   "name": "ANTENNA Monsters & Zombies",
   "last_check": "2026-12-27",
-  "last_ok": "2026-12-26"
+  "last_ok": "2026-12-27"
  },
  "https://live.antenna-tv.com/novinki/index.m3u8": {
   "name": "ANTENNA New Releases",
@@ -1407,7 +1407,7 @@
   "last_ok": "2026-12-23"
  },
  "https://cityeden.catcast.tv/content/34393/index.m3u8": {
-  "name": "Сити Эдем - КиноАзия",
+  "name": "КиноАзия",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-23"
  },
@@ -1501,7 +1501,7 @@
  "https://streaming.thestream.cyou/live/44.m3u8": {
   "name": "Дом Кино",
   "last_check": "2026-12-27",
-  "last_ok": "2026-12-26"
+  "last_ok": "2026-12-27"
  },
  "http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8": {
   "name": "Дом Кино Премиум HD",
@@ -1955,7 +1955,7 @@
  },
  "https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8": {
   "name": "Россия 1 (3)",
-  "last_check": "2026-12-26",
+  "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://31.148.48.15/RT_HD/index.m3u8": {
@@ -2037,17 +2037,17 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Адыгея)",
+  "name": "Russia-1 (Адыгея) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Алания)",
+  "name": "Russia-1 (Алания) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Амур)",
+  "name": "Russia-1 (Амур) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2062,17 +2062,17 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Белгород)",
+  "name": "Russia-1 (Белгород) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Брянск)",
+  "name": "Russia-1 (Брянск) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Бурятия)",
+  "name": "Russia-1 (Бурятия) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2082,12 +2082,12 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Владимир)",
+  "name": "Russia-1 (Владимир) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Волгоград-ТРВ)",
+  "name": "Russia-1 (Волгоград-ТРВ) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
@@ -2097,12 +2097,12 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Воронеж)",
+  "name": "Russia-1 (Воронеж) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Вятка)",
+  "name": "Russia-1 (Вятка) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2117,12 +2117,12 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Дальневосточная)",
+  "name": "Russia-1 (Дальневосточная) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Дон-ТР)",
+  "name": "Russia-1 (Дон-ТР) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
@@ -2147,37 +2147,37 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Иртыш)",
+  "name": "Russia-1 (Иртыш) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Кабардино-Балкария)",
+  "name": "Russia-1 (Кабардино-Балкария) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Калининград)",
+  "name": "Russia-1 (Калининград) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Калуга)",
+  "name": "Russia-1 (Калуга) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Камчатка)",
+  "name": "Russia-1 (Камчатка) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Карелия)",
+  "name": "Russia-1 (Карелия) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Кострома)",
+  "name": "Russia-1 (Кострома) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2192,27 +2192,27 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Кузбасс)",
+  "name": "Russia-1 (Кузбасс) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Курган)",
+  "name": "Russia-1 (Курган) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/kursk/russia1-sd/index.m3u8": {
   "name": "Россия 1 (Курск)",
   "last_check": "2026-12-27",
-  "last_ok": "2026-12-26"
+  "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Липецк)",
+  "name": "Russia-1 (Липецк) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Лотос)",
+  "name": "Russia-1 (Лотос) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2222,12 +2222,12 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Магадан)",
+  "name": "Russia-1 (Магадан) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Марий Эл)",
+  "name": "Russia-1 (Марий Эл) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2237,7 +2237,7 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Мордовия)",
+  "name": "Russia-1 (Мордовия) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2249,7 +2249,7 @@
  "https://live-gtrk.smotrim.ru/vgtrk/nazran/russia1-sd/index.m3u8": {
   "name": "Россия 1 (Назрань)",
   "last_check": "2026-12-27",
-  "last_ok": "2026-12-26"
+  "last_ok": "2026-12-27"
  },
  "https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia1-sd/index.m3u8": {
   "name": "Россия 1 (Нижний Новгород)",
@@ -2257,27 +2257,27 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Новосибирск)",
+  "name": "Russia-1 (Новосибирск) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Ока)",
+  "name": "Russia-1 (Ока) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/orel/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Орёл)",
+  "name": "Russia-1 (Орёл) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Оренбург)",
+  "name": "Russia-1 (Оренбург) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/penza/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Пенза)",
+  "name": "Russia-1 (Пенза) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2287,12 +2287,12 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Поморье)",
+  "name": "Russia-1 (Поморье) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Псков)",
+  "name": "Russia-1 (Псков) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2307,22 +2307,22 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Санкт-Петербург)",
+  "name": "Russia-1 (Санкт-Петербург) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Саратов)",
+  "name": "Russia-1 (Саратов) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Саха)",
+  "name": "Russia-1 (Саха) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Сахалин)",
+  "name": "Russia-1 (Сахалин) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2332,12 +2332,12 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Славия)",
+  "name": "Russia-1 (Славия) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Смоленск)",
+  "name": "Russia-1 (Смоленск) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2357,32 +2357,32 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Тамбов)",
+  "name": "Russia-1 (Тамбов) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Татарстан)",
+  "name": "Russia-1 (Татарстан) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Тверь)",
+  "name": "Russia-1 (Тверь) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Томск)",
+  "name": "Russia-1 (Томск) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Тула)",
+  "name": "Russia-1 (Тула) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Тыва)",
+  "name": "Russia-1 (Тыва) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2397,7 +2397,7 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Урал)",
+  "name": "Russia-1 (Урал) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
@@ -2422,12 +2422,12 @@
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Чита)",
+  "name": "Russia-1 (Чита) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
  },
  "http://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8": {
-  "name": "Россия 1 (Чувашия)",
+  "name": "Russia-1 (Чувашия) (1080p)",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-26"
  },
@@ -3411,27 +3411,27 @@
  },
  "https://stream8.cinerama.uz/1207/index.m3u8": {
   "name": "Кинопремьера HD [naggdd]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/5/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Кинопремьера HD [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8": {
   "name": "Кинопремьера HD [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8": {
   "name": "Кинохит [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8": {
-  "name": "viju Nature",
-  "last_check": "2026-12-26"
+  "name": "Киноман [IPTVMIR]",
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8": {
-  "name": "Cinema",
-  "last_check": "2026-12-26"
+  "name": "Мужское кино [IPTVMIR]",
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1217/tracks-v1a1/mono.m3u8": {
   "name": "Капитан Фантастика HD [IPTVMIR]",
@@ -5175,8 +5175,8 @@
   "last_ok": "2026-12-27"
  },
  "https://serv30.vintera.tv/restream/1_old/playlist.m3u8": {
-  "name": "Первый (576p)",
-  "last_check": "2026-12-26"
+  "name": "Первый (2)",
+  "last_check": "2026-12-27"
  },
  "https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KOSTROMA_RUS/variant.m3u8": {
   "name": "Русь (Кострома)",
@@ -5344,87 +5344,87 @@
  },
  "http://178.124.183.5:80/hls/CH_KINOPREMERA_HLS/variant.m3u8": {
   "name": "Кинопремьера HD [maltsevvv]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/6/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Кинохит [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1208/index.m3u8": {
   "name": "Киномикс [naggdd]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/8/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Киномикс [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8": {
   "name": "Киномикс [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1210/index.m3u8": {
   "name": "Киносемья [naggdd]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/10/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Киносемья [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1210/tracks-v1a1/mono.m3u8": {
   "name": "Киносемья [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1209/index.m3u8": {
   "name": "Кинокомедия [naggdd]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/9/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Кинокомедия [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1209/tracks-v1a1/mono.m3u8": {
   "name": "Кинокомедия [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1213/index.m3u8": {
   "name": "Киносвидание [naggdd]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/13/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Киносвидание [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8": {
   "name": "Киносвидание [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1211/index.m3u8": {
   "name": "Наше новое кино [naggdd]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/11/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Наше новое кино [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8": {
   "name": "Наше новое кино [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1212/index.m3u8": {
   "name": "Родное кино [naggdd]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://s04.watcher.uz/12/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjA0ODg3LCJ0cmFuc2xhdG9yX2lkIjoyLCJhZG1pbl9pZCI6MCwiZXhwIjoxNzcyNzc2MjU0fQ.y7HEO9l3pVR4mSTqQKsX-1So0z9UQzLmG6X2QXQKsXw": {
   "name": "Родное кино [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8": {
   "name": "Родное кино [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8": {
   "name": "Киносерия [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://stream8.cinerama.uz/1226/index.m3u8": {
   "name": "Индийское кино [naggdd]",
@@ -5440,11 +5440,11 @@
  },
  "http://185.46.16.239:8000/NTVStil": {
   "name": "НТВ Стиль HD [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://185.46.16.239:8000/NTVHit": {
   "name": "НТВ Хит HD [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "https://zabava-htlive.cdn.ngenix.net/hls/CH_MULT/variant.m3u8": {
   "name": "Мульт [naggdd]",
@@ -20718,33 +20718,33 @@
  },
  "https://cdn.ntv.ru/ntv-msk_hd/index.m3u8": {
   "name": "НТВ (2)",
-  "last_check": "2026-12-26",
-  "last_ok": "2026-12-26"
+  "last_check": "2026-12-27",
+  "last_ok": "2026-12-27"
  },
  "https://cdn.ntv.ru/ntv0/index.m3u8": {
   "name": "НТВ (3)",
-  "last_check": "2026-12-26",
-  "last_ok": "2026-12-26"
+  "last_check": "2026-12-27",
+  "last_ok": "2026-12-27"
  },
  "https://cdn.ntv.ru/ntv1/index.m3u8": {
   "name": "НТВ +1 (2)",
-  "last_check": "2026-12-26",
-  "last_ok": "2026-12-26"
+  "last_check": "2026-12-27",
+  "last_ok": "2026-12-27"
  },
  "https://cdn.ntv.ru/ntv2/index.m3u8": {
   "name": "НТВ +2 (2)",
-  "last_check": "2026-12-26",
-  "last_ok": "2026-12-26"
+  "last_check": "2026-12-27",
+  "last_ok": "2026-12-27"
  },
  "https://cdn.ntv.ru/ntv4/index.m3u8": {
   "name": "НТВ +4 (2)",
-  "last_check": "2026-12-26",
-  "last_ok": "2026-12-26"
+  "last_check": "2026-12-27",
+  "last_ok": "2026-12-27"
  },
  "https://cdn.ntv.ru/ntv7/index.m3u8": {
   "name": "НТВ +7 (2)",
-  "last_check": "2026-12-26",
-  "last_ok": "2026-12-26"
+  "last_check": "2026-12-27",
+  "last_ok": "2026-12-27"
  },
  "https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8": {
   "name": "Спас (2)",
@@ -21530,31 +21530,31 @@
  },
  "http://178.124.183.5:80/hls/CH_KINOHIT_HLS/variant.m3u8": {
   "name": "Кинохит [maltsevvv]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://178.124.183.5:80/hls/CH_KINOMIKS_HLS/variant.m3u8": {
   "name": "Киномикс [maltsevvv]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://178.124.183.5:80/hls/CH_KINOSEMYA_HLS/variant.m3u8": {
   "name": "Киносемья [maltsevvv]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://178.124.183.5:80/hls/CH_KINOKOMEDIYA_HLS/variant.m3u8": {
   "name": "Кинокомедия [maltsevvv]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://178.124.183.5:80/hls/CH_KINOSVIDANIE_HLS/variant.m3u8": {
   "name": "Киносвидание [maltsevvv]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://178.124.183.5:80/hls/CH_RODNOEKINO_HLS/variant.m3u8": {
   "name": "Родное кино [maltsevvv]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://31.148.48.15:80/HDkino/index.m3u8?token=test": {
   "name": "НСТ [IPTVMIR]",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "http://zabava-htlive.cdn.ngenix.net/hls/CH_MULT/variant.m3u8": {
   "name": "Мульт [IPTVMIR]",
@@ -27467,5 +27467,21 @@
   "name": "Кинохит",
   "last_check": "2026-12-27",
   "last_ok": "2026-12-27"
+ },
+ "https://listen7.myradio24.com/kinozaltv": {
+  "name": "Кинозал.ТВ",
+  "last_check": "2026-12-27"
+ },
+ "https://live-gtrk.smotrim.ru/vgtrk/1/russia1-hd/index.m3u8": {
+  "name": "Россия 1 (+1)",
+  "last_check": "2026-12-27"
+ },
+ "https://live-gtrk.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8": {
+  "name": "Россия 1 (+2)",
+  "last_check": "2026-12-27"
+ },
+ "https://live-gtrk.smotrim.ru/vgtrk/3/russia1-hd/index.m3u8": {
+  "name": "Россия 1 (+3)",
+  "last_check": "2026-12-27"
  }
 }
