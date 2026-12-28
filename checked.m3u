@@ -12,7 +12,7 @@ http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru" tvg-logo="https://i.imgur.com/38yMv7L.png" group-title="Кино",Kinoman
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru" tvg-logo="https://i.imgur.com/D4q2XUT.png" group-title="Кино",Kinomix
-http://93.170.254.17/Kinomiks/index.m3u8
+http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Kinopremyera.ru@HD" tvg-logo="https://i.imgur.com/s0UYT8T.png" group-title="Кино",Kinopremyera (1080p)
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 tvg-id="Kinosemja.ru" tvg-logo="https://i.imgur.com/4BF5VeK.png" group-title="Кино",Kinosemja
@@ -45,6 +45,8 @@ https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV21.ru" tvg-logo="https://i.imgur.com/nSmSnH6.png" group-title="Кино",TV 21
 http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" group-title="Кино",TV1000 Russian Kino Global
+http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 group-title="Кино",TV1000 кино
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/catcast-andiytsy.png" group-title="Кино",Андийцы
@@ -69,20 +71,14 @@ https://live.antenna-tv.com/detskoe/index.m3u8
 https://kino-1.catcast.tv/content/40427/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-dlya-vsey-semi.png" group-title="Кино",Для всей семьи
 https://live.antenna-tv.com/dlya-semi/index.m3u8
-#EXTINF:-1 tvg-id="Domkino.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Кино",Дом Кино
-https://streaming.thestream.cyou/live/44.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-zhenskoe.png" group-title="Кино",Женское
 https://live.antenna-tv.com/zhenskoe/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kanada-i-avstraliya.png" group-title="Кино",Канада и Австралия
-https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
 #EXTINF:-1 tvg-id="Kino1.ru" tvg-logo="https://i.imgur.com/zsCPLs4.png" group-title="Кино",Кино 1 International
 https://autopilot.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино 24
 http://185.249.173.133:3333/play/a09p/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино- Последний концерт в Лужниках
 https://v2.catcast.tv/videos/ch40908/171120210453_112762/video.mp4
-#EXTINF:-1 group-title="Кино",Киносат
-https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино
 https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komedii.png" group-title="Кино",Комедии
@@ -143,8 +139,6 @@ https://live.antenna-tv.com/romkom/index.m3u8
 https://live.antenna-tv.com/russkie-komedii/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskoe.png" group-title="Кино",Российское
 https://live.antenna-tv.com/rossiyskoe/index.m3u8
-#EXTINF:-1 tvg-id="RusskiyDetektiv.ru@SD" tvg-logo="https://i.imgur.com/H3qhN8S.png" group-title="Кино",Русский детектив
-https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-svaty.png" group-title="Кино",Сваты
 https://live.antenna-tv.com/eshe-svaty/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png" group-title="Кино",Семейные комедии
@@ -195,10 +189,14 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
 https://live.antenna-tv.com/2000s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA70sMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="Кино / ANTENNA",ANTENNA 70s Movies
 https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="Кино / ANTENNA",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAAdventure.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="Кино / ANTENNA",ANTENNA Adventure
 https://live.antenna-tv.com/priklyucheniya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAAmoral.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="Кино / ANTENNA",ANTENNA Amoral
 https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACrime.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="Кино / ANTENNA",ANTENNA Crime
+https://live.antenna-tv.com/kriminal-film/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADetective.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="Кино / ANTENNA",ANTENNA Detective
 https://live.antenna-tv.com/detektivy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="Кино / ANTENNA",ANTENNA Disaster Movies
@@ -211,6 +209,8 @@ https://live.antenna-tv.com/fentezi/index.m3u8
 https://live.antenna-tv.com/nemeckoe/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="Кино / ANTENNA",ANTENNA History Movies
 https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorror.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="Кино / ANTENNA",ANTENNA Horror
+https://live.antenna-tv.com/uzhasy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAMafiaGangsters.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" group-title="Кино / ANTENNA",ANTENNA Mafia & Gangsters
 https://live.antenna-tv.com/mafiya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAMartialArts.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="Кино / ANTENNA",ANTENNA Martial Arts
@@ -225,8 +225,6 @@ https://live.antenna-tv.com/noir/index.m3u8
 https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-id="MM Комедия Classic HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20Classic%20HD.png" group-title="Кино / MM",MM Комедия Classic HD
 https://live.uspeh.my/8789/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="MM Приключения HD" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" group-title="Кино / MM",MM Приключения HD
-https://live.uspeh.my/8779/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-artkhaus.png" group-title="Кино / КАДР",КАДР Артхаус
 https://live.antenna-tv.com/kadr-arthaus/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-boevik.png" group-title="Кино / КАДР",КАДР Боевик
@@ -239,8 +237,6 @@ https://live.antenna-tv.com/kadr-detektiv/index.m3u8
 https://live.antenna-tv.com/kadr-dok/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-istoriya.png" group-title="Кино / КАДР",КАДР История
 https://live.antenna-tv.com/kadr-istoriya/index.m3u8
-#EXTINF:-1 group-title="Кино / КАДР",КАДР Кино
-https://live.antenna-tv.com/kadr-kino/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-komediya.png" group-title="Кино / КАДР",КАДР Комедия
 https://live.antenna-tv.com/kadr-komediya/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-kult.png" group-title="Кино / КАДР",КАДР Культ
@@ -259,8 +255,6 @@ https://live.antenna-tv.com/kadr-nauka/index.m3u8
 https://live.antenna-tv.com/kadr-novinki/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priklyucheniya.png" group-title="Кино / КАДР",КАДР Приключения
 https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priroda.png" group-title="Кино / КАДР",КАДР Природа
-https://live.antenna-tv.com/kadr-priroda/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-rodnoe.png" group-title="Кино / КАДР",КАДР Родное
 https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-semya.png" group-title="Кино / КАДР",КАДР Семья
@@ -295,8 +289,6 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/index.m3u8
 #EXTINF:-1 group-title="Кино / Кинозалы",Кинозалы 6s
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/index.m3u8
-#EXTINF:-1 group-title="Кино / Кинозалы",Кинозалы 7
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/index.m3u8
 #EXTINF:-1 group-title="Кино / Кинозалы",Кинозалы 8
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/index.m3u8
 #EXTINF:-1 group-title="Кино / Кинозалы",Кинозалы 9
@@ -675,14 +667,12 @@ https://tinyurl.com/4tfv9tup/2296/index.m3u8
 https://tinyurl.com/4tfv9tup/2297/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2298 (Новый!)
 https://tinyurl.com/4tfv9tup/2298/index.m3u8
-#EXTINF:-1 tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png" group-title="Киноканалы viju TV1000",Viju Nature
-https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-logo="https://i.imgur.com/ZMsyjSr.png" group-title="Киноканалы viju TV1000",viju TV1000
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-logo="https://i.imgur.com/Meak2y4.png" group-title="Киноканалы viju TV1000",viju TV1000 russkoe
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
-#EXTINF:-1 group-title="НТВ+",КиноХит
-https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:-1 tvg-id="KinoTV.ru" tvg-logo="https://i.imgur.com/sMpamNO.png" group-title="НТВ+",КИНОТВ
+https://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 tvg-id="NTVSeries.ru" tvg-logo="https://i.imgur.com/QdVa8tl.png" group-title="НТВ+",НТВ Сериал
 https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="Общие",ANTENNA Hollywood Classics
