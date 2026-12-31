@@ -5,14 +5,8 @@ http://85.117.61.97:8000/play/a01a/index.m3u8
 http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 tvg-id="GoldLine Детектив HD" tvg-logo="https://icon.uspeh.my/icon/GL_Detektiv.png" group-title="Кино",GoldLine Детектив HD
 https://live.uspeh.my/8573/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="GoldLine Невский HD" tvg-logo="https://icon.uspeh.my/icon/GL_Nevskiy.png" group-title="Кино",GoldLine Невский HD
-https://live.uspeh.my/8501/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="GoldLine Психо HD" tvg-logo="https://icon.uspeh.my/icon/GL_Psycho.png" group-title="Кино",GoldLine Психо HD
-https://live.uspeh.my/8483/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="HorosheeKino.ru" tvg-logo="https://i.imgur.com/ZbOqfy4.png" group-title="Кино",Horoshee Kino
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:-1 tvg-id="Kernel TV Счастливого нового года HD" tvg-logo="https://icon.uspeh.my/icon/kernel_happy_new_year.png" group-title="Кино",Kernel TV Счастливого нового года HD
-https://live.uspeh.my/9084/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Kineko.ru" tvg-logo="https://i.imgur.com/Otfvlmf.png" group-title="Кино",Kineko
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="KinoTV.ru" tvg-logo="https://i.imgur.com/sMpamNO.png" group-title="Кино",Kino TV
@@ -35,6 +29,8 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoy.ru" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="Кино",Muzhskoy HD
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-nano-nano.png" group-title="Кино",Nano Нано
+https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=CKjoIbQCKuJ6HQwRjUmx9A&e=2097153912
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-logo="https://i.imgur.com/IOxIsPj.png" group-title="Кино",Nashe Novoe Kino
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Retrovision Кинопанорама
@@ -51,40 +47,38 @@ https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="StarFamily.ru@SD" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="Кино",Star Family (1080p)
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="TV21.ru" tvg-logo="https://i.imgur.com/nSmSnH6.png" group-title="Кино",TV 21
-http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" group-title="Кино",TV1000 Russian Kino Global
 http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 group-title="Кино",TV1000 кино
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/catcast-andiytsy.png" group-title="Кино",Андийцы
 https://v2.catcast.tv/content/34114/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-aris-24.png" group-title="Кино",Арис 24
+https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/art.png" group-title="Кино",Арт
 http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-boeviki.png" group-title="Кино",Боевики
 https://live.antenna-tv.com/boeviki/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-velikaya-otechestvennaya.png" group-title="Кино",Великая Отечественная
 https://live.antenna-tv.com/vov/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vostochnaya-evropa.png" group-title="Кино",Восточная Европа
-https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
 #EXTINF:-1 group-title="Кино",Всё ТВ HD
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vyzhivanie.png" group-title="Кино",Выживание
-https://live.antenna-tv.com/vyzhivanie/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vysokiy-reyting.png" group-title="Кино",Высокий рейтинг
 https://live.antenna-tv.com/top-rating/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-detskoe.png" group-title="Кино",Детское
 https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 group-title="Кино",Детское кино
 https://kino-1.catcast.tv/content/40427/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-dlya-vsey-semi.png" group-title="Кино",Для всей семьи
-https://live.antenna-tv.com/dlya-semi/index.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Кино",Дом Кино
 https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-evraziya.png" group-title="Кино",Евразия
+https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=0ELgFLJCzU3s7uPdSW2DDQ&e=2097192861
 #EXTINF:-1 group-title="Кино",ЕВРОКИНО HD
 http://91.205.196.18:8000/play/a02o
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-zhenskoe.png" group-title="Кино",Женское
 https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-istoki.png" group-title="Кино",Истоки
+https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=UFcObdXgmj-_Y1_UEbQXUg&e=2097192868
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kanada-i-avstraliya.png" group-title="Кино",Канада и Австралия
 https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
 #EXTINF:-1 tvg-id="КИНЕКО HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" group-title="Кино",КИНЕКО HD
@@ -103,8 +97,6 @@ https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино
 https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komedii.png" group-title="Кино",Комедии
-https://live.antenna-tv.com/komedii/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komedii-uzhasov.png" group-title="Кино",Комедии ужасов
 https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komediynye-boeviki.png" group-title="Кино",Комедийные боевики
@@ -113,18 +105,14 @@ https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 https://live.antenna-tv.com/kosmos/index.m3u8
 #EXTINF:-1 tvg-id="krasnaya-linia" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" group-title="Кино",Красная линия (480p)
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kriminalnye-komedii.png" group-title="Кино",Криминальные комедии
-https://live.antenna-tv.com/krimkom/index.m3u8
-#EXTINF:-1 tvg-id="Лавстори HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D0%B0%D0%B2%D1%81%D1%82%D0%BE%D1%80%D0%B8.png" group-title="Кино",Лавстори HD
-https://live.uspeh.my/8970/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 group-title="Кино",Любимое Кино
 http://176.113.48.221:8986/129
+#EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://ngrch.github.io/iptv/logos/m24.png" group-title="Кино",М24 Москва
+https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=ysXhIE6sLXBt9IuFNPIDpA&e=2097153898
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-melodramy.png" group-title="Кино",Мелодрамы
 https://live.antenna-tv.com/melodramy/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-mister-bin.png" group-title="Кино",Мистер Бин
 https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-mistika.png" group-title="Кино",Мистика
-https://live.antenna-tv.com/mistika/index.m3u8
 #EXTINF:-1 tvg-id="doverie" tvg-logo="https://ngrch.github.io/iptv/logos/moskva-doverie.png" group-title="Кино",Москва Доверие
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 #EXTINF:-1 tvg-id="UCMJJw8ybEUxDH" group-title="Кино",Музыка Кино International
@@ -135,8 +123,6 @@ https://live.antenna-tv.com/multfilmy/index.m3u8
 https://live.antenna-tv.com/myuzikly/index.m3u8
 #EXTINF:-1 tvg-id="Наше HD" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20HD.png" group-title="Кино",Наше HD
 https://live.uspeh.my/8059/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-novogodnee.png" group-title="Кино",Новогоднее
-https://live.antenna-tv.com/novogodnee/index.m3u8
 #EXTINF:-1 group-title="Кино",Новое Кино
 http://176.113.48.221:8986/34
 #EXTINF:-1 tvg-id="NST.ru@SD" tvg-logo="https://i.imgur.com/uv2yxa5.png" group-title="Кино",НСТ (Настоящее Страшное Телевидение)
@@ -159,22 +145,24 @@ https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
 https://live.antenna-tv.com/psy-trillery/index.m3u8
 #EXTINF:-1 group-title="Кино",Пёс
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-radost-moya.png" group-title="Кино",Радость моя
+https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=EghdTSCn4GrKfbkuc2r8Pg&e=2097192873
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-retro.png" group-title="Кино",Ретро
 https://live.antenna-tv.com/retro-kino/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-retro-fantastika.png" group-title="Кино",Ретро-фантастика
 https://live.antenna-tv.com/retro-fantastika/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-romanticheskie-komedii.png" group-title="Кино",Романтические комедии
 https://live.antenna-tv.com/romkom/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskie-komedii.png" group-title="Кино",Российские комедии
-https://live.antenna-tv.com/russkie-komedii/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskoe.png" group-title="Кино",Российское
 https://live.antenna-tv.com/rossiyskoe/index.m3u8
 #EXTINF:-1 tvg-id="Русский бестселлер" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D0%B5%D1%81%D1%82%D1%81%D0%B5%D0%BB%D0%BB%D0%B5%D1%80%20orig.png" group-title="Кино",Русский бестселлер
 https://live.uspeh.my/8162/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-svaty.png" group-title="Кино",Сваты
 https://live.antenna-tv.com/eshe-svaty/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png" group-title="Кино",Семейные комедии
-https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoDetektiv.ru" tvg-logo="https://i.imgur.com/9rKHwBV.png" group-title="Кино",Сити Эдем КиноДетектив
+https://cityeden.catcast.tv/content/41327/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoKlassika.ru" tvg-logo="https://i.imgur.com/0qGCS1S.png" group-title="Кино",Сити Эдем КиноКлассика
+https://cityeden.catcast.tv/content/34185/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoMistika.ru" tvg-logo="https://i.imgur.com/s1Pid0K.png" group-title="Кино",Сити Эдем КиноМистика
 https://cityeden.catcast.tv/content/40783/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoAction.ru" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="Кино",Сити Эдем КиноЭкшен
@@ -195,18 +183,24 @@ https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
 https://live.antenna-tv.com/sovetskoe/index.m3u8
 #EXTINF:-1 tvg-id="sovkino" tvg-logo="https://iptvx.one/picons/sovkino.png" group-title="Кино",Советское кино (720p)
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 tvg-id="spas" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png" group-title="Кино",Спас
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=ZdqXeZ9-89UzU_VaIUkiBQ&e=2097192870
+#EXTINF:-1 tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png" group-title="Кино",СТС Love
+https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=29aA4KNn1aV6d_vJSvKt7Q&e=2097153902
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-supergeroi.png" group-title="Кино",Супергерои
 https://live.antenna-tv.com/supergeroi/index.m3u8
 #EXTINF:-1 tvg-id="tvoetv-humor" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp" group-title="Кино",Твоё ТВ - Юмор (1080p)
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tolk.png" group-title="Кино",Толк
+https://bl.rutube.ru/livestream/0115cdc35fb5234242a89de98137dca9/index.m3u8?s=o_a7ZG2Efb0B0Eq_8hq80g&e=2097192862
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-tyurma-i-pobeg.png" group-title="Кино",Тюрьма и побег
 https://live.antenna-tv.com/tyurma/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-shou-benni-khilla.png" group-title="Кино",Шоу Бенни Хилла
 https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-shpionskoe.png" group-title="Кино",Шпионское
-https://live.antenna-tv.com/shpionskoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-ekranizatsii.png" group-title="Кино",Экранизации
 https://live.antenna-tv.com/ekranizacii/index.m3u8
+#EXTINF:-1 tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Кино",Ю
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-gorkogo.png" group-title="Кино / 100%",100% Горького
 https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-detskoe.png" group-title="Кино / 100%",100% Детское
@@ -225,8 +219,6 @@ https://stream.smotrim.ru/hls3/fasttv04/playlist_1.m3u8
 https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-fakty.png" group-title="Кино / 100%",100% Факты
 https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
-#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="Кино / ANTENNA",ANTENNA 2000s Movies
-https://live.antenna-tv.com/2000s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA70sMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="Кино / ANTENNA",ANTENNA 70s Movies
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA80sMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="Кино / ANTENNA",ANTENNA 80s Movies
@@ -237,30 +229,20 @@ https://live.antenna-tv.com/priklyucheniya/index.m3u8
 https://live.antenna-tv.com/amoral/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNACrime.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="Кино / ANTENNA",ANTENNA Crime
 https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNADetective.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="Кино / ANTENNA",ANTENNA Detective
-https://live.antenna-tv.com/detektivy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="Кино / ANTENNA",ANTENNA Disaster Movies
 https://live.antenna-tv.com/katastrofy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="Кино / ANTENNA",ANTENNA Epics & Legends
 https://live.antenna-tv.com/epos/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAFantasy.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="Кино / ANTENNA",ANTENNA Fantasy
-https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="Кино / ANTENNA",ANTENNA German Cinema
-https://live.antenna-tv.com/nemeckoe/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="Кино / ANTENNA",ANTENNA History Movies
 https://live.antenna-tv.com/istoriya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAHorror.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="Кино / ANTENNA",ANTENNA Horror
 https://live.antenna-tv.com/uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAMafiaGangsters.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" group-title="Кино / ANTENNA",ANTENNA Mafia & Gangsters
-https://live.antenna-tv.com/mafiya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAMartialArts.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="Кино / ANTENNA",ANTENNA Martial Arts
 https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAMonstersZombies.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" group-title="Кино / ANTENNA",ANTENNA Monsters & Zombies
 https://live.antenna-tv.com/monstry/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNANewReleases.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="Кино / ANTENNA",ANTENNA New Releases
 https://live.antenna-tv.com/novinki/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNANoir.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="Кино / ANTENNA",ANTENNA Noir
-https://live.antenna-tv.com/noir/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWesterns.ru" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" group-title="Кино / ANTENNA",ANTENNA Westerns
 https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-id="MM USSR Детектив HD" tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%94%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%20HD.png" group-title="Кино / MM",MM USSR Детектив HD
@@ -275,48 +257,36 @@ https://live.uspeh.my/8626/video.m3u8?token=CnzFfhGywnYLtwQr
 https://live.uspeh.my/8710/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-artkhaus.png" group-title="Кино / КАДР",КАДР Артхаус
 https://live.antenna-tv.com/kadr-arthaus/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-boevik.png" group-title="Кино / КАДР",КАДР Боевик
-https://live.antenna-tv.com/kadr-boevik/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-voennoe.png" group-title="Кино / КАДР",КАДР Военное
 https://live.antenna-tv.com/kadr-voennoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-detektiv.png" group-title="Кино / КАДР",КАДР Детектив
 https://live.antenna-tv.com/kadr-detektiv/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-dok.png" group-title="Кино / КАДР",КАДР Док
 https://live.antenna-tv.com/kadr-dok/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-istoriya.png" group-title="Кино / КАДР",КАДР История
-https://live.antenna-tv.com/kadr-istoriya/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-kino.png" group-title="Кино / КАДР",КАДР Кино
 https://live.antenna-tv.com/kadr-kino/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-komediya.png" group-title="Кино / КАДР",КАДР Комедия
 https://live.antenna-tv.com/kadr-komediya/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-kult.png" group-title="Кино / КАДР",КАДР Культ
 https://live.antenna-tv.com/kadr-kult/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-malyshi.png" group-title="Кино / КАДР",КАДР Малыши
-https://live.antenna-tv.com/kadr-malyshi/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-melodrama.png" group-title="Кино / КАДР",КАДР Мелодрама
 https://live.antenna-tv.com/kadr-melodrama/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-mir.png" group-title="Кино / КАДР",КАДР Мир
 https://live.antenna-tv.com/kadr-mir/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-mult.png" group-title="Кино / КАДР",КАДР Мульт
 https://live.antenna-tv.com/kadr-mult/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-nauka.png" group-title="Кино / КАДР",КАДР Наука
-https://live.antenna-tv.com/kadr-nauka/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-novinki.png" group-title="Кино / КАДР",КАДР Новинки
 https://live.antenna-tv.com/kadr-novinki/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priklyucheniya.png" group-title="Кино / КАДР",КАДР Приключения
 https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priroda.png" group-title="Кино / КАДР",КАДР Природа
 https://live.antenna-tv.com/kadr-priroda/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-rodnoe.png" group-title="Кино / КАДР",КАДР Родное
-https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-semya.png" group-title="Кино / КАДР",КАДР Семья
 https://live.antenna-tv.com/kadr-semya/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-sovetskoe.png" group-title="Кино / КАДР",КАДР Советское
 https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-triller.png" group-title="Кино / КАДР",КАДР Триллер
 https://live.antenna-tv.com/kadr-triller/index.m3u8
-#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-uzhasy.png" group-title="Кино / КАДР",КАДР Ужасы
-https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-fantastika.png" group-title="Кино / КАДР",КАДР Фантастика
 https://live.antenna-tv.com/kadr-fantastika/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-khity.png" group-title="Кино / КАДР",КАДР Хиты
@@ -351,80 +321,164 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/index.m3u8
 #EXTINF:-1 group-title="Кино / Кинозалы",Кинозалы 9
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1357
-https://tinyurl.com/4tfv9tup/1357/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1359
-https://tinyurl.com/4tfv9tup/1359/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1361
-https://tinyurl.com/4tfv9tup/1361/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1363
-https://tinyurl.com/4tfv9tup/1363/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1365
-https://tinyurl.com/4tfv9tup/1365/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1367
-https://tinyurl.com/4tfv9tup/1367/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1369
-https://tinyurl.com/4tfv9tup/1369/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1373
-https://tinyurl.com/4tfv9tup/1373/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1377
-https://tinyurl.com/4tfv9tup/1377/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1381
-https://tinyurl.com/4tfv9tup/1381/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1385
-https://tinyurl.com/4tfv9tup/1385/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1389
-https://tinyurl.com/4tfv9tup/1389/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1393
-https://tinyurl.com/4tfv9tup/1393/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1397
-https://tinyurl.com/4tfv9tup/1397/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1401
-https://tinyurl.com/4tfv9tup/1401/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1405
-https://tinyurl.com/4tfv9tup/1405/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1409
-https://tinyurl.com/4tfv9tup/1409/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1413
-https://tinyurl.com/4tfv9tup/1413/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1720
-https://tinyurl.com/4tfv9tup/1720/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1929
-https://tinyurl.com/4tfv9tup/1929/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1933
-https://tinyurl.com/4tfv9tup/1933/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1937
-https://tinyurl.com/4tfv9tup/1937/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1941
-https://tinyurl.com/4tfv9tup/1941/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1945
-https://tinyurl.com/4tfv9tup/1945/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1949
-https://tinyurl.com/4tfv9tup/1949/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1953
-https://tinyurl.com/4tfv9tup/1953/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1957
-https://tinyurl.com/4tfv9tup/1957/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1961
-https://tinyurl.com/4tfv9tup/1961/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1965
-https://tinyurl.com/4tfv9tup/1965/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1969
-https://tinyurl.com/4tfv9tup/1969/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1973
-https://tinyurl.com/4tfv9tup/1973/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1977
-https://tinyurl.com/4tfv9tup/1977/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1981
-https://tinyurl.com/4tfv9tup/1981/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1985
-https://tinyurl.com/4tfv9tup/1985/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1989
-https://tinyurl.com/4tfv9tup/1989/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1993
-https://tinyurl.com/4tfv9tup/1993/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1997
-https://tinyurl.com/4tfv9tup/1997/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1474
+https://tinyurl.com/4tfv9tup/1474/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1478
+https://tinyurl.com/4tfv9tup/1478/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1482
+https://tinyurl.com/4tfv9tup/1482/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1486
+https://tinyurl.com/4tfv9tup/1486/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1490
+https://tinyurl.com/4tfv9tup/1490/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1494
+https://tinyurl.com/4tfv9tup/1494/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1498
+https://tinyurl.com/4tfv9tup/1498/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1502
+https://tinyurl.com/4tfv9tup/1502/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1506
+https://tinyurl.com/4tfv9tup/1506/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1510
+https://tinyurl.com/4tfv9tup/1510/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1514
+https://tinyurl.com/4tfv9tup/1514/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1518
+https://tinyurl.com/4tfv9tup/1518/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1522
+https://tinyurl.com/4tfv9tup/1522/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1526
+https://tinyurl.com/4tfv9tup/1526/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1530
+https://tinyurl.com/4tfv9tup/1530/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1534
+https://tinyurl.com/4tfv9tup/1534/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1538
+https://tinyurl.com/4tfv9tup/1538/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1542
+https://tinyurl.com/4tfv9tup/1542/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1546
+https://tinyurl.com/4tfv9tup/1546/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1550
+https://tinyurl.com/4tfv9tup/1550/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1554
+https://tinyurl.com/4tfv9tup/1554/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1558
+https://tinyurl.com/4tfv9tup/1558/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1562
+https://tinyurl.com/4tfv9tup/1562/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1806
+https://tinyurl.com/4tfv9tup/1806/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1810
+https://tinyurl.com/4tfv9tup/1810/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1814
+https://tinyurl.com/4tfv9tup/1814/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1818
+https://tinyurl.com/4tfv9tup/1818/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1822
+https://tinyurl.com/4tfv9tup/1822/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1826
+https://tinyurl.com/4tfv9tup/1826/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1830
+https://tinyurl.com/4tfv9tup/1830/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1834
+https://tinyurl.com/4tfv9tup/1834/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1838
+https://tinyurl.com/4tfv9tup/1838/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1842
+https://tinyurl.com/4tfv9tup/1842/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1846
+https://tinyurl.com/4tfv9tup/1846/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1850
+https://tinyurl.com/4tfv9tup/1850/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1854
+https://tinyurl.com/4tfv9tup/1854/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1858
+https://tinyurl.com/4tfv9tup/1858/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1862
+https://tinyurl.com/4tfv9tup/1862/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1866
+https://tinyurl.com/4tfv9tup/1866/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1870
+https://tinyurl.com/4tfv9tup/1870/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1874
+https://tinyurl.com/4tfv9tup/1874/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1878
+https://tinyurl.com/4tfv9tup/1878/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1882
+https://tinyurl.com/4tfv9tup/1882/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1886
+https://tinyurl.com/4tfv9tup/1886/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1890
+https://tinyurl.com/4tfv9tup/1890/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1893
+https://tinyurl.com/4tfv9tup/1893/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1894
+https://tinyurl.com/4tfv9tup/1894/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1897
+https://tinyurl.com/4tfv9tup/1897/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1898
+https://tinyurl.com/4tfv9tup/1898/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1901
+https://tinyurl.com/4tfv9tup/1901/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1902
+https://tinyurl.com/4tfv9tup/1902/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1905
+https://tinyurl.com/4tfv9tup/1905/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1906
+https://tinyurl.com/4tfv9tup/1906/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1909
+https://tinyurl.com/4tfv9tup/1909/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1910
+https://tinyurl.com/4tfv9tup/1910/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1913
+https://tinyurl.com/4tfv9tup/1913/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1914
+https://tinyurl.com/4tfv9tup/1914/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1917
+https://tinyurl.com/4tfv9tup/1917/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1918
+https://tinyurl.com/4tfv9tup/1918/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1921
+https://tinyurl.com/4tfv9tup/1921/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1922
+https://tinyurl.com/4tfv9tup/1922/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1925
+https://tinyurl.com/4tfv9tup/1925/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1926
+https://tinyurl.com/4tfv9tup/1926/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1930
+https://tinyurl.com/4tfv9tup/1930/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1931
+https://tinyurl.com/4tfv9tup/1931/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1935
+https://tinyurl.com/4tfv9tup/1935/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1936
+https://tinyurl.com/4tfv9tup/1936/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1940
+https://tinyurl.com/4tfv9tup/1940/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1946
+https://tinyurl.com/4tfv9tup/1946/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1951
+https://tinyurl.com/4tfv9tup/1951/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1956
+https://tinyurl.com/4tfv9tup/1956/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1962
+https://tinyurl.com/4tfv9tup/1962/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1967
+https://tinyurl.com/4tfv9tup/1967/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1972
+https://tinyurl.com/4tfv9tup/1972/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1978
+https://tinyurl.com/4tfv9tup/1978/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1983
+https://tinyurl.com/4tfv9tup/1983/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1988
+https://tinyurl.com/4tfv9tup/1988/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1994
+https://tinyurl.com/4tfv9tup/1994/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 1999
+https://tinyurl.com/4tfv9tup/1999/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2000
 https://tinyurl.com/4tfv9tup/2000/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2001
@@ -447,12 +501,10 @@ https://tinyurl.com/4tfv9tup/2008/index.m3u8
 https://tinyurl.com/4tfv9tup/2009/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2010
 https://tinyurl.com/4tfv9tup/2010/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2012
-https://tinyurl.com/4tfv9tup/2012/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2015
+https://tinyurl.com/4tfv9tup/2015/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2016
 https://tinyurl.com/4tfv9tup/2016/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2017
-https://tinyurl.com/4tfv9tup/2017/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2018
 https://tinyurl.com/4tfv9tup/2018/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2019
@@ -473,8 +525,8 @@ https://tinyurl.com/4tfv9tup/2026/index.m3u8
 https://tinyurl.com/4tfv9tup/2028/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2030
 https://tinyurl.com/4tfv9tup/2030/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2031
-https://tinyurl.com/4tfv9tup/2031/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2032
+https://tinyurl.com/4tfv9tup/2032/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2033
 https://tinyurl.com/4tfv9tup/2033/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2034
@@ -505,8 +557,6 @@ https://tinyurl.com/4tfv9tup/2047/index.m3u8
 https://tinyurl.com/4tfv9tup/2048/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2049
 https://tinyurl.com/4tfv9tup/2049/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2050
-https://tinyurl.com/4tfv9tup/2050/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2051
 https://tinyurl.com/4tfv9tup/2051/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2052
@@ -517,10 +567,10 @@ https://tinyurl.com/4tfv9tup/2053/index.m3u8
 https://tinyurl.com/4tfv9tup/2054/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2056
 https://tinyurl.com/4tfv9tup/2056/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2057
+https://tinyurl.com/4tfv9tup/2057/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2059
 https://tinyurl.com/4tfv9tup/2059/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2060
-https://tinyurl.com/4tfv9tup/2060/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2061
 https://tinyurl.com/4tfv9tup/2061/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2062
@@ -553,8 +603,8 @@ https://tinyurl.com/4tfv9tup/2076/index.m3u8
 https://tinyurl.com/4tfv9tup/2077/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2078
 https://tinyurl.com/4tfv9tup/2078/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2080
-https://tinyurl.com/4tfv9tup/2080/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2079
+https://tinyurl.com/4tfv9tup/2079/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2081
 https://tinyurl.com/4tfv9tup/2081/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2084
@@ -569,10 +619,8 @@ https://tinyurl.com/4tfv9tup/2087/index.m3u8
 https://tinyurl.com/4tfv9tup/2089/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2090
 https://tinyurl.com/4tfv9tup/2090/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2091
-https://tinyurl.com/4tfv9tup/2091/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2095
-https://tinyurl.com/4tfv9tup/2095/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2092
+https://tinyurl.com/4tfv9tup/2092/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2097
 https://tinyurl.com/4tfv9tup/2097/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2098
@@ -585,6 +633,8 @@ https://tinyurl.com/4tfv9tup/2100/index.m3u8
 https://tinyurl.com/4tfv9tup/2101/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2102
 https://tinyurl.com/4tfv9tup/2102/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2103
+https://tinyurl.com/4tfv9tup/2103/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2104
 https://tinyurl.com/4tfv9tup/2104/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2106
@@ -597,8 +647,6 @@ https://tinyurl.com/4tfv9tup/2108/index.m3u8
 https://tinyurl.com/4tfv9tup/2109/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2110
 https://tinyurl.com/4tfv9tup/2110/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2111
-https://tinyurl.com/4tfv9tup/2111/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2112
 https://tinyurl.com/4tfv9tup/2112/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2113
@@ -621,16 +669,16 @@ https://tinyurl.com/4tfv9tup/2121/index.m3u8
 https://tinyurl.com/4tfv9tup/2123/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2124
 https://tinyurl.com/4tfv9tup/2124/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2126
-https://tinyurl.com/4tfv9tup/2126/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2125
+https://tinyurl.com/4tfv9tup/2125/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2129
 https://tinyurl.com/4tfv9tup/2129/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2130
 https://tinyurl.com/4tfv9tup/2130/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2131
 https://tinyurl.com/4tfv9tup/2131/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2133
-https://tinyurl.com/4tfv9tup/2133/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2134
+https://tinyurl.com/4tfv9tup/2134/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2135
 https://tinyurl.com/4tfv9tup/2135/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2137
@@ -653,12 +701,12 @@ https://tinyurl.com/4tfv9tup/2145/index.m3u8
 https://tinyurl.com/4tfv9tup/2146/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2147
 https://tinyurl.com/4tfv9tup/2147/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2148
-https://tinyurl.com/4tfv9tup/2148/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2150
 https://tinyurl.com/4tfv9tup/2150/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2151
 https://tinyurl.com/4tfv9tup/2151/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2152
+https://tinyurl.com/4tfv9tup/2152/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2153
 https://tinyurl.com/4tfv9tup/2153/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера 2154
@@ -673,14 +721,12 @@ http://starcius-cinema.com/10167/index.m3u8?token=010101010101
 https://tinyurl.com/upwnsw7p/11001/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2157 (Новый!)
 https://tinyurl.com/4tfv9tup/2157/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2159 (Новый!)
-https://tinyurl.com/4tfv9tup/2159/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2162 (Новый!)
 https://tinyurl.com/4tfv9tup/2162/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2163 (Новый!)
 https://tinyurl.com/4tfv9tup/2163/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2165 (Новый!)
-https://tinyurl.com/4tfv9tup/2165/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2164 (Новый!)
+https://tinyurl.com/4tfv9tup/2164/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2170 (Новый!)
 https://tinyurl.com/4tfv9tup/2170/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2171 (Новый!)
@@ -699,12 +745,8 @@ https://tinyurl.com/4tfv9tup/2178/index.m3u8
 https://tinyurl.com/4tfv9tup/2179/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2180 (Новый!)
 https://tinyurl.com/4tfv9tup/2180/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2181 (Новый!)
-https://tinyurl.com/4tfv9tup/2181/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2182 (Новый!)
 https://tinyurl.com/4tfv9tup/2182/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2183 (Новый!)
-https://tinyurl.com/4tfv9tup/2183/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2184 (Новый!)
 https://tinyurl.com/4tfv9tup/2184/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2186 (Новый!)
@@ -723,6 +765,8 @@ https://tinyurl.com/4tfv9tup/2191/index.m3u8
 https://tinyurl.com/4tfv9tup/2192/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2193 (Новый!)
 https://tinyurl.com/4tfv9tup/2193/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2194 (Новый!)
+https://tinyurl.com/4tfv9tup/2194/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2195 (Новый!)
 https://tinyurl.com/4tfv9tup/2195/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2196 (Новый!)
@@ -735,8 +779,6 @@ https://tinyurl.com/4tfv9tup/2198/index.m3u8
 https://tinyurl.com/4tfv9tup/2199/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2200 (Новый!)
 https://tinyurl.com/4tfv9tup/2200/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2201 (Новый!)
-https://tinyurl.com/4tfv9tup/2201/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2202 (Новый!)
 https://tinyurl.com/4tfv9tup/2202/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2203 (Новый!)
@@ -765,8 +807,6 @@ https://tinyurl.com/4tfv9tup/2213/index.m3u8
 https://tinyurl.com/4tfv9tup/2214/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2215 (Новый!)
 https://tinyurl.com/4tfv9tup/2215/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2216 (Новый!)
-https://tinyurl.com/4tfv9tup/2216/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2217 (Новый!)
 https://tinyurl.com/4tfv9tup/2217/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2218 (Новый!)
@@ -783,10 +823,8 @@ https://tinyurl.com/4tfv9tup/2222/index.m3u8
 https://tinyurl.com/4tfv9tup/2223/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2225 (Новый!)
 https://tinyurl.com/4tfv9tup/2225/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2227 (Новый!)
-https://tinyurl.com/4tfv9tup/2227/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2228 (Новый!)
-https://tinyurl.com/4tfv9tup/2228/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2230 (Новый!)
+https://tinyurl.com/4tfv9tup/2230/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2231 (Новый!)
 https://tinyurl.com/4tfv9tup/2231/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2232 (Новый!)
@@ -801,12 +839,8 @@ https://tinyurl.com/4tfv9tup/2235/index.m3u8
 https://tinyurl.com/4tfv9tup/2236/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2237 (Новый!)
 https://tinyurl.com/4tfv9tup/2237/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2238 (Новый!)
-https://tinyurl.com/4tfv9tup/2238/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2239 (Новый!)
 https://tinyurl.com/4tfv9tup/2239/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2240 (Новый!)
-https://tinyurl.com/4tfv9tup/2240/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2241 (Новый!)
 https://tinyurl.com/4tfv9tup/2241/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2242 (Новый!)
@@ -817,16 +851,10 @@ https://tinyurl.com/4tfv9tup/2243/index.m3u8
 https://tinyurl.com/4tfv9tup/2244/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2246 (Новый!)
 https://tinyurl.com/4tfv9tup/2246/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2248 (Новый!)
-https://tinyurl.com/4tfv9tup/2248/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2249 (Новый!)
 https://tinyurl.com/4tfv9tup/2249/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2252 (Новый!)
-https://tinyurl.com/4tfv9tup/2252/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2253 (Новый!)
-https://tinyurl.com/4tfv9tup/2253/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2256 (Новый!)
-https://tinyurl.com/4tfv9tup/2256/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2251 (Новый!)
+https://tinyurl.com/4tfv9tup/2251/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2257 (Новый!)
 https://tinyurl.com/4tfv9tup/2257/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2259 (Новый!)
@@ -835,42 +863,32 @@ https://tinyurl.com/4tfv9tup/2259/index.m3u8
 https://tinyurl.com/4tfv9tup/2260/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2261 (Новый!)
 https://tinyurl.com/4tfv9tup/2261/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2262 (Новый!)
+https://tinyurl.com/4tfv9tup/2262/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2263 (Новый!)
 https://tinyurl.com/4tfv9tup/2263/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2264 (Новый!)
-https://tinyurl.com/4tfv9tup/2264/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2266 (Новый!)
 https://tinyurl.com/4tfv9tup/2266/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2267 (Новый!)
 https://tinyurl.com/4tfv9tup/2267/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2269 (Новый!)
 https://tinyurl.com/4tfv9tup/2269/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2270 (Новый!)
-https://tinyurl.com/4tfv9tup/2270/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2273 (Новый!)
-https://tinyurl.com/4tfv9tup/2273/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2274 (Новый!)
-https://tinyurl.com/4tfv9tup/2274/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2272 (Новый!)
+https://tinyurl.com/4tfv9tup/2272/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2277 (Новый!)
 https://tinyurl.com/4tfv9tup/2277/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2278 (Новый!)
-https://tinyurl.com/4tfv9tup/2278/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2280 (Новый!)
+https://tinyurl.com/4tfv9tup/2280/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2281 (Новый!)
 https://tinyurl.com/4tfv9tup/2281/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2282 (Новый!)
-https://tinyurl.com/4tfv9tup/2282/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2283 (Новый!)
 https://tinyurl.com/4tfv9tup/2283/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2286 (Новый!)
 https://tinyurl.com/4tfv9tup/2286/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2287 (Новый!)
-https://tinyurl.com/4tfv9tup/2287/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2288 (Новый!)
-https://tinyurl.com/4tfv9tup/2288/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2290 (Новый!)
 https://tinyurl.com/4tfv9tup/2290/index.m3u8
-#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2292 (Новый!)
-https://tinyurl.com/4tfv9tup/2292/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2291 (Новый!)
+https://tinyurl.com/4tfv9tup/2291/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2293 (Новый!)
 https://tinyurl.com/4tfv9tup/2293/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Кино / Кинопремьера",Кинопремьера — tinyurl 2294 (Новый!)
@@ -905,10 +923,8 @@ http://176.113.48.221:8986/116
 http://185.249.173.133:3333/play/a071/index.m3u8
 #EXTINF:-1 group-title="Киноканалы viju TV1000",viju+ Serial
 http://185.249.173.133:3333/play/a07c/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoDetektiv.ru" tvg-logo="https://i.imgur.com/9rKHwBV.png" group-title="Новые каналы",Сити Эдем КиноДетектив
-https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoKlassika.ru" tvg-logo="https://i.imgur.com/0qGCS1S.png" group-title="Новые каналы",Сити Эдем КиноКлассика
-https://cityeden.catcast.tv/content/34185/index.m3u8
+#EXTINF:-1 group-title="Новые каналы",Дом кино (резерв worker)
+https://stream.russian-tv.com/stream?channel=domkino
 #EXTINF:-1 group-title="НТВ+",КИНОКОМЕДИЯ
 http://176.113.48.221:8986/113
 #EXTINF:-1 tvg-id="КИНОМИКС" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D1%81%20HD.png" group-title="НТВ+",КИНОМИКС
